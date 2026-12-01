@@ -1,0 +1,742 @@
+[
+  {
+    "frame": 1,
+    "observed": true,
+    "input": [
+      [
+        20.0,
+        20.0,
+        60.0,
+        60.0,
+        0.8999999761581421,
+        0.0
+      ]
+    ],
+    "output": [
+      [
+        20.0,
+        20.0,
+        60.0,
+        60.0,
+        1.0,
+        0.8999999761581421,
+        0.0,
+        0.0
+      ]
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "tracked",
+        "confirmed": true,
+        "collection": "tracked_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 2,
+    "observed": false,
+    "input": null,
+    "output": [
+      [
+        20.0,
+        20.0,
+        60.0,
+        60.0,
+        1.0,
+        0.8999999761581421,
+        0.0,
+        0.0
+      ]
+    ],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "tracked",
+        "confirmed": true,
+        "collection": "tracked_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 3,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 4,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 5,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 6,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 7,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 8,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 9,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 10,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 11,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 12,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 13,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 14,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 15,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 16,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 17,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 18,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 19,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 20,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 21,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 22,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 23,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 24,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 25,
+    "observed": true,
+    "input": [],
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 26,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 1,
+        "state": "lost",
+        "confirmed": true,
+        "collection": "lost_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 27,
+    "observed": true,
+    "input": [
+      [
+        20.0,
+        20.0,
+        60.0,
+        60.0,
+        0.8999999761581421,
+        0.0
+      ]
+    ],
+    "output": [],
+    "tracks": [
+      {
+        "id": 2,
+        "state": "tracked",
+        "confirmed": false,
+        "collection": "tracked_stracks",
+        "start": 27,
+        "last_observed": 27,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      },
+      {
+        "id": 1,
+        "state": "removed",
+        "confirmed": true,
+        "collection": "removed_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 28,
+    "observed": false,
+    "input": null,
+    "output": [],
+    "tracks": [
+      {
+        "id": 2,
+        "state": "tracked",
+        "confirmed": false,
+        "collection": "tracked_stracks",
+        "start": 27,
+        "last_observed": 27,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      },
+      {
+        "id": 1,
+        "state": "removed",
+        "confirmed": true,
+        "collection": "removed_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 29,
+    "observed": true,
+    "input": [
+      [
+        20.0,
+        20.0,
+        60.0,
+        60.0,
+        0.8999999761581421,
+        0.0
+      ]
+    ],
+    "output": [
+      [
+        20.0,
+        20.0,
+        60.0,
+        60.0,
+        2.0,
+        0.8999999761581421,
+        0.0,
+        0.0
+      ]
+    ],
+    "tracks": [
+      {
+        "id": 2,
+        "state": "tracked",
+        "confirmed": true,
+        "collection": "tracked_stracks",
+        "start": 27,
+        "last_observed": 29,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      },
+      {
+        "id": 1,
+        "state": "removed",
+        "confirmed": true,
+        "collection": "removed_stracks",
+        "start": 1,
+        "last_observed": 1,
+        "xyxy": [
+          20.0,
+          20.0,
+          60.0,
+          60.0
+        ]
+      }
+    ]
+  }
+]
