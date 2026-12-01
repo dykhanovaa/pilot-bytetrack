@@ -1,0 +1,8 @@
+{
+  "fresh_run": "runs/2026-12-01_17-00-32-023236",
+  "fresh_detector_run": true,
+  "exact_90_metric_match_to_saved_v1": true,
+  "passport_hashes_match_snapshot_and_working_sources": true,
+  "source_commit": "f88980fc554895d680f8c6ba34ba11b40711324f",
+  "tracker_version": "ByteTrack-SkipAware-v2"
+}

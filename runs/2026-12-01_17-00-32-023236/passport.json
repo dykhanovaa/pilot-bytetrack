@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-12-01T14:00:41Z",
+  "machine": "arm64",
+  "os": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "hardware": "Hardware:\n\n    Hardware Overview:\n\n      Model Name: MacBook Air\n      Model Identifier: Mac16,13\n      Model Number: MC7D4LL/A\n      Chip: Apple M4\n      Total Number of Cores: 10 (4 Performance and 6 Efficiency)\n      Memory: 24 GB\n      System Firmware Version: 20457.1.29\n      OS Loader Version: 20457.1.29\n      Activation Lock Status: Enabled",
+  "graphics": "Graphics/Displays:\n\n    Apple M4:\n\n      Chipset Model: Apple M4\n      Type: GPU\n      Bus: Built-In\n      Total Number of Cores: 10\n      Vendor: Apple (0x106b)\n      Metal Support: Metal 4\n      Displays:\n        Color LCD:\n          Display Type: Built-in Liquid Retina Display\n          Resolution: 2880 x 1864 Retina\n          Main Display: Yes\n          Mirror: Off\n          Online: Yes\n          Automatically Adjust Brightness: Yes\n          Connection Type: Internal",
+  "memory_bytes": 25769803776,
+  "power": "Battery Power:\n Sleep On Power Button 1\n lowpowermode         0\n standby              1\n hibernatemode        3\n powernap             1\n hibernatefile        /var/vm/sleepimage\n ttyskeepawake        1\n womp                 0\n displaysleep         2\n networkoversleep     0\n sleep                1\n lessbright           1\n tcpkeepalive         1\n disksleep            10\nAC Power:\n Sleep On Power Button 1\n lowpowermode         0\n standby              1\n hibernatemode        3\n powernap             1\n hibernatefile        /var/vm/sleepimage\n ttyskeepawake        1\n womp                 1\n displaysleep         10\n networkoversleep     0\n sleep                1\n tcpkeepalive         1\n disksleep            10",
+  "backend": "CPU",
+  "torch_threads": 4,
+  "batch": 1,
+  "precision": "FP32",
+  "weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "ultralytics": "8.3.0",
+  "torch": "2.4.1",
+  "tracker_parameters": {
+    "track_high_thresh": 0.5,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.6,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "tracker_version": "ByteTrack-SkipAware-v2",
+  "source_commit": "f88980fc554895d680f8c6ba34ba11b40711324f",
+  "source_snapshot": "source_snapshot",
+  "source_manifest": "source_manifest.json",
+  "protocol_sha256": "732f69f1b4796ec01b10631f9daf753b0cd8e2f9ef94be22ca6f454b89cab044",
+  "trackeval_numpy_patch_sha256": "ec77264847240252442dea6ba36cbb01601eb6dd6a2ea053384dec071bc98606",
+  "source_hashes": {
+    "skip_aware.py": "0a930455c499d98de8c902ed8c25ee3c2bd2c08a69497057ab2427644ae8b21f",
+    "synthetic.py": "c356bf8d20b0a6d1c923cbe012ac9641d43ebf493d93b6945231ba371f9e3bee",
+    "pilot.py": "5e3bc78e6c58cbbd40e9b92e6de614607dc52b8a4b01edcb9e7a8af340b991fd",
+    "fetch_data.py": "6aa23685f8103a12a9db184dbadcd22c69ea7d78f602700d5894079d059a3440"
+  }
+}
