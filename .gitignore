@@ -10,3 +10,6 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .cache/
+
+# Duplicate Colab transport archive; all experimental inputs/results remain tracked
+colab/bytetrack_colab.tar.gz
