@@ -70,7 +70,9 @@
     "backend": "CPU",
     "threads": 4,
     "batch": 1,
-    "precision": "FP32"
+    "precision": "FP32",
+    "k_order": "For each sequence: random.Random(2026 + numeric_sequence_ID), shuffled k=1..10 independently each repetition; same persisted order for reproducible subset reruns.",
+    "warmup_scope": "100 detector calls and 100 tracker steps per process before measurements; reset tracker for every timed sequence/k/repeat"
   },
   "pilot_timing": "3 warmup calls, cached detector quality pipeline; NOT a runtime benchmark",
   "unannotated_frames": "Process timeline normally; mask both GT and predictions out of evaluation and density; do not compress time; genuine annotated empty frames remain scored",

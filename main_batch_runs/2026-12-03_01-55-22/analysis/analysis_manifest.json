@@ -1,0 +1,21 @@
+{
+  "script_sha256": "c2843d2bb7ac73b1a910d68af765905e0c548c97569eb446e82e32f320fac303",
+  "input_metrics_sha256": "7f61e7536ce46d1617b1dffbd9dcf9e9ae79e835a503536308d7d1c966167a3e",
+  "input_timings_sha256": "65451981d3b34c9fc186fa40df848ebeaef211fd4402d7c79fd20f3f82f18ff5",
+  "protocol_sha256": "732f69f1b4796ec01b10631f9daf753b0cd8e2f9ef94be22ca6f454b89cab044",
+  "bootstrap": 10000,
+  "seed": 2026,
+  "implementation_choices_after_collection": [
+    "Stratified video bootstrap, preserving fixed 20/20/20 group sizes; all k jointly resampled per video; percentile CIs.",
+    "H1: one-sample t tests of within-video losses against 10 pp. H2 contrast: Welch t test against 3 pp. H2 slope: OLS loss_i(k)=a_k+b_k*z_density_i, k categorical; b5 HC3 robust t with df58. Exact test algorithms not preregistered.",
+    "Four one-sided tests jointly Holm corrected. 95% CIs descriptive, two-sided, not Holm-adjusted.",
+    "kmax: one-sided percentile bootstrap Bonferroni 27 bounds, q=1-.05/27; exploratory global Wald not confirmatory.",
+    "Speed uses median of 5 repeats per video/k, followed by equal-video mean of ratios/speedups. Not frame-weighted."
+  ],
+  "inference_limits": [
+    "Observational density association, not causal density intervention.",
+    "Interim outcomes of first 5 low-density videos were inspected before completion; thresholds and sample were not changed.",
+    "MVI_39811 exposed in technical pilot; retained per frozen protocol.",
+    "Convenience dataset, video independence approximate; same scenes may be correlated."
+  ]
+}

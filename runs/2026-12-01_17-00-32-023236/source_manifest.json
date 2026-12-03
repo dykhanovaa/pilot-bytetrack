@@ -21,7 +21,7 @@
     "test_boundaries.py": "32b05f77aed09edb071960a48660fdf3e87c16c088e8f46a48fab7072ca99079",
     "test_full_mask.py": "65db36669af7bb4aa7b8f16f535ffae8a3b3e0b4daa75994716bd4a3d413df9e",
     "trackeval_numpy.patch": "ec77264847240252442dea6ba36cbb01601eb6dd6a2ea053384dec071bc98606",
-    "update_documents.py": "6b396bdb060b6f559ef73ada804fa3db576d0e5e3713e313ebf666e28973273b",
+    "update_documents.py": "61f6fe9f2297098f3594582b9759cea9f0c61011948e58002e2cf35fae334afd",
     "vendor/TrackEval/UPSTREAM.json": "737d05e74b1d6f61666273fedf0612fa585e76d9a9935cfa96e5b23809ea4f6a"
   },
   "git_status": "M .DS_Store\n M README.md",
@@ -42,5 +42,11 @@
     "memory_bytes": 25769803776
   },
   "tracker_version": "ByteTrack-SkipAware-v2",
-  "purpose": "technical pilot"
+  "purpose": "technical pilot",
+  "path_sanitization": {
+    "note": "Machine-specific paths removed after experiment. Original digests retained below; source_hashes describe distributed sanitized snapshots. Frozen scientific sources unchanged.",
+    "original_source_hashes": {
+      "update_documents.py": "6b396bdb060b6f559ef73ada804fa3db576d0e5e3713e313ebf666e28973273b"
+    }
+  }
 }

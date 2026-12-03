@@ -1,0 +1,50 @@
+[
+  {
+    "sequence": "MVI_39811",
+    "k": 4,
+    "repeat": 1,
+    "total_seconds": 6.086232375004329,
+    "frame_ms": 5.688067640190962,
+    "effective_fps": 175.8066294665982,
+    "detector_calls": 268,
+    "read_decode": 0.8718434667098336,
+    "detector_preprocess_nms": 5.137568180332892,
+    "tracker_and_output": 0.0762139949365519
+  },
+  {
+    "sequence": "MVI_39811",
+    "k": 3,
+    "repeat": 1,
+    "total_seconds": 8.525282834016252,
+    "frame_ms": 7.9675540504824784,
+    "effective_fps": 125.50903246642481,
+    "detector_calls": 357,
+    "read_decode": 0.8993318629218265,
+    "detector_preprocess_nms": 7.530840055202134,
+    "tracker_and_output": 0.0943811409524642
+  },
+  {
+    "sequence": "MVI_39811",
+    "k": 5,
+    "repeat": 1,
+    "total_seconds": 6.41674483299721,
+    "frame_ms": 5.99695778784786,
+    "effective_fps": 166.7512154289937,
+    "detector_calls": 214,
+    "read_decode": 0.9212714706081897,
+    "detector_preprocess_nms": 5.425916925538331,
+    "tracker_and_output": 0.06897339905845001
+  },
+  {
+    "sequence": "MVI_39811",
+    "k": 6,
+    "repeat": 1,
+    "total_seconds": 5.649736209015828,
+    "frame_ms": 5.280127298145633,
+    "effective_fps": 189.38937331135887,
+    "detector_calls": 179,
+    "read_decode": 1.0091880378313363,
+    "detector_preprocess_nms": 4.589823744725436,
+    "tracker_and_output": 0.0499040128197521
+  }
+]

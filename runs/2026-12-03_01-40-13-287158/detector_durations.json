@@ -1,0 +1,1802 @@
+[
+  {
+    "sequence": "MVI_39031",
+    "frame": 1,
+    "detector_seconds": 0.03044345899252221
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 2,
+    "detector_seconds": 0.021841000008862466
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 3,
+    "detector_seconds": 0.02553412498673424
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 4,
+    "detector_seconds": 0.022220834041945636
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 5,
+    "detector_seconds": 0.02586429100483656
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 6,
+    "detector_seconds": 0.025718374992720783
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 7,
+    "detector_seconds": 0.028563666972331703
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 8,
+    "detector_seconds": 0.025055125006474555
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 9,
+    "detector_seconds": 0.021794042026158422
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 10,
+    "detector_seconds": 0.01808379200519994
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 11,
+    "detector_seconds": 0.01926879200618714
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 12,
+    "detector_seconds": 0.023485374986194074
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 13,
+    "detector_seconds": 0.02493695798330009
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 14,
+    "detector_seconds": 0.02192437497433275
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 15,
+    "detector_seconds": 0.021236040978692472
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 16,
+    "detector_seconds": 0.021721457946114242
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 17,
+    "detector_seconds": 0.02226191700901836
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 18,
+    "detector_seconds": 0.023811999999452382
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 19,
+    "detector_seconds": 0.028609416040126234
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 20,
+    "detector_seconds": 0.02413849998265505
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 21,
+    "detector_seconds": 0.024031582986935973
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 22,
+    "detector_seconds": 0.026841459039133042
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 23,
+    "detector_seconds": 0.02340141701279208
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 24,
+    "detector_seconds": 0.021480249997694045
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 25,
+    "detector_seconds": 0.022578082978725433
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 26,
+    "detector_seconds": 0.022998041997198015
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 27,
+    "detector_seconds": 0.026007917011156678
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 28,
+    "detector_seconds": 0.021767750033177435
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 29,
+    "detector_seconds": 0.025403292034752667
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 30,
+    "detector_seconds": 0.0231642079888843
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 31,
+    "detector_seconds": 0.026086124998982996
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 32,
+    "detector_seconds": 0.026660041010472924
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 33,
+    "detector_seconds": 0.024375000037252903
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 34,
+    "detector_seconds": 0.02172870800131932
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 35,
+    "detector_seconds": 0.020798292011022568
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 36,
+    "detector_seconds": 0.022673250001389533
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 37,
+    "detector_seconds": 0.021792916988488287
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 38,
+    "detector_seconds": 0.023636624973732978
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 39,
+    "detector_seconds": 0.02041112503502518
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 40,
+    "detector_seconds": 0.022032874985598028
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 41,
+    "detector_seconds": 0.024069792008958757
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 42,
+    "detector_seconds": 0.02547704102471471
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 43,
+    "detector_seconds": 0.024109458026941866
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 44,
+    "detector_seconds": 0.01957437500823289
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 45,
+    "detector_seconds": 0.022441959008574486
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 46,
+    "detector_seconds": 0.022526125016156584
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 47,
+    "detector_seconds": 0.03048174997093156
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 48,
+    "detector_seconds": 0.028620083001442254
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 49,
+    "detector_seconds": 0.022419832996092737
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 50,
+    "detector_seconds": 0.023210917017422616
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 51,
+    "detector_seconds": 0.023333124991040677
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 52,
+    "detector_seconds": 0.021937624958809465
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 53,
+    "detector_seconds": 0.022477874998003244
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 54,
+    "detector_seconds": 0.0201743749785237
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 55,
+    "detector_seconds": 0.020322541007772088
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 56,
+    "detector_seconds": 0.02211895800428465
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 57,
+    "detector_seconds": 0.02145658398512751
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 58,
+    "detector_seconds": 0.021362375002354383
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 59,
+    "detector_seconds": 0.02475525002228096
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 60,
+    "detector_seconds": 0.02112512500025332
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 61,
+    "detector_seconds": 0.026452000020071864
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 62,
+    "detector_seconds": 0.021304375026375055
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 63,
+    "detector_seconds": 0.023960124992299825
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 64,
+    "detector_seconds": 0.018683833011891693
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 65,
+    "detector_seconds": 0.04537395801162347
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 66,
+    "detector_seconds": 0.0237226250465028
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 67,
+    "detector_seconds": 0.021734500012826174
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 68,
+    "detector_seconds": 0.023129292007070035
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 69,
+    "detector_seconds": 0.02183524996507913
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 70,
+    "detector_seconds": 0.025802334013860673
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 71,
+    "detector_seconds": 0.023041874985210598
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 72,
+    "detector_seconds": 0.021289208030793816
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 73,
+    "detector_seconds": 0.022088500030804425
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 74,
+    "detector_seconds": 0.024981708033010364
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 75,
+    "detector_seconds": 0.03201720805373043
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 76,
+    "detector_seconds": 0.020638582995161414
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 77,
+    "detector_seconds": 0.019102583988569677
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 78,
+    "detector_seconds": 0.02581787499366328
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 79,
+    "detector_seconds": 0.022355041990522295
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 80,
+    "detector_seconds": 0.0219658330315724
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 81,
+    "detector_seconds": 0.02036566601600498
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 82,
+    "detector_seconds": 0.020582791999913752
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 83,
+    "detector_seconds": 0.02353787497850135
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 84,
+    "detector_seconds": 0.022743500012438744
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 85,
+    "detector_seconds": 0.024482458014972508
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 86,
+    "detector_seconds": 0.02028749999590218
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 87,
+    "detector_seconds": 0.030226542032323778
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 88,
+    "detector_seconds": 0.01846929098246619
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 89,
+    "detector_seconds": 0.023132125032134354
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 90,
+    "detector_seconds": 0.021086165972519666
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 91,
+    "detector_seconds": 0.02272950002225116
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 92,
+    "detector_seconds": 0.024624541983939707
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 93,
+    "detector_seconds": 0.02029445901280269
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 94,
+    "detector_seconds": 0.023378833022434264
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 95,
+    "detector_seconds": 0.02569024998228997
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 96,
+    "detector_seconds": 0.020203249994665384
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 97,
+    "detector_seconds": 0.026775125006679446
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 98,
+    "detector_seconds": 0.028158415982034057
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 99,
+    "detector_seconds": 0.02450129098724574
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 100,
+    "detector_seconds": 0.019905583991203457
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 101,
+    "detector_seconds": 0.021043999993707985
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 102,
+    "detector_seconds": 0.019606499990914017
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 103,
+    "detector_seconds": 0.023508624988608062
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 104,
+    "detector_seconds": 0.02942020900081843
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 105,
+    "detector_seconds": 0.026809459028299898
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 106,
+    "detector_seconds": 0.024659500049892813
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 107,
+    "detector_seconds": 0.021686082996893674
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 108,
+    "detector_seconds": 0.024578707991167903
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 109,
+    "detector_seconds": 0.024928958038799465
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 110,
+    "detector_seconds": 0.029066417017020285
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 111,
+    "detector_seconds": 0.01955745799932629
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 112,
+    "detector_seconds": 0.02915666700573638
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 113,
+    "detector_seconds": 0.023219541006255895
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 114,
+    "detector_seconds": 0.018284292018506676
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 115,
+    "detector_seconds": 0.02117274998454377
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 116,
+    "detector_seconds": 0.023505416000261903
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 117,
+    "detector_seconds": 0.020667667035013437
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 118,
+    "detector_seconds": 0.02675870800158009
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 119,
+    "detector_seconds": 0.021024040994234383
+  },
+  {
+    "sequence": "MVI_39031",
+    "frame": 120,
+    "detector_seconds": 0.02191183401737362
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 1,
+    "detector_seconds": 0.03889791702385992
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 2,
+    "detector_seconds": 0.023663250030949712
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 3,
+    "detector_seconds": 0.028691542043816298
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 4,
+    "detector_seconds": 0.02419170900247991
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 5,
+    "detector_seconds": 0.028100208030082285
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 6,
+    "detector_seconds": 0.02548437495715916
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 7,
+    "detector_seconds": 0.02684029098600149
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 8,
+    "detector_seconds": 0.02379833400482312
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 9,
+    "detector_seconds": 0.02236879098927602
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 10,
+    "detector_seconds": 0.024419582972768694
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 11,
+    "detector_seconds": 0.026937459013424814
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 12,
+    "detector_seconds": 0.02352429198799655
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 13,
+    "detector_seconds": 0.021187249978538603
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 14,
+    "detector_seconds": 0.020730749994982034
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 15,
+    "detector_seconds": 0.024720041023101658
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 16,
+    "detector_seconds": 0.02507358300499618
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 17,
+    "detector_seconds": 0.023055833007674664
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 18,
+    "detector_seconds": 0.02102012501563877
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 19,
+    "detector_seconds": 0.029159582976717502
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 20,
+    "detector_seconds": 0.026821374951396137
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 21,
+    "detector_seconds": 0.027406124980188906
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 22,
+    "detector_seconds": 0.024998000008054078
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 23,
+    "detector_seconds": 0.01885270804632455
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 24,
+    "detector_seconds": 0.019765792007092386
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 25,
+    "detector_seconds": 0.021151792025193572
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 26,
+    "detector_seconds": 0.025147959007881582
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 27,
+    "detector_seconds": 0.018662874994333833
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 28,
+    "detector_seconds": 0.020543791993986815
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 29,
+    "detector_seconds": 0.02338520798366517
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 30,
+    "detector_seconds": 0.02215387497562915
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 31,
+    "detector_seconds": 0.022499040991533548
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 32,
+    "detector_seconds": 0.019297666964121163
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 33,
+    "detector_seconds": 0.02683658298337832
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 34,
+    "detector_seconds": 0.02861550002126023
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 35,
+    "detector_seconds": 0.02183508302550763
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 36,
+    "detector_seconds": 0.02502225001808256
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 37,
+    "detector_seconds": 0.02467737498227507
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 38,
+    "detector_seconds": 0.020542167010717094
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 39,
+    "detector_seconds": 0.024378540983889252
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 40,
+    "detector_seconds": 0.026012625021394342
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 41,
+    "detector_seconds": 0.024224250053521246
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 42,
+    "detector_seconds": 0.030425791046582162
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 43,
+    "detector_seconds": 0.03892858303152025
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 44,
+    "detector_seconds": 0.052398833038751036
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 45,
+    "detector_seconds": 0.03049612499307841
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 46,
+    "detector_seconds": 0.024520042003132403
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 47,
+    "detector_seconds": 0.023132875037845224
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 48,
+    "detector_seconds": 0.024965041026007384
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 49,
+    "detector_seconds": 0.018691333010792732
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 50,
+    "detector_seconds": 0.024338333983905613
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 51,
+    "detector_seconds": 0.02470816601999104
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 52,
+    "detector_seconds": 0.02497608301928267
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 53,
+    "detector_seconds": 0.027829458005726337
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 54,
+    "detector_seconds": 0.024813125026412308
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 55,
+    "detector_seconds": 0.025918749975971878
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 56,
+    "detector_seconds": 0.020361792005132884
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 57,
+    "detector_seconds": 0.021762583986856043
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 58,
+    "detector_seconds": 0.02095166698563844
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 59,
+    "detector_seconds": 0.023228833044413477
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 60,
+    "detector_seconds": 0.02187454199884087
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 61,
+    "detector_seconds": 0.021924792032223195
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 62,
+    "detector_seconds": 0.02051470900187269
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 63,
+    "detector_seconds": 0.02295545901870355
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 64,
+    "detector_seconds": 0.021426582999993116
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 65,
+    "detector_seconds": 0.024808542046230286
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 66,
+    "detector_seconds": 0.0188609579927288
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 67,
+    "detector_seconds": 0.023307833005674183
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 68,
+    "detector_seconds": 0.02479224995477125
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 69,
+    "detector_seconds": 0.023522624978795648
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 70,
+    "detector_seconds": 0.025716459029354155
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 71,
+    "detector_seconds": 0.02504745899932459
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 72,
+    "detector_seconds": 0.023210583021864295
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 73,
+    "detector_seconds": 0.02248574997065589
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 74,
+    "detector_seconds": 0.026386375015135854
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 75,
+    "detector_seconds": 0.023069541959557682
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 76,
+    "detector_seconds": 0.019366083957720548
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 77,
+    "detector_seconds": 0.026503875036723912
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 78,
+    "detector_seconds": 0.02535954100312665
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 79,
+    "detector_seconds": 0.022787250054534525
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 80,
+    "detector_seconds": 0.02122699999017641
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 81,
+    "detector_seconds": 0.024075500026810914
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 82,
+    "detector_seconds": 0.024010916997212917
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 83,
+    "detector_seconds": 0.024049583997111768
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 84,
+    "detector_seconds": 0.025464083009865135
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 85,
+    "detector_seconds": 0.026150999998208135
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 86,
+    "detector_seconds": 0.02109262504382059
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 87,
+    "detector_seconds": 0.020932125044055283
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 88,
+    "detector_seconds": 0.023953374999109656
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 89,
+    "detector_seconds": 0.028826125024352223
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 90,
+    "detector_seconds": 0.022154416947159916
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 91,
+    "detector_seconds": 0.023294624988920987
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 92,
+    "detector_seconds": 0.02026174997445196
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 93,
+    "detector_seconds": 0.022102540999185294
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 94,
+    "detector_seconds": 0.022436375031247735
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 95,
+    "detector_seconds": 0.02076654101256281
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 96,
+    "detector_seconds": 0.021330124989617616
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 97,
+    "detector_seconds": 0.02249295898946002
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 98,
+    "detector_seconds": 0.02010787499602884
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 99,
+    "detector_seconds": 0.019556207989808172
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 100,
+    "detector_seconds": 0.020352958992589265
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 101,
+    "detector_seconds": 0.020766790956258774
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 102,
+    "detector_seconds": 0.027018749970011413
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 103,
+    "detector_seconds": 0.022933707979973406
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 104,
+    "detector_seconds": 0.023216208966914564
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 105,
+    "detector_seconds": 0.019615583994891495
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 106,
+    "detector_seconds": 0.028258957958314568
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 107,
+    "detector_seconds": 0.028765916998963803
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 108,
+    "detector_seconds": 0.02489999996032566
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 109,
+    "detector_seconds": 0.0307896250160411
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 110,
+    "detector_seconds": 0.025007041986100376
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 111,
+    "detector_seconds": 0.030596041993703693
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 112,
+    "detector_seconds": 0.03014020895352587
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 113,
+    "detector_seconds": 0.027708499983418733
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 114,
+    "detector_seconds": 0.02511045802384615
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 115,
+    "detector_seconds": 0.023398708028253168
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 116,
+    "detector_seconds": 0.023809291946236044
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 117,
+    "detector_seconds": 0.035149666015058756
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 118,
+    "detector_seconds": 0.02441637503216043
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 119,
+    "detector_seconds": 0.025300332985352725
+  },
+  {
+    "sequence": "MVI_39051",
+    "frame": 120,
+    "detector_seconds": 0.020419250009581447
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 1,
+    "detector_seconds": 0.02337783301481977
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 2,
+    "detector_seconds": 0.026831583003513515
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 3,
+    "detector_seconds": 0.023705792031250894
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 4,
+    "detector_seconds": 0.02108375000534579
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 5,
+    "detector_seconds": 0.022984249982982874
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 6,
+    "detector_seconds": 0.029177082993555814
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 7,
+    "detector_seconds": 0.026467999967280775
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 8,
+    "detector_seconds": 0.02647045801859349
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 9,
+    "detector_seconds": 0.024862624995876104
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 10,
+    "detector_seconds": 0.02445924998028204
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 11,
+    "detector_seconds": 0.022471707954537123
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 12,
+    "detector_seconds": 0.027488292020279914
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 13,
+    "detector_seconds": 0.023098417033907026
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 14,
+    "detector_seconds": 0.0237500419607386
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 15,
+    "detector_seconds": 0.022880874981638044
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 16,
+    "detector_seconds": 0.028850290982518345
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 17,
+    "detector_seconds": 0.03165420796722174
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 18,
+    "detector_seconds": 0.025236459041479975
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 19,
+    "detector_seconds": 0.026517666992731392
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 20,
+    "detector_seconds": 0.02211304201046005
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 21,
+    "detector_seconds": 0.027395499986596406
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 22,
+    "detector_seconds": 0.02862120803911239
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 23,
+    "detector_seconds": 0.023779209004715085
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 24,
+    "detector_seconds": 0.022459041967522353
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 25,
+    "detector_seconds": 0.024411667021922767
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 26,
+    "detector_seconds": 0.026711041980888695
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 27,
+    "detector_seconds": 0.027129166992381215
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 28,
+    "detector_seconds": 0.028564625012222677
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 29,
+    "detector_seconds": 0.026201542001217604
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 30,
+    "detector_seconds": 0.02944029198260978
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 31,
+    "detector_seconds": 0.02304275002097711
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 32,
+    "detector_seconds": 0.026421124988701195
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 33,
+    "detector_seconds": 0.02315295801963657
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 34,
+    "detector_seconds": 0.031984957982786
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 35,
+    "detector_seconds": 0.02328754198970273
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 36,
+    "detector_seconds": 0.03005837497767061
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 37,
+    "detector_seconds": 0.02577104198280722
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 38,
+    "detector_seconds": 0.025408250046893954
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 39,
+    "detector_seconds": 0.025736665993463248
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 40,
+    "detector_seconds": 0.025998416997026652
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 41,
+    "detector_seconds": 0.027147750020958483
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 42,
+    "detector_seconds": 0.029894292005337775
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 43,
+    "detector_seconds": 0.04520016600145027
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 44,
+    "detector_seconds": 0.03185845795087516
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 45,
+    "detector_seconds": 0.02736579196061939
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 46,
+    "detector_seconds": 0.029028624994680285
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 47,
+    "detector_seconds": 0.028653624991420656
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 48,
+    "detector_seconds": 0.022810209018643945
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 49,
+    "detector_seconds": 0.02641254203626886
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 50,
+    "detector_seconds": 0.025903332978487015
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 51,
+    "detector_seconds": 0.024128250021021813
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 52,
+    "detector_seconds": 0.022811250004451722
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 53,
+    "detector_seconds": 0.025922166998498142
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 54,
+    "detector_seconds": 0.019862541987095028
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 55,
+    "detector_seconds": 0.02035700000124052
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 56,
+    "detector_seconds": 0.02342529100133106
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 57,
+    "detector_seconds": 0.02388574997894466
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 58,
+    "detector_seconds": 0.021277208987157792
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 59,
+    "detector_seconds": 0.021709749998990446
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 60,
+    "detector_seconds": 0.024607166997157037
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 61,
+    "detector_seconds": 0.026627957995515317
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 62,
+    "detector_seconds": 0.023050624993629754
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 63,
+    "detector_seconds": 0.02720408298773691
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 64,
+    "detector_seconds": 0.02507308399071917
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 65,
+    "detector_seconds": 0.02624258300056681
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 66,
+    "detector_seconds": 0.0358733749599196
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 67,
+    "detector_seconds": 0.028557499987073243
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 68,
+    "detector_seconds": 0.02264216699404642
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 69,
+    "detector_seconds": 0.021520708047319204
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 70,
+    "detector_seconds": 0.023718375014141202
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 71,
+    "detector_seconds": 0.023699750017840415
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 72,
+    "detector_seconds": 0.02082087501185015
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 73,
+    "detector_seconds": 0.023186290985904634
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 74,
+    "detector_seconds": 0.02383212500717491
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 75,
+    "detector_seconds": 0.024511750030796975
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 76,
+    "detector_seconds": 0.020841667021159083
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 77,
+    "detector_seconds": 0.022074916982091963
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 78,
+    "detector_seconds": 0.020696958003100008
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 79,
+    "detector_seconds": 0.020070916041731834
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 80,
+    "detector_seconds": 0.019798249995801598
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 81,
+    "detector_seconds": 0.025392582989297807
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 82,
+    "detector_seconds": 0.02728016598848626
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 83,
+    "detector_seconds": 0.027303416980430484
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 84,
+    "detector_seconds": 0.024709583958610892
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 85,
+    "detector_seconds": 0.02720412495546043
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 86,
+    "detector_seconds": 0.030639624979812652
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 87,
+    "detector_seconds": 0.02915504202246666
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 88,
+    "detector_seconds": 0.021425958024337888
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 89,
+    "detector_seconds": 0.019128665968310088
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 90,
+    "detector_seconds": 0.022656916989944875
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 91,
+    "detector_seconds": 0.027821124996989965
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 92,
+    "detector_seconds": 0.020898666989523917
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 93,
+    "detector_seconds": 0.023254459025338292
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 94,
+    "detector_seconds": 0.022009917011018842
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 95,
+    "detector_seconds": 0.028768707998096943
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 96,
+    "detector_seconds": 0.022203665983397514
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 97,
+    "detector_seconds": 0.02186837501358241
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 98,
+    "detector_seconds": 0.02102174999890849
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 99,
+    "detector_seconds": 0.022624915989581496
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 100,
+    "detector_seconds": 0.022096334025263786
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 101,
+    "detector_seconds": 0.02222325000911951
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 102,
+    "detector_seconds": 0.02388054196489975
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 103,
+    "detector_seconds": 0.021895500016398728
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 104,
+    "detector_seconds": 0.020538375014439225
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 105,
+    "detector_seconds": 0.022144832997582853
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 106,
+    "detector_seconds": 0.02500645798863843
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 107,
+    "detector_seconds": 0.023040874977596104
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 108,
+    "detector_seconds": 0.02299220801796764
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 109,
+    "detector_seconds": 0.01953800005139783
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 110,
+    "detector_seconds": 0.021520707989111543
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 111,
+    "detector_seconds": 0.023449333966709673
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 112,
+    "detector_seconds": 0.019543416041415185
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 113,
+    "detector_seconds": 0.022714082966558635
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 114,
+    "detector_seconds": 0.021109875000547618
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 115,
+    "detector_seconds": 0.024520875012967736
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 116,
+    "detector_seconds": 0.021682417020201683
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 117,
+    "detector_seconds": 0.020571458037011325
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 118,
+    "detector_seconds": 0.022300792043097317
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 119,
+    "detector_seconds": 0.023688791960012168
+  },
+  {
+    "sequence": "MVI_39211",
+    "frame": 120,
+    "detector_seconds": 0.026525208028033376
+  }
+]

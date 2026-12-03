@@ -1,0 +1,3066 @@
+{
+  "sequence": "MVI_20032",
+  "revision": "47b78997538030f06a3013d2a119bdfda025982f",
+  "frame_count": 437,
+  "files": [
+    {
+      "frame": 1,
+      "file": "data/images/MVI_20032/img00001.jpg",
+      "bytes": 64370,
+      "sha256": "b553650d07bf49869433f66b02f25ffe88365b009d90b2d3e00c4f66cb02c33b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00001.jpg"
+    },
+    {
+      "frame": 2,
+      "file": "data/images/MVI_20032/img00002.jpg",
+      "bytes": 64158,
+      "sha256": "541314ec373e02f161e1edc4e40300711dcbaf758a9ae9954697ba0efc43d06c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00002.jpg"
+    },
+    {
+      "frame": 3,
+      "file": "data/images/MVI_20032/img00003.jpg",
+      "bytes": 62821,
+      "sha256": "b1435348953b69a513d6a316e144d75bce265d6fbef2dfb4c1c7986a4e572ded",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00003.jpg"
+    },
+    {
+      "frame": 4,
+      "file": "data/images/MVI_20032/img00004.jpg",
+      "bytes": 64074,
+      "sha256": "01bc1d1489b9312b43e8a5aea58eb8f5df0a7c885d8f6c0fca9a65736cfb2890",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00004.jpg"
+    },
+    {
+      "frame": 5,
+      "file": "data/images/MVI_20032/img00005.jpg",
+      "bytes": 64276,
+      "sha256": "d38600ed342816e92656c099c835b1bbd26e711a060a9aa6219d3d9a834b2fa7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00005.jpg"
+    },
+    {
+      "frame": 6,
+      "file": "data/images/MVI_20032/img00006.jpg",
+      "bytes": 64151,
+      "sha256": "14a77dd3cc23b5defc3f8de84e9886257d71c270c33536dca3e9abc51880a181",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00006.jpg"
+    },
+    {
+      "frame": 7,
+      "file": "data/images/MVI_20032/img00007.jpg",
+      "bytes": 63727,
+      "sha256": "dbcfd5961927c92340cc28c2382374c5e0858d97aab6a531b43bf430980ba91c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00007.jpg"
+    },
+    {
+      "frame": 8,
+      "file": "data/images/MVI_20032/img00008.jpg",
+      "bytes": 60577,
+      "sha256": "e22f6c89bfb3fc1c39d8f4729aec4bfe78d30f17c8d8ed9a002f3258909a7313",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00008.jpg"
+    },
+    {
+      "frame": 9,
+      "file": "data/images/MVI_20032/img00009.jpg",
+      "bytes": 63587,
+      "sha256": "6ecd8a9507b0c0147bca4fdabb6c8b9277c9d7cb9c68edaee6ae41be67545929",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00009.jpg"
+    },
+    {
+      "frame": 10,
+      "file": "data/images/MVI_20032/img00010.jpg",
+      "bytes": 62248,
+      "sha256": "81c28c8dce7f39cc8b557b6da9c8befc3e79e8e845070a7670400bd140b94cf7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00010.jpg"
+    },
+    {
+      "frame": 11,
+      "file": "data/images/MVI_20032/img00011.jpg",
+      "bytes": 63218,
+      "sha256": "777efc54efe9f396c46a1807e6672338d8b33c3a818389b8c6391fbef10abe80",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00011.jpg"
+    },
+    {
+      "frame": 12,
+      "file": "data/images/MVI_20032/img00012.jpg",
+      "bytes": 62320,
+      "sha256": "b14394f1d37f2046bf0a5878dac93b5320ae5e504c7f274f14ef3b1b3b7a0b9f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00012.jpg"
+    },
+    {
+      "frame": 13,
+      "file": "data/images/MVI_20032/img00013.jpg",
+      "bytes": 63571,
+      "sha256": "33e944f5b2e2627b2c470d92bcfb36d5f573565226eb47d32d80269cd8205101",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00013.jpg"
+    },
+    {
+      "frame": 14,
+      "file": "data/images/MVI_20032/img00014.jpg",
+      "bytes": 63164,
+      "sha256": "71725ea7720906dd048e26b73449a1e2683152ca6aeb12a277c3aa4695766255",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00014.jpg"
+    },
+    {
+      "frame": 15,
+      "file": "data/images/MVI_20032/img00015.jpg",
+      "bytes": 63680,
+      "sha256": "7ffa1316451ee038acbaccb87b403c0f28911cdebbb6c0389e4907921b7b556f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00015.jpg"
+    },
+    {
+      "frame": 16,
+      "file": "data/images/MVI_20032/img00016.jpg",
+      "bytes": 63882,
+      "sha256": "29034f0ad9218a9d76d9b50196ed958a1506e64754a3b9c7a660793393e885fb",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00016.jpg"
+    },
+    {
+      "frame": 17,
+      "file": "data/images/MVI_20032/img00017.jpg",
+      "bytes": 63491,
+      "sha256": "cf618533d0703d8766c9c7dfc2ab13d9b38916007662a4e41789f5c27f84f0d0",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00017.jpg"
+    },
+    {
+      "frame": 18,
+      "file": "data/images/MVI_20032/img00018.jpg",
+      "bytes": 63637,
+      "sha256": "b2ddfa16f5087302197dd8eea85aed626fb440cbf14d7f50499ae6b3f824e0ea",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00018.jpg"
+    },
+    {
+      "frame": 19,
+      "file": "data/images/MVI_20032/img00019.jpg",
+      "bytes": 63136,
+      "sha256": "1c18207a3295eef0e83d3cf9698014abb1e279ee1dea8332cf271f104085d43a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00019.jpg"
+    },
+    {
+      "frame": 20,
+      "file": "data/images/MVI_20032/img00020.jpg",
+      "bytes": 63630,
+      "sha256": "62c8f0911313e8cf91f410ca6e242bad9754923d1031e9913778e3ff211690f8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00020.jpg"
+    },
+    {
+      "frame": 21,
+      "file": "data/images/MVI_20032/img00021.jpg",
+      "bytes": 63350,
+      "sha256": "d52fd104f117a003cdd228c96472733b9056b04d9ec39291f6c6168822d1a73c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00021.jpg"
+    },
+    {
+      "frame": 22,
+      "file": "data/images/MVI_20032/img00022.jpg",
+      "bytes": 62813,
+      "sha256": "81fcd8618d76b1551144777810ca1e8e1293af345483ca97f14e0b0ee1265219",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00022.jpg"
+    },
+    {
+      "frame": 23,
+      "file": "data/images/MVI_20032/img00023.jpg",
+      "bytes": 63731,
+      "sha256": "94e90bac42adab03015bd2e78aaf39401333037fe754cbbf5c520af88895472d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00023.jpg"
+    },
+    {
+      "frame": 24,
+      "file": "data/images/MVI_20032/img00024.jpg",
+      "bytes": 63825,
+      "sha256": "d3df438afc980c3251c9300112bf8694e80264596e8b31d1a0dda1bb0ae40efc",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00024.jpg"
+    },
+    {
+      "frame": 25,
+      "file": "data/images/MVI_20032/img00025.jpg",
+      "bytes": 63764,
+      "sha256": "f1747fa77878f6dd3e394ceded73325df8f45252007784feddf60eb95a06156a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00025.jpg"
+    },
+    {
+      "frame": 26,
+      "file": "data/images/MVI_20032/img00026.jpg",
+      "bytes": 63967,
+      "sha256": "4b85e8b63b6c64079913414dfb45ae00173fdd34f460f8cd76a72d34b3020628",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00026.jpg"
+    },
+    {
+      "frame": 27,
+      "file": "data/images/MVI_20032/img00027.jpg",
+      "bytes": 63123,
+      "sha256": "0fae46e40a448ebfbd206d081d877187702860b9f94c1a11036f310c8e2e5684",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00027.jpg"
+    },
+    {
+      "frame": 28,
+      "file": "data/images/MVI_20032/img00028.jpg",
+      "bytes": 63880,
+      "sha256": "203d91ae9f865343c5d52bb01485c31a1978beaf0b1bed911ca1d8717decbc54",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00028.jpg"
+    },
+    {
+      "frame": 29,
+      "file": "data/images/MVI_20032/img00029.jpg",
+      "bytes": 63781,
+      "sha256": "0b6f663d3480c67618db2dab5054b0d9d1601ed93cfef87c853e62dd4634a9bb",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00029.jpg"
+    },
+    {
+      "frame": 30,
+      "file": "data/images/MVI_20032/img00030.jpg",
+      "bytes": 63280,
+      "sha256": "58b58018e21be0d4d17369aa0e261c1e2f82721acef13390ab81ecffb5f25bb3",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00030.jpg"
+    },
+    {
+      "frame": 31,
+      "file": "data/images/MVI_20032/img00031.jpg",
+      "bytes": 63070,
+      "sha256": "6fc310ba4fb81978ef9892a26290ceabefa1217e0823c4fc755265b18a6bda52",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00031.jpg"
+    },
+    {
+      "frame": 32,
+      "file": "data/images/MVI_20032/img00032.jpg",
+      "bytes": 63539,
+      "sha256": "cb1030f95d8493d693ca2ae25bf4907da7965f40f62a6c212da5e6585692dfa9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00032.jpg"
+    },
+    {
+      "frame": 33,
+      "file": "data/images/MVI_20032/img00033.jpg",
+      "bytes": 64017,
+      "sha256": "3af27b2175b3c5cbe19429aeb65b3fb2bc253a02e5c92043feccc61793bc60f7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00033.jpg"
+    },
+    {
+      "frame": 34,
+      "file": "data/images/MVI_20032/img00034.jpg",
+      "bytes": 63317,
+      "sha256": "728dc5ff29342414147e503200aad18570fd125e1af658065b92a3624400403f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00034.jpg"
+    },
+    {
+      "frame": 35,
+      "file": "data/images/MVI_20032/img00035.jpg",
+      "bytes": 63735,
+      "sha256": "356aaf9deb9838e390c2f9cce8bfe1e730590b5a43858a34f974fe128a9e6716",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00035.jpg"
+    },
+    {
+      "frame": 36,
+      "file": "data/images/MVI_20032/img00036.jpg",
+      "bytes": 64060,
+      "sha256": "65b4a2985d4933184f6108bd7776eef99875891a68dcd55876242c7ee66fc92a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00036.jpg"
+    },
+    {
+      "frame": 37,
+      "file": "data/images/MVI_20032/img00037.jpg",
+      "bytes": 63857,
+      "sha256": "fe1e15d9474c2097309b849833d83ac049683d11374b7ea891fe8366116d12b0",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00037.jpg"
+    },
+    {
+      "frame": 38,
+      "file": "data/images/MVI_20032/img00038.jpg",
+      "bytes": 63753,
+      "sha256": "b85ac0bd0f168ba895de54e9becdef0cecb85a93edf0cf310f135bd6cf14d981",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00038.jpg"
+    },
+    {
+      "frame": 39,
+      "file": "data/images/MVI_20032/img00039.jpg",
+      "bytes": 63772,
+      "sha256": "7e943df13105df88eb9460b6e1321d48ef11914925e3dd0085fa6cb597dfd59e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00039.jpg"
+    },
+    {
+      "frame": 40,
+      "file": "data/images/MVI_20032/img00040.jpg",
+      "bytes": 63642,
+      "sha256": "206ded37d328e42126ee744ea08a5ec3bed4e829d0e304f2a49d41e64daa17b7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00040.jpg"
+    },
+    {
+      "frame": 41,
+      "file": "data/images/MVI_20032/img00041.jpg",
+      "bytes": 63565,
+      "sha256": "f66a2bf40089bceca11ace02a3698361ad1a386b81cc3b46871682dfc89bc1c8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00041.jpg"
+    },
+    {
+      "frame": 42,
+      "file": "data/images/MVI_20032/img00042.jpg",
+      "bytes": 61653,
+      "sha256": "fb997f635760d45f5fc2de7199687d61e94cbf178eb81b51b63e5278e0c14233",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00042.jpg"
+    },
+    {
+      "frame": 43,
+      "file": "data/images/MVI_20032/img00043.jpg",
+      "bytes": 63371,
+      "sha256": "433c6ca33f24578f00c3db99cac7fa687cc26a37487199852e56ae902cc8aa3a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00043.jpg"
+    },
+    {
+      "frame": 44,
+      "file": "data/images/MVI_20032/img00044.jpg",
+      "bytes": 63572,
+      "sha256": "38f68f97aacf98d721e233a5282bd9190d9e93b41d1cee12435a01e0cb4c5ac7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00044.jpg"
+    },
+    {
+      "frame": 45,
+      "file": "data/images/MVI_20032/img00045.jpg",
+      "bytes": 63472,
+      "sha256": "b619918d6e0350af42a3c645d8ab0646c7d4699a3775ca49e35f3192291adeae",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00045.jpg"
+    },
+    {
+      "frame": 46,
+      "file": "data/images/MVI_20032/img00046.jpg",
+      "bytes": 63081,
+      "sha256": "1792abed214729955b9ce3540732084243e4e79eff40ddfef66cbb4bafb39c90",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00046.jpg"
+    },
+    {
+      "frame": 47,
+      "file": "data/images/MVI_20032/img00047.jpg",
+      "bytes": 63588,
+      "sha256": "408e9e26b237ec7249cd00ac77a5f8f70df60adc61d8aa50346361cc2d28fa2e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00047.jpg"
+    },
+    {
+      "frame": 48,
+      "file": "data/images/MVI_20032/img00048.jpg",
+      "bytes": 63870,
+      "sha256": "68919e776cc03634ee1176470ff8caabf9c6107b4def10674c53e2b17c586d81",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00048.jpg"
+    },
+    {
+      "frame": 49,
+      "file": "data/images/MVI_20032/img00049.jpg",
+      "bytes": 63928,
+      "sha256": "6e7034c608fd7a1b10540a125870a23907be0caa3e2f7ab15d32ca5856663b74",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00049.jpg"
+    },
+    {
+      "frame": 50,
+      "file": "data/images/MVI_20032/img00050.jpg",
+      "bytes": 64080,
+      "sha256": "40d09ec2e125a7b51fb3ad68555ead93d288ab23ac7e0139156268e7ad4b70a6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00050.jpg"
+    },
+    {
+      "frame": 51,
+      "file": "data/images/MVI_20032/img00051.jpg",
+      "bytes": 63553,
+      "sha256": "8c052d6b680c63d278ee1057de9f3028d885f92ece4ceaa5461c2780b4886200",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00051.jpg"
+    },
+    {
+      "frame": 52,
+      "file": "data/images/MVI_20032/img00052.jpg",
+      "bytes": 63673,
+      "sha256": "f2d96119f95e33b4d51c3e1d709c5fc424625ad70dd6cfd7c481a3c9f7246e32",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00052.jpg"
+    },
+    {
+      "frame": 53,
+      "file": "data/images/MVI_20032/img00053.jpg",
+      "bytes": 62794,
+      "sha256": "c8ee449a1185c690219e5b6637bce73f8bf9662950966a09a093a065477195e0",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00053.jpg"
+    },
+    {
+      "frame": 54,
+      "file": "data/images/MVI_20032/img00054.jpg",
+      "bytes": 62686,
+      "sha256": "bf20916860a2e3dbbb051d3dac66f411bb35ebaee3c39c7fc2c603f4c097fb18",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00054.jpg"
+    },
+    {
+      "frame": 55,
+      "file": "data/images/MVI_20032/img00055.jpg",
+      "bytes": 63613,
+      "sha256": "a4a2a667d4bfca62d2393538d3ab176deb0268ef434d7734dc4816084a8f7bd0",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00055.jpg"
+    },
+    {
+      "frame": 56,
+      "file": "data/images/MVI_20032/img00056.jpg",
+      "bytes": 63703,
+      "sha256": "000d9a16f755d035258e79b587cf3ed50bf8137e580ef1d6d7a15fb7de1a0205",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00056.jpg"
+    },
+    {
+      "frame": 57,
+      "file": "data/images/MVI_20032/img00057.jpg",
+      "bytes": 62683,
+      "sha256": "9c18f7b6f9dff0609caea1447534a3851fc1d0a7fafe30d5a3033d9586eaa477",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00057.jpg"
+    },
+    {
+      "frame": 58,
+      "file": "data/images/MVI_20032/img00058.jpg",
+      "bytes": 62318,
+      "sha256": "dc8c994664eb5cc6a316ef981bccf4bdbbd8eeffbdd62152b8b99187c0820d03",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00058.jpg"
+    },
+    {
+      "frame": 59,
+      "file": "data/images/MVI_20032/img00059.jpg",
+      "bytes": 63075,
+      "sha256": "d3cddee125702a97e4ea594606376c4deb9cc390b71293b99f15a5c09575ff9a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00059.jpg"
+    },
+    {
+      "frame": 60,
+      "file": "data/images/MVI_20032/img00060.jpg",
+      "bytes": 63473,
+      "sha256": "56c59da4b1ee13eb2bd13c990387d2071cb341f03851510615c6a42073f46b54",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00060.jpg"
+    },
+    {
+      "frame": 61,
+      "file": "data/images/MVI_20032/img00061.jpg",
+      "bytes": 62682,
+      "sha256": "d8e6d956a2164cb33979fac36e9123da40d84c4571621116488368875b48dcad",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00061.jpg"
+    },
+    {
+      "frame": 62,
+      "file": "data/images/MVI_20032/img00062.jpg",
+      "bytes": 63576,
+      "sha256": "2dd1d3fda81861935c7492c2eea449ce655466ea417aa9c89b9905feaff142f1",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00062.jpg"
+    },
+    {
+      "frame": 63,
+      "file": "data/images/MVI_20032/img00063.jpg",
+      "bytes": 62370,
+      "sha256": "d305f9514755ec88bc049d6b083653b5283ea8c3256d755e746af83fe960ff2a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00063.jpg"
+    },
+    {
+      "frame": 64,
+      "file": "data/images/MVI_20032/img00064.jpg",
+      "bytes": 62395,
+      "sha256": "aa97f49e97937f1773a8c8431d123fe3221b5adac1ad2d126c9ae906fff6d582",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00064.jpg"
+    },
+    {
+      "frame": 65,
+      "file": "data/images/MVI_20032/img00065.jpg",
+      "bytes": 62771,
+      "sha256": "a47677290d4eb0b4c88436a00d0b423131e6cd4a6ff36bea07e31f946994f6b8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00065.jpg"
+    },
+    {
+      "frame": 66,
+      "file": "data/images/MVI_20032/img00066.jpg",
+      "bytes": 63436,
+      "sha256": "94de83a2e942e9702d763aa5b68f08779060d5762f84289d89761c001318c200",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00066.jpg"
+    },
+    {
+      "frame": 67,
+      "file": "data/images/MVI_20032/img00067.jpg",
+      "bytes": 63475,
+      "sha256": "a16caa3fe49afd57a10fd7f90918ed201c8d0df7a1ba94150e2b5cd617f8c58d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00067.jpg"
+    },
+    {
+      "frame": 68,
+      "file": "data/images/MVI_20032/img00068.jpg",
+      "bytes": 63751,
+      "sha256": "296d196c06960dbb5a77ee9dcf82491b059049f9624a355d27f13d69b959d454",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00068.jpg"
+    },
+    {
+      "frame": 69,
+      "file": "data/images/MVI_20032/img00069.jpg",
+      "bytes": 61406,
+      "sha256": "1ec723653414cb80cb23cac48d946db1ebeb232dcccf91dacb06224b1b19be4c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00069.jpg"
+    },
+    {
+      "frame": 70,
+      "file": "data/images/MVI_20032/img00070.jpg",
+      "bytes": 62533,
+      "sha256": "d9a594ab6e44902e5c0846be06c042d87257b129babdd39a8a3a546806eb4e2a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00070.jpg"
+    },
+    {
+      "frame": 71,
+      "file": "data/images/MVI_20032/img00071.jpg",
+      "bytes": 63279,
+      "sha256": "9c5abaf82f18af0dc62183105bab6126fad8dc488131fce15b61b47f6d78d774",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00071.jpg"
+    },
+    {
+      "frame": 72,
+      "file": "data/images/MVI_20032/img00072.jpg",
+      "bytes": 62749,
+      "sha256": "526414203c12781add16da2418278367a2f4fa3448ac61f5bd78682362e45d1e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00072.jpg"
+    },
+    {
+      "frame": 73,
+      "file": "data/images/MVI_20032/img00073.jpg",
+      "bytes": 61601,
+      "sha256": "fb1df83a9d898b886748bd03d9dbed43813774cd8c0954436a7a2524fbe3dcbe",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00073.jpg"
+    },
+    {
+      "frame": 74,
+      "file": "data/images/MVI_20032/img00074.jpg",
+      "bytes": 57639,
+      "sha256": "9420d88aafabb6f98c0be819d0a71d0914db2464e315e520c5776e77e57d4d8f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00074.jpg"
+    },
+    {
+      "frame": 75,
+      "file": "data/images/MVI_20032/img00075.jpg",
+      "bytes": 60786,
+      "sha256": "4b494f1c6e1c9084debac393125d2e5c247953cbb5792802c1f04764ca57d215",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00075.jpg"
+    },
+    {
+      "frame": 76,
+      "file": "data/images/MVI_20032/img00076.jpg",
+      "bytes": 61672,
+      "sha256": "4c292389b0ad7ae4b5f0f7fa667269b4e6d93d53655b21e7448325dba971e4de",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00076.jpg"
+    },
+    {
+      "frame": 77,
+      "file": "data/images/MVI_20032/img00077.jpg",
+      "bytes": 63115,
+      "sha256": "e7375ecbcbb534b212b83814f60ebffd27c4dd51da4716210a550c11de511f21",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00077.jpg"
+    },
+    {
+      "frame": 78,
+      "file": "data/images/MVI_20032/img00078.jpg",
+      "bytes": 63070,
+      "sha256": "6bfa81023235e48942618548b6b0de858a4617e22d21e2ca2f377399a3e5e0c5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00078.jpg"
+    },
+    {
+      "frame": 79,
+      "file": "data/images/MVI_20032/img00079.jpg",
+      "bytes": 62826,
+      "sha256": "138054b60a0995b7fb8d559126f987ba0c8bb55533327ff9f33f2fd7a6f9ed47",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00079.jpg"
+    },
+    {
+      "frame": 80,
+      "file": "data/images/MVI_20032/img00080.jpg",
+      "bytes": 63301,
+      "sha256": "75043829d91d9c9ac9dbbbe8af745c79574899e9c37122a91f29e0cc7d4e4201",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00080.jpg"
+    },
+    {
+      "frame": 81,
+      "file": "data/images/MVI_20032/img00081.jpg",
+      "bytes": 61005,
+      "sha256": "53d2e16d792c494866b336729fa7bd676c210f03800ebaf35f43ae2632eb63c5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00081.jpg"
+    },
+    {
+      "frame": 82,
+      "file": "data/images/MVI_20032/img00082.jpg",
+      "bytes": 62644,
+      "sha256": "d99af522b4ebfb7cf886a70b76e34afd3bfe658a005e9c43521ee64109ae7d93",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00082.jpg"
+    },
+    {
+      "frame": 83,
+      "file": "data/images/MVI_20032/img00083.jpg",
+      "bytes": 63379,
+      "sha256": "964efbae225ede1dd317510b8cc414b897f92ce4ca318154b8d62d3ead8717c6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00083.jpg"
+    },
+    {
+      "frame": 84,
+      "file": "data/images/MVI_20032/img00084.jpg",
+      "bytes": 62210,
+      "sha256": "01d2e9c7389e21a012f025e934220fe81d642654ee97da5088829a0bb29e4ca3",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00084.jpg"
+    },
+    {
+      "frame": 85,
+      "file": "data/images/MVI_20032/img00085.jpg",
+      "bytes": 63559,
+      "sha256": "bb54444ae09a24d768798c0eeebaac49bb2b5145cb0327a670c9b70ea916a260",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00085.jpg"
+    },
+    {
+      "frame": 86,
+      "file": "data/images/MVI_20032/img00086.jpg",
+      "bytes": 63837,
+      "sha256": "004ccaacf608ae59da1c8b8634fbd2be503c71217a6f1530eae1a51ec09472f1",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00086.jpg"
+    },
+    {
+      "frame": 87,
+      "file": "data/images/MVI_20032/img00087.jpg",
+      "bytes": 61785,
+      "sha256": "c44ffa9bac4e6b96b479ecaa2f4b30e3078e06a16a0fcfbad6fe5a79a8113117",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00087.jpg"
+    },
+    {
+      "frame": 88,
+      "file": "data/images/MVI_20032/img00088.jpg",
+      "bytes": 62632,
+      "sha256": "3e0618387ef2ab99863f65cc611c01ba4c04cbecf362592b02a0e85673c64b40",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00088.jpg"
+    },
+    {
+      "frame": 89,
+      "file": "data/images/MVI_20032/img00089.jpg",
+      "bytes": 63096,
+      "sha256": "2ff52b89239318228770d23942d043a7be6e869eb53407f05e708880f4179ff0",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00089.jpg"
+    },
+    {
+      "frame": 90,
+      "file": "data/images/MVI_20032/img00090.jpg",
+      "bytes": 63026,
+      "sha256": "b77e832dd73ad47003d9be12a24a7275f90317710bcafa97896c654507375873",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00090.jpg"
+    },
+    {
+      "frame": 91,
+      "file": "data/images/MVI_20032/img00091.jpg",
+      "bytes": 60227,
+      "sha256": "a627cea20d4db58e3dde2df2f617264b804acaa7588b10e6281639fff2d70190",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00091.jpg"
+    },
+    {
+      "frame": 92,
+      "file": "data/images/MVI_20032/img00092.jpg",
+      "bytes": 62441,
+      "sha256": "89958a69fe4a790d451428e85543966addbb5ef5d5575e96521755b98db0c8f5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00092.jpg"
+    },
+    {
+      "frame": 93,
+      "file": "data/images/MVI_20032/img00093.jpg",
+      "bytes": 60922,
+      "sha256": "38e5127d2744a27ba2449844d4d18f741835926692b47808aefd6c12ed879061",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00093.jpg"
+    },
+    {
+      "frame": 94,
+      "file": "data/images/MVI_20032/img00094.jpg",
+      "bytes": 61791,
+      "sha256": "243e08a13f6dd143cda07855018def2a3063179bebade477999a1421287526d9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00094.jpg"
+    },
+    {
+      "frame": 95,
+      "file": "data/images/MVI_20032/img00095.jpg",
+      "bytes": 62211,
+      "sha256": "6b5559b4915d4f444cf2ceb0fb857a6570b47498269362b4c25882641363129c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00095.jpg"
+    },
+    {
+      "frame": 96,
+      "file": "data/images/MVI_20032/img00096.jpg",
+      "bytes": 61643,
+      "sha256": "6571310812584d28722b971fac4e9a8ff748f6b0c0a8a9e2e1eef27aac984d34",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00096.jpg"
+    },
+    {
+      "frame": 97,
+      "file": "data/images/MVI_20032/img00097.jpg",
+      "bytes": 62664,
+      "sha256": "61af2cbcc970816eb1a0e21be2779088731bbfba66d91f93a61096a4fef1d038",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00097.jpg"
+    },
+    {
+      "frame": 98,
+      "file": "data/images/MVI_20032/img00098.jpg",
+      "bytes": 62592,
+      "sha256": "d146cbc4b63ac630d7644489b2588511ae36b25b2898479d745077fe85ddffc5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00098.jpg"
+    },
+    {
+      "frame": 99,
+      "file": "data/images/MVI_20032/img00099.jpg",
+      "bytes": 62123,
+      "sha256": "6deb7409de426c84d9e30e189a6540eac7049fc5bd09ff41cf719a31b4402b2a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00099.jpg"
+    },
+    {
+      "frame": 100,
+      "file": "data/images/MVI_20032/img00100.jpg",
+      "bytes": 59638,
+      "sha256": "5c564a0f984d9e37ce4615eacb1e8395ec6b9ebb4de8e03e2277360222166425",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00100.jpg"
+    },
+    {
+      "frame": 101,
+      "file": "data/images/MVI_20032/img00101.jpg",
+      "bytes": 61815,
+      "sha256": "c8d1e801ece935d7f4ef0a9fdcd53a31795a215eb44ec63878d8c770c5a21b1d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00101.jpg"
+    },
+    {
+      "frame": 102,
+      "file": "data/images/MVI_20032/img00102.jpg",
+      "bytes": 62253,
+      "sha256": "cca5e3594e918d8554df4ec31763783dfd09cfdbeab3e025ef4c8d5790290d7c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00102.jpg"
+    },
+    {
+      "frame": 103,
+      "file": "data/images/MVI_20032/img00103.jpg",
+      "bytes": 62526,
+      "sha256": "68bfe16aeddba9c6dc5cccaf481ceb887cd696bcb00714e11d23d2b265016d5b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00103.jpg"
+    },
+    {
+      "frame": 104,
+      "file": "data/images/MVI_20032/img00104.jpg",
+      "bytes": 62395,
+      "sha256": "7816102d05a7ebc3db0c1a89584c0f9306672792ee821d3e9e499b58713ea73d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00104.jpg"
+    },
+    {
+      "frame": 105,
+      "file": "data/images/MVI_20032/img00105.jpg",
+      "bytes": 62069,
+      "sha256": "d837fa5b52f8b105b578b32b1472149b3bded229b9c3d17feeeecfba2224d834",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00105.jpg"
+    },
+    {
+      "frame": 106,
+      "file": "data/images/MVI_20032/img00106.jpg",
+      "bytes": 61355,
+      "sha256": "78bd7245b9d1dea4efec3268fe42393a2d6c9b2492419a544792a6a8562f7f45",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00106.jpg"
+    },
+    {
+      "frame": 107,
+      "file": "data/images/MVI_20032/img00107.jpg",
+      "bytes": 61694,
+      "sha256": "c19dc7e9098ccdb3d09b4e61c20be756be81248da65f6998b7e08ef6c2d85a46",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00107.jpg"
+    },
+    {
+      "frame": 108,
+      "file": "data/images/MVI_20032/img00108.jpg",
+      "bytes": 60910,
+      "sha256": "72dec6476b2e62b2d58ca19e9138edb396fda09141e70a7598980f309358e399",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00108.jpg"
+    },
+    {
+      "frame": 109,
+      "file": "data/images/MVI_20032/img00109.jpg",
+      "bytes": 60601,
+      "sha256": "115f7996d302cb08f505068ff800efed97e67f50cd14d4319f08eb0829ea3142",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00109.jpg"
+    },
+    {
+      "frame": 110,
+      "file": "data/images/MVI_20032/img00110.jpg",
+      "bytes": 59561,
+      "sha256": "584233f6b1a64602aa2078a82413ede56a619eddd25f5cc841d1d313b1c380ba",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00110.jpg"
+    },
+    {
+      "frame": 111,
+      "file": "data/images/MVI_20032/img00111.jpg",
+      "bytes": 61773,
+      "sha256": "c5368a5ecfa71d7790c003f1d213877aedee1eef15d6d4532a6d420da1a920f0",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00111.jpg"
+    },
+    {
+      "frame": 112,
+      "file": "data/images/MVI_20032/img00112.jpg",
+      "bytes": 62013,
+      "sha256": "595e7e756f7b0dc685e5a0b33590a858c595896b8747439d8c4204979730c683",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00112.jpg"
+    },
+    {
+      "frame": 113,
+      "file": "data/images/MVI_20032/img00113.jpg",
+      "bytes": 62519,
+      "sha256": "062f9d73315f7f2cc582dca3fb0cc80ff15c97c294199af7c3e20840ccc63489",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00113.jpg"
+    },
+    {
+      "frame": 114,
+      "file": "data/images/MVI_20032/img00114.jpg",
+      "bytes": 61833,
+      "sha256": "7978e2d2dab7474d8b1d5b153772f02efe461891b78980ffd6ec89006fa3ce2b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00114.jpg"
+    },
+    {
+      "frame": 115,
+      "file": "data/images/MVI_20032/img00115.jpg",
+      "bytes": 61799,
+      "sha256": "aadc92014324710174ecfc932a5cf7326387e678ca6d4d2bc33723e571e3b902",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00115.jpg"
+    },
+    {
+      "frame": 116,
+      "file": "data/images/MVI_20032/img00116.jpg",
+      "bytes": 62032,
+      "sha256": "45dc34a7e3788b6a0f42964de03a6f6f824cb2b2ee123936319b9f794904434a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00116.jpg"
+    },
+    {
+      "frame": 117,
+      "file": "data/images/MVI_20032/img00117.jpg",
+      "bytes": 62348,
+      "sha256": "6a01b7c3e9909645d79759527c977d6ba223bf5d775f57807fca227152246330",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00117.jpg"
+    },
+    {
+      "frame": 118,
+      "file": "data/images/MVI_20032/img00118.jpg",
+      "bytes": 60122,
+      "sha256": "4d05bb705a35e05f2a2131ea59a04de24625e9de91479cf0946a47da817dbfab",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00118.jpg"
+    },
+    {
+      "frame": 119,
+      "file": "data/images/MVI_20032/img00119.jpg",
+      "bytes": 60850,
+      "sha256": "f186044e56b5b872e8f38b91f26ff42663c78220013b74b9d90873e1c3ef0f21",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00119.jpg"
+    },
+    {
+      "frame": 120,
+      "file": "data/images/MVI_20032/img00120.jpg",
+      "bytes": 61767,
+      "sha256": "01b160b4e066ae0037b62e5c655e2df4f2d090e326e1783a466147977ea6a96f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00120.jpg"
+    },
+    {
+      "frame": 121,
+      "file": "data/images/MVI_20032/img00121.jpg",
+      "bytes": 61932,
+      "sha256": "c71ac0c42b93205d67f9baa5e1f9be3be7cd6b7cb711c219af1396fc93b8ed6d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00121.jpg"
+    },
+    {
+      "frame": 122,
+      "file": "data/images/MVI_20032/img00122.jpg",
+      "bytes": 62228,
+      "sha256": "f53d43212e4cb941fd7318be9bf50ab68b5fe299c48af7643369af699f3779ff",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00122.jpg"
+    },
+    {
+      "frame": 123,
+      "file": "data/images/MVI_20032/img00123.jpg",
+      "bytes": 62439,
+      "sha256": "8f11560ee8fa15bbbf628065734e35831a924c51c2b5c626d3c10e3c9d16e123",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00123.jpg"
+    },
+    {
+      "frame": 124,
+      "file": "data/images/MVI_20032/img00124.jpg",
+      "bytes": 62322,
+      "sha256": "c9acbcf13ae470c6de130a67019e5827d652b810ac561cb331d5686e40af2951",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00124.jpg"
+    },
+    {
+      "frame": 125,
+      "file": "data/images/MVI_20032/img00125.jpg",
+      "bytes": 58719,
+      "sha256": "8ca373f76648840e94fdaf9b3939849d153b06a1b32f6d52ecad353ad7ed60a3",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00125.jpg"
+    },
+    {
+      "frame": 126,
+      "file": "data/images/MVI_20032/img00126.jpg",
+      "bytes": 61641,
+      "sha256": "abda9685cf0a70abcfff8317a252ed59091162e13efc245ec07be0ac2ab63545",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00126.jpg"
+    },
+    {
+      "frame": 127,
+      "file": "data/images/MVI_20032/img00127.jpg",
+      "bytes": 61030,
+      "sha256": "4e698b0c08ae02696497dfff220e9ecf1122fed5ef54ea77080c32b5920d603b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00127.jpg"
+    },
+    {
+      "frame": 128,
+      "file": "data/images/MVI_20032/img00128.jpg",
+      "bytes": 62502,
+      "sha256": "7ca670415c6b02cca6cedb5e779e63a16dd309576e2516a22e8bd54fc15be9f6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00128.jpg"
+    },
+    {
+      "frame": 129,
+      "file": "data/images/MVI_20032/img00129.jpg",
+      "bytes": 62675,
+      "sha256": "ca3a119f69e13620138fadcdb56851659eaa614db505aed13bd40cabb149601a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00129.jpg"
+    },
+    {
+      "frame": 130,
+      "file": "data/images/MVI_20032/img00130.jpg",
+      "bytes": 61393,
+      "sha256": "a3b786d668ecf02f172502d9fa2eb7001199a013aa71ad69a88281155491060b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00130.jpg"
+    },
+    {
+      "frame": 131,
+      "file": "data/images/MVI_20032/img00131.jpg",
+      "bytes": 61957,
+      "sha256": "de1ff098baf59708595daae93fd4158038993cd4c8eecdd8306fca772cb6958f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00131.jpg"
+    },
+    {
+      "frame": 132,
+      "file": "data/images/MVI_20032/img00132.jpg",
+      "bytes": 61567,
+      "sha256": "0ddcd30842fad9ccca3749a08f5d98cec6f6dd7be39fb0fdaee94d4c499657b5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00132.jpg"
+    },
+    {
+      "frame": 133,
+      "file": "data/images/MVI_20032/img00133.jpg",
+      "bytes": 62729,
+      "sha256": "dc37c4366ea1a935a65a93718bae3da454a55d45ad46e2bfe7dab4fadf1a15e8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00133.jpg"
+    },
+    {
+      "frame": 134,
+      "file": "data/images/MVI_20032/img00134.jpg",
+      "bytes": 62859,
+      "sha256": "33e2f620b4deab220ec3c585c089cc46a766fb28cc4ce23e08bc8d27983d57db",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00134.jpg"
+    },
+    {
+      "frame": 135,
+      "file": "data/images/MVI_20032/img00135.jpg",
+      "bytes": 61512,
+      "sha256": "83496401743a391115cfe924b0012601b50bab1cf8ad3ebbc8b2014f90d02090",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00135.jpg"
+    },
+    {
+      "frame": 136,
+      "file": "data/images/MVI_20032/img00136.jpg",
+      "bytes": 62025,
+      "sha256": "cd70574857128fb06df0b8382e0bde7bb7e3d3ae23eda87e3026b287e60eff2d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00136.jpg"
+    },
+    {
+      "frame": 137,
+      "file": "data/images/MVI_20032/img00137.jpg",
+      "bytes": 62646,
+      "sha256": "298d943f257f8ad1de07f18e4d4d0cd33ffe920914d3a5d71d1b5441d5958fb9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00137.jpg"
+    },
+    {
+      "frame": 138,
+      "file": "data/images/MVI_20032/img00138.jpg",
+      "bytes": 62790,
+      "sha256": "5105ff228ad4dfb2fa9478a64d0b4c49918288fe99c4999d5902439f77cd7a24",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00138.jpg"
+    },
+    {
+      "frame": 139,
+      "file": "data/images/MVI_20032/img00139.jpg",
+      "bytes": 62779,
+      "sha256": "604bb3178e9a4a6c2de3e194583bd67c541888fdb706eef74688a5d20f2b752c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00139.jpg"
+    },
+    {
+      "frame": 140,
+      "file": "data/images/MVI_20032/img00140.jpg",
+      "bytes": 62609,
+      "sha256": "1edde769e0679e54ec2856a1203b3b3a7213cc9a4a03656b7121e5b8bacafeaf",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00140.jpg"
+    },
+    {
+      "frame": 141,
+      "file": "data/images/MVI_20032/img00141.jpg",
+      "bytes": 62361,
+      "sha256": "a73704fb5fb3cc7aec513d5edd85151657b7b098c406f0dec8e2891d5f71a8d8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00141.jpg"
+    },
+    {
+      "frame": 142,
+      "file": "data/images/MVI_20032/img00142.jpg",
+      "bytes": 60516,
+      "sha256": "17f1ba06697e86ea3424f3862979e743464b07d38ae2de17e5be216a2e018d25",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00142.jpg"
+    },
+    {
+      "frame": 143,
+      "file": "data/images/MVI_20032/img00143.jpg",
+      "bytes": 62514,
+      "sha256": "6ae5f0194fab27b707069822a70fa47d75105c3e783216103b1549a51f8f0b3f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00143.jpg"
+    },
+    {
+      "frame": 144,
+      "file": "data/images/MVI_20032/img00144.jpg",
+      "bytes": 62821,
+      "sha256": "5e81bf61ba4f2ec3ed3b00dacd2f1185fb9e61a7947ffb37528f5efd62f0be8c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00144.jpg"
+    },
+    {
+      "frame": 145,
+      "file": "data/images/MVI_20032/img00145.jpg",
+      "bytes": 62982,
+      "sha256": "53ea3d2fe65ce194df430bf9d755cfc554e5f8d9d5adc75abb4eb7e2149dd109",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00145.jpg"
+    },
+    {
+      "frame": 146,
+      "file": "data/images/MVI_20032/img00146.jpg",
+      "bytes": 63072,
+      "sha256": "6297e63586bd5bc2df34cf5499ea0031974db496e584a4df979f2ee41776f041",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00146.jpg"
+    },
+    {
+      "frame": 147,
+      "file": "data/images/MVI_20032/img00147.jpg",
+      "bytes": 59520,
+      "sha256": "902df26e949d57e1dfdddc5278bbfae5c9992405ff9832538f5281a232b80f4e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00147.jpg"
+    },
+    {
+      "frame": 148,
+      "file": "data/images/MVI_20032/img00148.jpg",
+      "bytes": 61095,
+      "sha256": "f41a707090340bbc3c0f36c907a01dbbfd2a0806505d553eb6606c79340ac0a4",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00148.jpg"
+    },
+    {
+      "frame": 149,
+      "file": "data/images/MVI_20032/img00149.jpg",
+      "bytes": 55345,
+      "sha256": "1fe8b360c1086f9b6b00dd83797ccd9bf83f960aa375d0a9ad4f4f5d53386872",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00149.jpg"
+    },
+    {
+      "frame": 150,
+      "file": "data/images/MVI_20032/img00150.jpg",
+      "bytes": 59394,
+      "sha256": "7311fdd1eaf313d5913b851132ec139cbf881ca42ca43bd8f5c801c4d24d7c1f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00150.jpg"
+    },
+    {
+      "frame": 151,
+      "file": "data/images/MVI_20032/img00151.jpg",
+      "bytes": 61760,
+      "sha256": "82525d2dc52756358efacf412dfaedfc58a3a0ab549514abf44fc176eff2f2aa",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00151.jpg"
+    },
+    {
+      "frame": 152,
+      "file": "data/images/MVI_20032/img00152.jpg",
+      "bytes": 60631,
+      "sha256": "70ef298232fc89dcda367e9eda80e7edfa6fc984c1849b15aa97b2d1bf807355",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00152.jpg"
+    },
+    {
+      "frame": 153,
+      "file": "data/images/MVI_20032/img00153.jpg",
+      "bytes": 61746,
+      "sha256": "155b80b8ae9f3e56f739d145d22055f93d289a3ff240b6ef0e5ee14365e5de7d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00153.jpg"
+    },
+    {
+      "frame": 154,
+      "file": "data/images/MVI_20032/img00154.jpg",
+      "bytes": 60912,
+      "sha256": "95bc272ea06798209053556fdeea099688ccbed05239be3ebc677f3850a27929",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00154.jpg"
+    },
+    {
+      "frame": 155,
+      "file": "data/images/MVI_20032/img00155.jpg",
+      "bytes": 62922,
+      "sha256": "b56fea74a8cae0fdbbec46c49e58f94a8953b3f19b033c7be3f58b46cc4d98f4",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00155.jpg"
+    },
+    {
+      "frame": 156,
+      "file": "data/images/MVI_20032/img00156.jpg",
+      "bytes": 62856,
+      "sha256": "bb22d99098e3dcd27944d142bff57a2f0b0629b3c858714d27b952434f746044",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00156.jpg"
+    },
+    {
+      "frame": 157,
+      "file": "data/images/MVI_20032/img00157.jpg",
+      "bytes": 62112,
+      "sha256": "2e9f16c0be35520359885f3e751fc0990c8664c8bee32fbd85923121612ea408",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00157.jpg"
+    },
+    {
+      "frame": 158,
+      "file": "data/images/MVI_20032/img00158.jpg",
+      "bytes": 62342,
+      "sha256": "0add8378d15334aba0863703c334b595a3f791088989229ac646bfe66cd9e604",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00158.jpg"
+    },
+    {
+      "frame": 159,
+      "file": "data/images/MVI_20032/img00159.jpg",
+      "bytes": 61505,
+      "sha256": "5c106f679b68ded46ba70983415ecb116b6c64df36c7048f1b078adae5eb750c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00159.jpg"
+    },
+    {
+      "frame": 160,
+      "file": "data/images/MVI_20032/img00160.jpg",
+      "bytes": 58690,
+      "sha256": "b366b2a4cb66be3a33f6dba7cd87976dff1b0697eb6cc37d76ad43b6a7223301",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00160.jpg"
+    },
+    {
+      "frame": 161,
+      "file": "data/images/MVI_20032/img00161.jpg",
+      "bytes": 61401,
+      "sha256": "063d07514071ca6b540fcddadf7e4e834f20a5ae14b95fa769a77ac425e0f87c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00161.jpg"
+    },
+    {
+      "frame": 162,
+      "file": "data/images/MVI_20032/img00162.jpg",
+      "bytes": 62138,
+      "sha256": "46c5b741ba21709702428da83c019c33375bfd8cca7b5ccdb388d2647f16781c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00162.jpg"
+    },
+    {
+      "frame": 163,
+      "file": "data/images/MVI_20032/img00163.jpg",
+      "bytes": 60097,
+      "sha256": "f4f9b67b70b0f5507b3db9c7773771f6bf1b3b1d319a3e86cc634038eb21fe6a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00163.jpg"
+    },
+    {
+      "frame": 164,
+      "file": "data/images/MVI_20032/img00164.jpg",
+      "bytes": 62719,
+      "sha256": "81ca811c76d5b2d01e85c5a8e1ae6fe0886ae5f9145c867b0079f0fa5541fffc",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00164.jpg"
+    },
+    {
+      "frame": 165,
+      "file": "data/images/MVI_20032/img00165.jpg",
+      "bytes": 61218,
+      "sha256": "f7ce550dc3935171bf5ff67a490ba68aae678bbf3d8c7620d9525ea3f6fe4615",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00165.jpg"
+    },
+    {
+      "frame": 166,
+      "file": "data/images/MVI_20032/img00166.jpg",
+      "bytes": 62499,
+      "sha256": "a5c4de782a2550419fa4394d5f8b61f80fc9a0f92301fbd3d7ce2141ffcede5f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00166.jpg"
+    },
+    {
+      "frame": 167,
+      "file": "data/images/MVI_20032/img00167.jpg",
+      "bytes": 63214,
+      "sha256": "5562b0d88d7d26366afa9c34fcd06da00c011613aa6c62f7988ddd1741fce103",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00167.jpg"
+    },
+    {
+      "frame": 168,
+      "file": "data/images/MVI_20032/img00168.jpg",
+      "bytes": 59607,
+      "sha256": "343ee674b4411079a858c0e172de6c6480d1da8bdffc5404eae864991d3ef79f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00168.jpg"
+    },
+    {
+      "frame": 169,
+      "file": "data/images/MVI_20032/img00169.jpg",
+      "bytes": 57794,
+      "sha256": "f6c2775c7ab75ab2c3cbe929dc58e13f31d4e9fd69c603226981457dc67b8f35",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00169.jpg"
+    },
+    {
+      "frame": 170,
+      "file": "data/images/MVI_20032/img00170.jpg",
+      "bytes": 57025,
+      "sha256": "24770a9aa26ec27c3c1549d8a6bedccba2cbac6e3f9c5181b7eaadfc2fdc8c22",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00170.jpg"
+    },
+    {
+      "frame": 171,
+      "file": "data/images/MVI_20032/img00171.jpg",
+      "bytes": 55278,
+      "sha256": "a70f844357fd67dabcac2d8f1d3d08721dca9c1d95895dbda56ebe8fe996c6e9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00171.jpg"
+    },
+    {
+      "frame": 172,
+      "file": "data/images/MVI_20032/img00172.jpg",
+      "bytes": 60282,
+      "sha256": "38584029d2c918edf8486c710e344f53373c7713c74402c7452a475bb27c3200",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00172.jpg"
+    },
+    {
+      "frame": 173,
+      "file": "data/images/MVI_20032/img00173.jpg",
+      "bytes": 58912,
+      "sha256": "bfa7c1759e9404bc4b2d52058895423c538026e13ea44570d8e07502b28be7d9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00173.jpg"
+    },
+    {
+      "frame": 174,
+      "file": "data/images/MVI_20032/img00174.jpg",
+      "bytes": 61283,
+      "sha256": "7b31da89701d7f1413da35bf5c1310405b64ea59f53515228bca726be59e10f7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00174.jpg"
+    },
+    {
+      "frame": 175,
+      "file": "data/images/MVI_20032/img00175.jpg",
+      "bytes": 62496,
+      "sha256": "2fff640e47b165811c57003def9f9287bc4460f21cc0246887abe54993ded95e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00175.jpg"
+    },
+    {
+      "frame": 176,
+      "file": "data/images/MVI_20032/img00176.jpg",
+      "bytes": 59383,
+      "sha256": "5ef02576f823da2a6ec2192720f8de2fabef103b4b49a5f379545336e5de797d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00176.jpg"
+    },
+    {
+      "frame": 177,
+      "file": "data/images/MVI_20032/img00177.jpg",
+      "bytes": 62541,
+      "sha256": "acfb866a1935494f710c07057a7d4ef5f3ad25611edfec78126ed93ec8eea037",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00177.jpg"
+    },
+    {
+      "frame": 178,
+      "file": "data/images/MVI_20032/img00178.jpg",
+      "bytes": 60552,
+      "sha256": "5bff5ce827d3560b86e4840f70ee180078bf4c6c6fd8b393bf647ec715bef890",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00178.jpg"
+    },
+    {
+      "frame": 179,
+      "file": "data/images/MVI_20032/img00179.jpg",
+      "bytes": 61838,
+      "sha256": "547ef0b0beefc3d107326ca16ff3b6708d6068be8fa0f420a3317619fd99f136",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00179.jpg"
+    },
+    {
+      "frame": 180,
+      "file": "data/images/MVI_20032/img00180.jpg",
+      "bytes": 62186,
+      "sha256": "5f9df528ffeb5a7f7e15db61c48a28ce6dc91d03e94e1d10a8b90d14a6272867",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00180.jpg"
+    },
+    {
+      "frame": 181,
+      "file": "data/images/MVI_20032/img00181.jpg",
+      "bytes": 61411,
+      "sha256": "4d424f1228872a9dd41297888fbd8ed682532db83d3ab481247c39805fc59cd2",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00181.jpg"
+    },
+    {
+      "frame": 182,
+      "file": "data/images/MVI_20032/img00182.jpg",
+      "bytes": 61807,
+      "sha256": "0dbd53a8dd32bf541c94dd940d66547fed65bbde36cb76d3580d6226e38fca55",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00182.jpg"
+    },
+    {
+      "frame": 183,
+      "file": "data/images/MVI_20032/img00183.jpg",
+      "bytes": 61076,
+      "sha256": "525811c1892a7d851e712bf708d8940bb423146e352cbf8927992f52dddb259a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00183.jpg"
+    },
+    {
+      "frame": 184,
+      "file": "data/images/MVI_20032/img00184.jpg",
+      "bytes": 59912,
+      "sha256": "182c9b79c8157b0097a8469b9b7017231e3a3cefaf9905c16913c409d3e23f2a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00184.jpg"
+    },
+    {
+      "frame": 185,
+      "file": "data/images/MVI_20032/img00185.jpg",
+      "bytes": 59557,
+      "sha256": "988b34424cd02868c1176ebfa6c44ffbabc774ab672fe98e3afa3e18cefbff08",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00185.jpg"
+    },
+    {
+      "frame": 186,
+      "file": "data/images/MVI_20032/img00186.jpg",
+      "bytes": 62306,
+      "sha256": "a58028f37d51a082e4794adfee6a87b1237cf1f273ffa997d08c067efcf3d31f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00186.jpg"
+    },
+    {
+      "frame": 187,
+      "file": "data/images/MVI_20032/img00187.jpg",
+      "bytes": 62803,
+      "sha256": "82b20bf480d19531eaa9f342180eec424c28334370d422e0d780aca22c40a603",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00187.jpg"
+    },
+    {
+      "frame": 188,
+      "file": "data/images/MVI_20032/img00188.jpg",
+      "bytes": 63121,
+      "sha256": "eb117d88e01dec58fd8ffbe9196e6282dbc4df9d7749f71baa3444a7780f985f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00188.jpg"
+    },
+    {
+      "frame": 189,
+      "file": "data/images/MVI_20032/img00189.jpg",
+      "bytes": 62403,
+      "sha256": "bd30f96fd1823ca7bd63af70c7f6f446f41d12c71c1c76541a5a1748d117db80",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00189.jpg"
+    },
+    {
+      "frame": 190,
+      "file": "data/images/MVI_20032/img00190.jpg",
+      "bytes": 62427,
+      "sha256": "ffca66259dc8cf20c725d41e9bee4602c33fdd1c90d14f8612847910776d4c68",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00190.jpg"
+    },
+    {
+      "frame": 191,
+      "file": "data/images/MVI_20032/img00191.jpg",
+      "bytes": 63012,
+      "sha256": "095227c137e8e025b446de5c650d8d5c62ac7771cb189045026eac1ea1771df6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00191.jpg"
+    },
+    {
+      "frame": 192,
+      "file": "data/images/MVI_20032/img00192.jpg",
+      "bytes": 63279,
+      "sha256": "8518aca60add53553297dfbd092aee7e87ac2a8240bc3d4877f5083e942d571d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00192.jpg"
+    },
+    {
+      "frame": 193,
+      "file": "data/images/MVI_20032/img00193.jpg",
+      "bytes": 60635,
+      "sha256": "f4090f2214385da2a11fc0b142401f7ee76dca85a71df865625abee386504279",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00193.jpg"
+    },
+    {
+      "frame": 194,
+      "file": "data/images/MVI_20032/img00194.jpg",
+      "bytes": 61967,
+      "sha256": "6445021381c43d99dddafce10a481b47e94704ac7a0487d5e33dd1478c28212c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00194.jpg"
+    },
+    {
+      "frame": 195,
+      "file": "data/images/MVI_20032/img00195.jpg",
+      "bytes": 60861,
+      "sha256": "649f98d91d1abfb8fbf2f7239694174e3c722616b4734c99b15231d6be7c24ff",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00195.jpg"
+    },
+    {
+      "frame": 196,
+      "file": "data/images/MVI_20032/img00196.jpg",
+      "bytes": 62782,
+      "sha256": "77b88dfbfcdb31d709dc735be1eff71c9538bee3cb4cc26424507f14379d6a70",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00196.jpg"
+    },
+    {
+      "frame": 197,
+      "file": "data/images/MVI_20032/img00197.jpg",
+      "bytes": 63316,
+      "sha256": "73bf08c54d51f31f6761c6291b62bb010cfefcc6f0b818a07b5c90d6013fcaaa",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00197.jpg"
+    },
+    {
+      "frame": 198,
+      "file": "data/images/MVI_20032/img00198.jpg",
+      "bytes": 63450,
+      "sha256": "4860dbf829cbce749bd4431ffcf1fde852798cb5f51a589fea454ec4bc3dea2a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00198.jpg"
+    },
+    {
+      "frame": 199,
+      "file": "data/images/MVI_20032/img00199.jpg",
+      "bytes": 62840,
+      "sha256": "a13d0fa61560b1a265fca054a86cb4478fd95ffea227a0c4a3cb1f8f1ecc8736",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00199.jpg"
+    },
+    {
+      "frame": 200,
+      "file": "data/images/MVI_20032/img00200.jpg",
+      "bytes": 63293,
+      "sha256": "ee5274e332bd470f28417503f2ebf10d4b596c25166b1c7dbf28882dfa4f61a1",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00200.jpg"
+    },
+    {
+      "frame": 201,
+      "file": "data/images/MVI_20032/img00201.jpg",
+      "bytes": 61839,
+      "sha256": "a38810c609725b17965ae948cb877f4a1ca3207806eef17c9bc48dd8bb2c7d50",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00201.jpg"
+    },
+    {
+      "frame": 202,
+      "file": "data/images/MVI_20032/img00202.jpg",
+      "bytes": 62425,
+      "sha256": "23e59d099993edd185373f436522cad936ceeaec3f7cc48827e48957db0d6f1c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00202.jpg"
+    },
+    {
+      "frame": 203,
+      "file": "data/images/MVI_20032/img00203.jpg",
+      "bytes": 63156,
+      "sha256": "1304791e9e8debab71fda73e794321dc2c43afc2565142bf16cc483945cda5f9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00203.jpg"
+    },
+    {
+      "frame": 204,
+      "file": "data/images/MVI_20032/img00204.jpg",
+      "bytes": 63293,
+      "sha256": "ac517da353410743f300a02b8e36fd4cd624a2ee65d12baeb9c76e518ddfc83b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00204.jpg"
+    },
+    {
+      "frame": 205,
+      "file": "data/images/MVI_20032/img00205.jpg",
+      "bytes": 63613,
+      "sha256": "29531810965c7accc82360fb5aefb4114dcfeb89d3ce215454b25c9669b25f64",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00205.jpg"
+    },
+    {
+      "frame": 206,
+      "file": "data/images/MVI_20032/img00206.jpg",
+      "bytes": 63774,
+      "sha256": "786a6076c9ea81ca4c8a9a132acc4b387b10ca27ffe6c5122e7dbe7ff923b67c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00206.jpg"
+    },
+    {
+      "frame": 207,
+      "file": "data/images/MVI_20032/img00207.jpg",
+      "bytes": 62115,
+      "sha256": "02b512bc534bdc93738db4cd01611f9ae8d87bb9379ad0d57a052947cc1f9324",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00207.jpg"
+    },
+    {
+      "frame": 208,
+      "file": "data/images/MVI_20032/img00208.jpg",
+      "bytes": 62295,
+      "sha256": "177a62c961d71ef227d64de729c9c748e750cdfb7708c576823ac26c251900e2",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00208.jpg"
+    },
+    {
+      "frame": 209,
+      "file": "data/images/MVI_20032/img00209.jpg",
+      "bytes": 62789,
+      "sha256": "c59e2c8a2fe44590ebf60a3c039e550056f921a99ce7d684f26a4578e01ef782",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00209.jpg"
+    },
+    {
+      "frame": 210,
+      "file": "data/images/MVI_20032/img00210.jpg",
+      "bytes": 59329,
+      "sha256": "7ff9b3a741382eb450e5db7002efa014d9c985da3dfc9b2f8de84bc8e1bd5904",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00210.jpg"
+    },
+    {
+      "frame": 211,
+      "file": "data/images/MVI_20032/img00211.jpg",
+      "bytes": 61673,
+      "sha256": "fdd476b34b5d2c302042c067c1d6071ae44ba2482c2227fb49b612e13310b962",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00211.jpg"
+    },
+    {
+      "frame": 212,
+      "file": "data/images/MVI_20032/img00212.jpg",
+      "bytes": 60971,
+      "sha256": "38002cbf633c3d6fd940f335b57b0d55ab9b6f2efc39bec3b08149496a5625ce",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00212.jpg"
+    },
+    {
+      "frame": 213,
+      "file": "data/images/MVI_20032/img00213.jpg",
+      "bytes": 61849,
+      "sha256": "92424fb39da28ddef7bbb026715c9a369604deb46f3b680ace7d8bb4ced22e75",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00213.jpg"
+    },
+    {
+      "frame": 214,
+      "file": "data/images/MVI_20032/img00214.jpg",
+      "bytes": 61934,
+      "sha256": "23fc7c84c0d8170ef9f6e68c875b6c3550174e5183743be7abf160da62b1d96d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00214.jpg"
+    },
+    {
+      "frame": 215,
+      "file": "data/images/MVI_20032/img00215.jpg",
+      "bytes": 61142,
+      "sha256": "0d6cc0d54badfb760a697a4db9d56b1b56e3ee37445bc052531a553e5e3cb965",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00215.jpg"
+    },
+    {
+      "frame": 216,
+      "file": "data/images/MVI_20032/img00216.jpg",
+      "bytes": 61769,
+      "sha256": "616f4a9b43d222414161c206962e471bb0d4ecc616eee29714b09691f6b9b6ef",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00216.jpg"
+    },
+    {
+      "frame": 217,
+      "file": "data/images/MVI_20032/img00217.jpg",
+      "bytes": 62863,
+      "sha256": "7851c1119b9ce0ccbb03e3682a0b6aca9a701f5df4a1caf17c5ad4c08916391f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00217.jpg"
+    },
+    {
+      "frame": 218,
+      "file": "data/images/MVI_20032/img00218.jpg",
+      "bytes": 62341,
+      "sha256": "6c78c404ac6e0ee5babccfbe71dddbe731b41e67af635aceeeac4c5279afaca8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00218.jpg"
+    },
+    {
+      "frame": 219,
+      "file": "data/images/MVI_20032/img00219.jpg",
+      "bytes": 62483,
+      "sha256": "ffb95f3842c2608dc8bdd5ca69f922f8f001ea7cc63afa3c5a56293d7f8fe49d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00219.jpg"
+    },
+    {
+      "frame": 220,
+      "file": "data/images/MVI_20032/img00220.jpg",
+      "bytes": 63266,
+      "sha256": "1530fcc6ff17b3ec7b8ba2c8494605817ab32f4c9cff892923969c7ade8db807",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00220.jpg"
+    },
+    {
+      "frame": 221,
+      "file": "data/images/MVI_20032/img00221.jpg",
+      "bytes": 63370,
+      "sha256": "5c6eaf903e6c1b7ad398954a6af7bd4ad82214a816e163b6e3796b172dc6a14d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00221.jpg"
+    },
+    {
+      "frame": 222,
+      "file": "data/images/MVI_20032/img00222.jpg",
+      "bytes": 63348,
+      "sha256": "22d77edad570e249c4283d0965c7d128b74df829015f0510fbc3aaa439f8a6fe",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00222.jpg"
+    },
+    {
+      "frame": 223,
+      "file": "data/images/MVI_20032/img00223.jpg",
+      "bytes": 63255,
+      "sha256": "129eeec2ce28e29c94ddc5ca4ced6c5d6372024a5a6ad0c90e678eeb12a24408",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00223.jpg"
+    },
+    {
+      "frame": 224,
+      "file": "data/images/MVI_20032/img00224.jpg",
+      "bytes": 63044,
+      "sha256": "463541e6487b025cd6935b6cac18f3319ee4286d643e6193cba94519b656eaec",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00224.jpg"
+    },
+    {
+      "frame": 225,
+      "file": "data/images/MVI_20032/img00225.jpg",
+      "bytes": 63388,
+      "sha256": "f4c668cb312590433febf032cbd730726dddd5acb0664602edab128d018ccac6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00225.jpg"
+    },
+    {
+      "frame": 226,
+      "file": "data/images/MVI_20032/img00226.jpg",
+      "bytes": 62480,
+      "sha256": "b15f8a2bed06d59ac89b6a7f982a8cd85883f7582f5af7dd39859a2c40b6a78b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00226.jpg"
+    },
+    {
+      "frame": 227,
+      "file": "data/images/MVI_20032/img00227.jpg",
+      "bytes": 62740,
+      "sha256": "3d8e396e1e2099bcda6ee51e2a1e8100d22f20cfa6b64fe9c082abb5c6d01a2c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00227.jpg"
+    },
+    {
+      "frame": 228,
+      "file": "data/images/MVI_20032/img00228.jpg",
+      "bytes": 63094,
+      "sha256": "9c39f6d53643c21645310b76414e2543ec9bbc4106cf7541ae8d0400ed17dab8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00228.jpg"
+    },
+    {
+      "frame": 229,
+      "file": "data/images/MVI_20032/img00229.jpg",
+      "bytes": 63471,
+      "sha256": "268623833ab4a1cedec921190911bac5c987e71aeef4b55ce07f4ed260dc5a27",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00229.jpg"
+    },
+    {
+      "frame": 230,
+      "file": "data/images/MVI_20032/img00230.jpg",
+      "bytes": 62155,
+      "sha256": "fcfc3b2ef3828e131c9fa793ed94ba1fa258b0f1e451bc5302b5e6cbf9bad1f6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00230.jpg"
+    },
+    {
+      "frame": 231,
+      "file": "data/images/MVI_20032/img00231.jpg",
+      "bytes": 62371,
+      "sha256": "d2fd5a5101586c69cf52aae50024b428fff8f30145bc41e4f97e8ff16932d5ae",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00231.jpg"
+    },
+    {
+      "frame": 232,
+      "file": "data/images/MVI_20032/img00232.jpg",
+      "bytes": 63214,
+      "sha256": "875d0b6cdb6a7266849bc4924f8f4cbfab11b77989b43a794039818414f3b759",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00232.jpg"
+    },
+    {
+      "frame": 233,
+      "file": "data/images/MVI_20032/img00233.jpg",
+      "bytes": 63581,
+      "sha256": "f67d7b4aab958c9fbdf080cdec51a9167753f2bd07d3baa6263314805f5a6915",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00233.jpg"
+    },
+    {
+      "frame": 234,
+      "file": "data/images/MVI_20032/img00234.jpg",
+      "bytes": 63462,
+      "sha256": "a93eb67d98c10ef852f98d81ba7d7c8b615eb85f2b7e41dc2f51264c399a187f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00234.jpg"
+    },
+    {
+      "frame": 235,
+      "file": "data/images/MVI_20032/img00235.jpg",
+      "bytes": 63591,
+      "sha256": "09d99bde4b093c2be75ac30bf56abf96672f22ec70951392bbbc37fe5f636f81",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00235.jpg"
+    },
+    {
+      "frame": 236,
+      "file": "data/images/MVI_20032/img00236.jpg",
+      "bytes": 63265,
+      "sha256": "eb3ded1e2f0ad49b560650e36204659234e5dcd87659c42e9808a90e2f6bf4f2",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00236.jpg"
+    },
+    {
+      "frame": 237,
+      "file": "data/images/MVI_20032/img00237.jpg",
+      "bytes": 61608,
+      "sha256": "70f5f804342cfb8d05b01588c9c40cf521615a612aa55a87811edafd95e00f16",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00237.jpg"
+    },
+    {
+      "frame": 238,
+      "file": "data/images/MVI_20032/img00238.jpg",
+      "bytes": 62108,
+      "sha256": "43e97d59ec7ef76edebbe3934a9d1da8b83eef6a45e423049b239c4f39624b0e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00238.jpg"
+    },
+    {
+      "frame": 239,
+      "file": "data/images/MVI_20032/img00239.jpg",
+      "bytes": 63230,
+      "sha256": "fd9a1535a85fb1a41ade0ddd59155cc5e71236f8cddc31ee63fdf917f0e41251",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00239.jpg"
+    },
+    {
+      "frame": 240,
+      "file": "data/images/MVI_20032/img00240.jpg",
+      "bytes": 62903,
+      "sha256": "407347ce03d179f0b7c6a9f20896e6ab15a6d7ba765ad7e2b4202226a1c162fb",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00240.jpg"
+    },
+    {
+      "frame": 241,
+      "file": "data/images/MVI_20032/img00241.jpg",
+      "bytes": 62746,
+      "sha256": "3416aaef22810cd50150238c7c9bc5ede656f8f82412e13508e5bff7194935dc",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00241.jpg"
+    },
+    {
+      "frame": 242,
+      "file": "data/images/MVI_20032/img00242.jpg",
+      "bytes": 62416,
+      "sha256": "0934dc167bb4583d714f814a581680b31d014f6c5e45e85d1bf3f8d3cd1ae43e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00242.jpg"
+    },
+    {
+      "frame": 243,
+      "file": "data/images/MVI_20032/img00243.jpg",
+      "bytes": 63227,
+      "sha256": "d307221e89a07a1daaff343c1903baf684e3c88e005c4949ac5d6247e1e6f4bd",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00243.jpg"
+    },
+    {
+      "frame": 244,
+      "file": "data/images/MVI_20032/img00244.jpg",
+      "bytes": 61535,
+      "sha256": "33d373e58495db982b57c87c5c43e547c3a497f1f5a1ee77ab202446134a4a68",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00244.jpg"
+    },
+    {
+      "frame": 245,
+      "file": "data/images/MVI_20032/img00245.jpg",
+      "bytes": 63251,
+      "sha256": "c4095901b0a176ec5a25031acb320b4ef5eda91c193a851ff9b495be4662e941",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00245.jpg"
+    },
+    {
+      "frame": 246,
+      "file": "data/images/MVI_20032/img00246.jpg",
+      "bytes": 63419,
+      "sha256": "e4e79931143ffeae05864654e0413d6d199b2406915c04a940f01f5310b6e438",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00246.jpg"
+    },
+    {
+      "frame": 247,
+      "file": "data/images/MVI_20032/img00247.jpg",
+      "bytes": 62892,
+      "sha256": "e0b730773a0104398a6d5c7d7d237f511ff64a977c58b32260f0a45c1fb50873",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00247.jpg"
+    },
+    {
+      "frame": 248,
+      "file": "data/images/MVI_20032/img00248.jpg",
+      "bytes": 62929,
+      "sha256": "9474b83fe958703cc5c7d445c09da216276e334d9590eac0663a485d79f74a0d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00248.jpg"
+    },
+    {
+      "frame": 249,
+      "file": "data/images/MVI_20032/img00249.jpg",
+      "bytes": 62433,
+      "sha256": "a97b8495ec361a010c4f941695c7962fd9bc1e53e6f2fcdf4bc593bdb5e74bcb",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00249.jpg"
+    },
+    {
+      "frame": 250,
+      "file": "data/images/MVI_20032/img00250.jpg",
+      "bytes": 59469,
+      "sha256": "d744a9073497dddfa5befdd44694195b3de5d2d6da6a8a26333b0a90aa60687f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00250.jpg"
+    },
+    {
+      "frame": 251,
+      "file": "data/images/MVI_20032/img00251.jpg",
+      "bytes": 61050,
+      "sha256": "fc315974c452cdea945fa9e7f13f8546f6197da6d61fd23e9d5de420c59b65ce",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00251.jpg"
+    },
+    {
+      "frame": 252,
+      "file": "data/images/MVI_20032/img00252.jpg",
+      "bytes": 62529,
+      "sha256": "74a2d17d61388cc6d444838f54509c408be88b19a475aa99e1fc0ac993134fcd",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00252.jpg"
+    },
+    {
+      "frame": 253,
+      "file": "data/images/MVI_20032/img00253.jpg",
+      "bytes": 61490,
+      "sha256": "c59b029af21a56f34ffe50e4ea2aacaaae108d97bca10ad4b42997fc9b554e74",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00253.jpg"
+    },
+    {
+      "frame": 254,
+      "file": "data/images/MVI_20032/img00254.jpg",
+      "bytes": 61879,
+      "sha256": "170c7bf35c8bc80ee7249cb419a9c52debb4b0f164f43e70fc9075e580eed10d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00254.jpg"
+    },
+    {
+      "frame": 255,
+      "file": "data/images/MVI_20032/img00255.jpg",
+      "bytes": 63279,
+      "sha256": "c06b73d2cac382c9eb77a6dba8a862144c82ed853cfb3f040de3fa43b9f66c34",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00255.jpg"
+    },
+    {
+      "frame": 256,
+      "file": "data/images/MVI_20032/img00256.jpg",
+      "bytes": 63636,
+      "sha256": "db80c2d459ce90be2f240fa520e5aa6a74b5a0868f0f95f503803a074f511fff",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00256.jpg"
+    },
+    {
+      "frame": 257,
+      "file": "data/images/MVI_20032/img00257.jpg",
+      "bytes": 63257,
+      "sha256": "8cb2f57a327a0df834d9f76fbfd198b54a7ad46111bc2faeb6aeaa024de288c5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00257.jpg"
+    },
+    {
+      "frame": 258,
+      "file": "data/images/MVI_20032/img00258.jpg",
+      "bytes": 63506,
+      "sha256": "31570233661a879f8a2040c754ec0e16039b524170ff5aace61ca2d78662d436",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00258.jpg"
+    },
+    {
+      "frame": 259,
+      "file": "data/images/MVI_20032/img00259.jpg",
+      "bytes": 63554,
+      "sha256": "777b0ae484c71f926931d2e6d718f5dc580da8b1a15dde802f47f3585dda1cf6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00259.jpg"
+    },
+    {
+      "frame": 260,
+      "file": "data/images/MVI_20032/img00260.jpg",
+      "bytes": 63580,
+      "sha256": "2c68f7b78002fd4f7a54844758a38659280e9da70a026016ecae785a9dcd9817",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00260.jpg"
+    },
+    {
+      "frame": 261,
+      "file": "data/images/MVI_20032/img00261.jpg",
+      "bytes": 63271,
+      "sha256": "7dfe69c0fad7c489c88e003ea59b08dbc526ff1358857b300bd24e664b841fcb",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00261.jpg"
+    },
+    {
+      "frame": 262,
+      "file": "data/images/MVI_20032/img00262.jpg",
+      "bytes": 61809,
+      "sha256": "97645ee3c8a6c26c1a455ea3c77e08e1756102317e4a3ce4deda95f6d95608f9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00262.jpg"
+    },
+    {
+      "frame": 263,
+      "file": "data/images/MVI_20032/img00263.jpg",
+      "bytes": 62702,
+      "sha256": "ac02cd3ffdc4005ae73b81a125baff89852967ccecb4e9d1c11ce716fd1643b1",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00263.jpg"
+    },
+    {
+      "frame": 264,
+      "file": "data/images/MVI_20032/img00264.jpg",
+      "bytes": 62959,
+      "sha256": "c3d4ebd57fc9a1257bf85a6d2e01248a6a80a757aa53cdb7b8d22daed529500a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00264.jpg"
+    },
+    {
+      "frame": 265,
+      "file": "data/images/MVI_20032/img00265.jpg",
+      "bytes": 63588,
+      "sha256": "d12fe647b8adaaff144cba59581bb6ea3e6a8246cd66f1b917c99423f258ec45",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00265.jpg"
+    },
+    {
+      "frame": 266,
+      "file": "data/images/MVI_20032/img00266.jpg",
+      "bytes": 63506,
+      "sha256": "fc8cc180ea127dad0c0db0dbc8b1f4eaf156d79dc6afc1477799dc2e83c8ec52",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00266.jpg"
+    },
+    {
+      "frame": 267,
+      "file": "data/images/MVI_20032/img00267.jpg",
+      "bytes": 63510,
+      "sha256": "2cf56bc558619e538d49ebc1c3f4caa49aacf22bdcc4f8a20ef62538dbcf45b5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00267.jpg"
+    },
+    {
+      "frame": 268,
+      "file": "data/images/MVI_20032/img00268.jpg",
+      "bytes": 63187,
+      "sha256": "f948ba37bcdcc73c354745be96c6d79231ac88fe82effeab3ed32651911c343c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00268.jpg"
+    },
+    {
+      "frame": 269,
+      "file": "data/images/MVI_20032/img00269.jpg",
+      "bytes": 61204,
+      "sha256": "d406dd1e65e45c527b6cc2030f04ebe42d241d6d358be4e5edffc13a6d39ba1b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00269.jpg"
+    },
+    {
+      "frame": 270,
+      "file": "data/images/MVI_20032/img00270.jpg",
+      "bytes": 62255,
+      "sha256": "2aa937fe162034ed20a0f1fe34357f27f17b6e880314616491e0ad5c045df5a8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00270.jpg"
+    },
+    {
+      "frame": 271,
+      "file": "data/images/MVI_20032/img00271.jpg",
+      "bytes": 63330,
+      "sha256": "535daa5ffafe4a38a6ef084755fc3278a382b8fd8cf2a97a30f3eef3fe9d69e9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00271.jpg"
+    },
+    {
+      "frame": 272,
+      "file": "data/images/MVI_20032/img00272.jpg",
+      "bytes": 63497,
+      "sha256": "53dd9b9e7d402783214f652d3ef97720ebf38a5e18d55171d46726d36b53e2f5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00272.jpg"
+    },
+    {
+      "frame": 273,
+      "file": "data/images/MVI_20032/img00273.jpg",
+      "bytes": 63133,
+      "sha256": "0c6a25c561de5f256d848adfd13389013b41e4d39c06a772d03d6e3e3b925922",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00273.jpg"
+    },
+    {
+      "frame": 274,
+      "file": "data/images/MVI_20032/img00274.jpg",
+      "bytes": 60589,
+      "sha256": "daafd241826b3997fa3ed780f93714652a6cdc33b7228c93f53bc9e2911a1ae7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00274.jpg"
+    },
+    {
+      "frame": 275,
+      "file": "data/images/MVI_20032/img00275.jpg",
+      "bytes": 62120,
+      "sha256": "b5417a06bcc6d859c6a887a32b74af8d6c4bf686dcd240448b159ec18054b368",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00275.jpg"
+    },
+    {
+      "frame": 276,
+      "file": "data/images/MVI_20032/img00276.jpg",
+      "bytes": 60721,
+      "sha256": "046e14954496e52710e928d344cd409bed831dc3c52a4618a5173bc93767796a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00276.jpg"
+    },
+    {
+      "frame": 277,
+      "file": "data/images/MVI_20032/img00277.jpg",
+      "bytes": 62585,
+      "sha256": "47027a447a7f06c082643c08ce3967b4f6c5a18be4453372c99b599f10607885",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00277.jpg"
+    },
+    {
+      "frame": 278,
+      "file": "data/images/MVI_20032/img00278.jpg",
+      "bytes": 63007,
+      "sha256": "b54adefb02d600e08c5cf3b008f77293c49967dd7fd5106e2905b4900817573c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00278.jpg"
+    },
+    {
+      "frame": 279,
+      "file": "data/images/MVI_20032/img00279.jpg",
+      "bytes": 63234,
+      "sha256": "83ebdbd1d75de8ce798aa209bd6a0d8837acacb812e811a4d80c1a479e42996e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00279.jpg"
+    },
+    {
+      "frame": 280,
+      "file": "data/images/MVI_20032/img00280.jpg",
+      "bytes": 62353,
+      "sha256": "e0a8e780740d9120a547708054f7482ebcffe9f04fc8c16011ca80e0ee35b58c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00280.jpg"
+    },
+    {
+      "frame": 281,
+      "file": "data/images/MVI_20032/img00281.jpg",
+      "bytes": 63065,
+      "sha256": "3064ec0fc8e918fa0f8575dc6e3a0203fd8312885262c404dedda3caafff9043",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00281.jpg"
+    },
+    {
+      "frame": 282,
+      "file": "data/images/MVI_20032/img00282.jpg",
+      "bytes": 62437,
+      "sha256": "685ef5e7d7d696983af6ec7aa187aa6d1617a153416d5a263b1d8443ed467d77",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00282.jpg"
+    },
+    {
+      "frame": 283,
+      "file": "data/images/MVI_20032/img00283.jpg",
+      "bytes": 62870,
+      "sha256": "7bed546ec458167593ac0ad3c9420cb18bd3e2182d31393f6a838fb5af4a5bc7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00283.jpg"
+    },
+    {
+      "frame": 284,
+      "file": "data/images/MVI_20032/img00284.jpg",
+      "bytes": 60291,
+      "sha256": "da865db6e10786aeafd54437b16433288cec3da4d99015038b2acf0f8bb99d4f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00284.jpg"
+    },
+    {
+      "frame": 285,
+      "file": "data/images/MVI_20032/img00285.jpg",
+      "bytes": 62325,
+      "sha256": "6c60a8dd69e9a5b95f6c118136e92d987f5f467698cae90a72ccd4e2d7df8321",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00285.jpg"
+    },
+    {
+      "frame": 286,
+      "file": "data/images/MVI_20032/img00286.jpg",
+      "bytes": 62129,
+      "sha256": "1fd31798025aeadec9ad496de6c48aef3edb4ea3840e0faa9c275416c8243ae2",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00286.jpg"
+    },
+    {
+      "frame": 287,
+      "file": "data/images/MVI_20032/img00287.jpg",
+      "bytes": 61894,
+      "sha256": "1e74f2b2115de09e5a26dcf9d256c5684e2925fb6b5d499bf0173558fc87cc41",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00287.jpg"
+    },
+    {
+      "frame": 288,
+      "file": "data/images/MVI_20032/img00288.jpg",
+      "bytes": 63177,
+      "sha256": "2abae3568cc42e73dbe5f4e1e05147270b07e8da023bf22d8a0577bdded09099",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00288.jpg"
+    },
+    {
+      "frame": 289,
+      "file": "data/images/MVI_20032/img00289.jpg",
+      "bytes": 63087,
+      "sha256": "9990fec6e1c630151245a5a0c15e3cf8e761f4c1f081bad00ea2bdf0a41ba7ef",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00289.jpg"
+    },
+    {
+      "frame": 290,
+      "file": "data/images/MVI_20032/img00290.jpg",
+      "bytes": 63471,
+      "sha256": "366031fccf62fffa1c31fdf9a66266a0fd5a305650ffea82b22e01c2e92c44be",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00290.jpg"
+    },
+    {
+      "frame": 291,
+      "file": "data/images/MVI_20032/img00291.jpg",
+      "bytes": 61477,
+      "sha256": "242aa18731cddf45ecc77a9af2ac4fe396e74171a69eb5c33850a9a94bbdd752",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00291.jpg"
+    },
+    {
+      "frame": 292,
+      "file": "data/images/MVI_20032/img00292.jpg",
+      "bytes": 61899,
+      "sha256": "c6c6df44424e8861362172791c4f4dde46aaea069aadc5839ab3a0506b9d9a78",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00292.jpg"
+    },
+    {
+      "frame": 293,
+      "file": "data/images/MVI_20032/img00293.jpg",
+      "bytes": 63244,
+      "sha256": "1be112c05ab12f8c270f7a563e8307c7ee33e028745c17202baafdc18654e290",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00293.jpg"
+    },
+    {
+      "frame": 294,
+      "file": "data/images/MVI_20032/img00294.jpg",
+      "bytes": 63605,
+      "sha256": "46024a0115cd77207ad30262e3bb6ef1aaeb258a4367a2ee1112b00a480989b3",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00294.jpg"
+    },
+    {
+      "frame": 295,
+      "file": "data/images/MVI_20032/img00295.jpg",
+      "bytes": 62919,
+      "sha256": "46f7f789fa66505d88debe5587504a90abcfb46df20540bca6b605a77d9ed911",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00295.jpg"
+    },
+    {
+      "frame": 296,
+      "file": "data/images/MVI_20032/img00296.jpg",
+      "bytes": 61777,
+      "sha256": "355932226fbe1957cbc717b44ec1f76799fdba528f68a5cb7e7140d45043cc29",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00296.jpg"
+    },
+    {
+      "frame": 297,
+      "file": "data/images/MVI_20032/img00297.jpg",
+      "bytes": 61541,
+      "sha256": "b9e23cfa91ed1767565939e54679a4f4a149695f353e134cef0c20e00ee19b1f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00297.jpg"
+    },
+    {
+      "frame": 298,
+      "file": "data/images/MVI_20032/img00298.jpg",
+      "bytes": 61793,
+      "sha256": "d813b37b7901c87552267c29894dafcd10775a84136c07d885bbbd51f8f54893",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00298.jpg"
+    },
+    {
+      "frame": 299,
+      "file": "data/images/MVI_20032/img00299.jpg",
+      "bytes": 61793,
+      "sha256": "5f61be3781df78163c4aa785c7025a01f3c8b862df1addd620ceba79df196662",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00299.jpg"
+    },
+    {
+      "frame": 300,
+      "file": "data/images/MVI_20032/img00300.jpg",
+      "bytes": 62854,
+      "sha256": "e98f32778d09dd0fd28da1fac9ded245b6ac2dec9769152909d98da1fbd61fd5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00300.jpg"
+    },
+    {
+      "frame": 301,
+      "file": "data/images/MVI_20032/img00301.jpg",
+      "bytes": 62520,
+      "sha256": "8473c49d69b24b177ca6ae59ca927c56b9704eaa07eb2cc8ffb31e2a9298a412",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00301.jpg"
+    },
+    {
+      "frame": 302,
+      "file": "data/images/MVI_20032/img00302.jpg",
+      "bytes": 61757,
+      "sha256": "3acc12f3b4ec0e8484da559abb810f8dcaec8d9286736a759403311082530a0c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00302.jpg"
+    },
+    {
+      "frame": 303,
+      "file": "data/images/MVI_20032/img00303.jpg",
+      "bytes": 63230,
+      "sha256": "cef86c461dd4e4cc7c012f5bcef6687c90b81ea481ae0b9a57f48ce8c22b2081",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00303.jpg"
+    },
+    {
+      "frame": 304,
+      "file": "data/images/MVI_20032/img00304.jpg",
+      "bytes": 63199,
+      "sha256": "2fbb3092a917b3803f573e95126eca4a44a80cbf8d5c0e643ea23ca15fd8f938",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00304.jpg"
+    },
+    {
+      "frame": 305,
+      "file": "data/images/MVI_20032/img00305.jpg",
+      "bytes": 63627,
+      "sha256": "4d28c4bb704b614bcf19e2758fb8843f4044fca9fdad71f85c8663b9af5a2dc3",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00305.jpg"
+    },
+    {
+      "frame": 306,
+      "file": "data/images/MVI_20032/img00306.jpg",
+      "bytes": 62703,
+      "sha256": "9b1cd454d9d57e19644ad233433dd1da68369cc8a543b0cd3b4059abfda0b9be",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00306.jpg"
+    },
+    {
+      "frame": 307,
+      "file": "data/images/MVI_20032/img00307.jpg",
+      "bytes": 62901,
+      "sha256": "f3c412b91df9dc1c94b86bce0c861b965a803ef278faaa2664bfb570760d9dba",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00307.jpg"
+    },
+    {
+      "frame": 308,
+      "file": "data/images/MVI_20032/img00308.jpg",
+      "bytes": 63729,
+      "sha256": "43d7cdacb2fafa3b9ce530dfbf7d1fa303d80050d032fd5f56e16aec20a57091",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00308.jpg"
+    },
+    {
+      "frame": 309,
+      "file": "data/images/MVI_20032/img00309.jpg",
+      "bytes": 63814,
+      "sha256": "ac50a8bf21e2a123aeefa8efe552d0cfe5b269158943507cddc7dec5c7fbba8c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00309.jpg"
+    },
+    {
+      "frame": 310,
+      "file": "data/images/MVI_20032/img00310.jpg",
+      "bytes": 63230,
+      "sha256": "348711f840f4f85a3cc757475d551371542dc4950b331fadce31448193635c14",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00310.jpg"
+    },
+    {
+      "frame": 311,
+      "file": "data/images/MVI_20032/img00311.jpg",
+      "bytes": 63067,
+      "sha256": "fdec2a4c1302f351773a2ee4a411d118a80f81b16d676cb6a5dfd6a0368ab6f3",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00311.jpg"
+    },
+    {
+      "frame": 312,
+      "file": "data/images/MVI_20032/img00312.jpg",
+      "bytes": 64004,
+      "sha256": "ccd866ea955654b43bf4c4c9cf0ef32f3d02b5b8eb2bd078d515feea59b43826",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00312.jpg"
+    },
+    {
+      "frame": 313,
+      "file": "data/images/MVI_20032/img00313.jpg",
+      "bytes": 63202,
+      "sha256": "e63bb81b6138068abb6720a4d2f9528e46b27c4bad74a63a715596993479bd4e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00313.jpg"
+    },
+    {
+      "frame": 314,
+      "file": "data/images/MVI_20032/img00314.jpg",
+      "bytes": 63928,
+      "sha256": "d24ed062ab608866df06a0cda048182a230c58bf84b2615c57c7dc2a6f0725e3",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00314.jpg"
+    },
+    {
+      "frame": 315,
+      "file": "data/images/MVI_20032/img00315.jpg",
+      "bytes": 62937,
+      "sha256": "c7c088f64c45ab2fecf2015b4f7316c4718862846f2fb527529ca2b1db45eebc",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00315.jpg"
+    },
+    {
+      "frame": 316,
+      "file": "data/images/MVI_20032/img00316.jpg",
+      "bytes": 63335,
+      "sha256": "3b1cd0f176ea833766567cdcfe0fe49de953ba715cd29d25265ae5495ff78c68",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00316.jpg"
+    },
+    {
+      "frame": 317,
+      "file": "data/images/MVI_20032/img00317.jpg",
+      "bytes": 63779,
+      "sha256": "08504e9c1e53854febc275220cc7ba97ae2c17c532effb008c88d2a96c856304",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00317.jpg"
+    },
+    {
+      "frame": 318,
+      "file": "data/images/MVI_20032/img00318.jpg",
+      "bytes": 63452,
+      "sha256": "9600d53d04441da5d188eca0d31a702acaf0e2acb5dd01853652da99a5c356a8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00318.jpg"
+    },
+    {
+      "frame": 319,
+      "file": "data/images/MVI_20032/img00319.jpg",
+      "bytes": 63856,
+      "sha256": "7edb435a8ed6037d99349586fc574b0c390c811c86072ff61c2db957cdeefc30",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00319.jpg"
+    },
+    {
+      "frame": 320,
+      "file": "data/images/MVI_20032/img00320.jpg",
+      "bytes": 63876,
+      "sha256": "1b873ae86f91e81286e23d80c565d3553e62dfe7556c25e9bbed8c991c41f018",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00320.jpg"
+    },
+    {
+      "frame": 321,
+      "file": "data/images/MVI_20032/img00321.jpg",
+      "bytes": 64073,
+      "sha256": "5919c9522d999aef79ee0bd8eb117c05c8b59ef6047014d087054614dc4b37ed",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00321.jpg"
+    },
+    {
+      "frame": 322,
+      "file": "data/images/MVI_20032/img00322.jpg",
+      "bytes": 62923,
+      "sha256": "6864ff71c66cb86c16eeff6ae06366b1cbd64464e33569387f1f24d7d17f9d08",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00322.jpg"
+    },
+    {
+      "frame": 323,
+      "file": "data/images/MVI_20032/img00323.jpg",
+      "bytes": 63975,
+      "sha256": "14dddd859ba7e60afea16039d9c7c1aa55bcda4870926dc6dd8a18e7ed19a50a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00323.jpg"
+    },
+    {
+      "frame": 324,
+      "file": "data/images/MVI_20032/img00324.jpg",
+      "bytes": 63290,
+      "sha256": "4d82d9856176766e44fa59cf1be318ddaa1c845e87c2fa1ae2834fc1113bd7ce",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00324.jpg"
+    },
+    {
+      "frame": 325,
+      "file": "data/images/MVI_20032/img00325.jpg",
+      "bytes": 62986,
+      "sha256": "33988abb337d501514444cb93f28de9ad19ac164a0576945edc8380d4d092a5b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00325.jpg"
+    },
+    {
+      "frame": 326,
+      "file": "data/images/MVI_20032/img00326.jpg",
+      "bytes": 63196,
+      "sha256": "91f95b7d2e508765defdc28a0546e9c57d2921b6fae900b511c74e85162e68ff",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00326.jpg"
+    },
+    {
+      "frame": 327,
+      "file": "data/images/MVI_20032/img00327.jpg",
+      "bytes": 63868,
+      "sha256": "49baff7532a6dee8fdf0792e6b65cf39966356471717c36f950e1ef3616faabf",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00327.jpg"
+    },
+    {
+      "frame": 328,
+      "file": "data/images/MVI_20032/img00328.jpg",
+      "bytes": 62238,
+      "sha256": "e38a492061bdb41652578a4fb62fd4ad376d248cbd0f8800a857e1cf50c03c2a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00328.jpg"
+    },
+    {
+      "frame": 329,
+      "file": "data/images/MVI_20032/img00329.jpg",
+      "bytes": 63737,
+      "sha256": "ed86851215fcb591c663e0177fecd53a9db85e93c224d7134e2aef225efab310",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00329.jpg"
+    },
+    {
+      "frame": 330,
+      "file": "data/images/MVI_20032/img00330.jpg",
+      "bytes": 63290,
+      "sha256": "16be5cd5ddddc80c87a24df8ed2fb13060392a410baf2aa0892fb7efa6cf061a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00330.jpg"
+    },
+    {
+      "frame": 331,
+      "file": "data/images/MVI_20032/img00331.jpg",
+      "bytes": 61376,
+      "sha256": "05de71e8c3d871ca98ead3c2851a3ac759b97ac224a99903d7d45dd1c2f502d9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00331.jpg"
+    },
+    {
+      "frame": 332,
+      "file": "data/images/MVI_20032/img00332.jpg",
+      "bytes": 63495,
+      "sha256": "5bd4482ca5eb98d97ea4963ca32381f5009be8c5a1a12766ea31703834257d85",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00332.jpg"
+    },
+    {
+      "frame": 333,
+      "file": "data/images/MVI_20032/img00333.jpg",
+      "bytes": 62011,
+      "sha256": "b6b6d4df46536d37c23c36d1cc2c39cfd6c3fe42a177ba72cfb3ec016877a22c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00333.jpg"
+    },
+    {
+      "frame": 334,
+      "file": "data/images/MVI_20032/img00334.jpg",
+      "bytes": 63328,
+      "sha256": "0d6ecf55ccc362abb9a68306a5eebcfd6e17378f25f993f5ba219f5c613cc8e4",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00334.jpg"
+    },
+    {
+      "frame": 335,
+      "file": "data/images/MVI_20032/img00335.jpg",
+      "bytes": 64102,
+      "sha256": "4fd25c387818ed7b6b23d355334fed2497de15d64706e1e1bc62a8b794048b87",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00335.jpg"
+    },
+    {
+      "frame": 336,
+      "file": "data/images/MVI_20032/img00336.jpg",
+      "bytes": 63613,
+      "sha256": "5391ee4f05422cfabe2380a0965f8dce09c5bf31ec20c154d7fdd1c562e8426b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00336.jpg"
+    },
+    {
+      "frame": 337,
+      "file": "data/images/MVI_20032/img00337.jpg",
+      "bytes": 61819,
+      "sha256": "3619bebf41675b8e508fa39bcd351906dc87cfd3c276ba9898e6842356ad8689",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00337.jpg"
+    },
+    {
+      "frame": 338,
+      "file": "data/images/MVI_20032/img00338.jpg",
+      "bytes": 63587,
+      "sha256": "8c4c2e3887235bfd1ab7ae93fbeb85cf10ceb8a0e6907a160f3be04aae5e0388",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00338.jpg"
+    },
+    {
+      "frame": 339,
+      "file": "data/images/MVI_20032/img00339.jpg",
+      "bytes": 62938,
+      "sha256": "9fc93f52d473755ae75514f238a9934684706cc7e7360276490cabb630a98b34",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00339.jpg"
+    },
+    {
+      "frame": 340,
+      "file": "data/images/MVI_20032/img00340.jpg",
+      "bytes": 63659,
+      "sha256": "68684dbbf89be1c89f30d5edcfd336f5ef4c8589c2d75fd45ad912a9487b25db",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00340.jpg"
+    },
+    {
+      "frame": 341,
+      "file": "data/images/MVI_20032/img00341.jpg",
+      "bytes": 63807,
+      "sha256": "1833377dc02282bb76fa83d82987dcfa31b6623b63c2e297d1e9cd30a7941e75",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00341.jpg"
+    },
+    {
+      "frame": 342,
+      "file": "data/images/MVI_20032/img00342.jpg",
+      "bytes": 64180,
+      "sha256": "c631fac4a9ef210c5f05bc5e8027d134393536593760984210b26cac15a2c60a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00342.jpg"
+    },
+    {
+      "frame": 343,
+      "file": "data/images/MVI_20032/img00343.jpg",
+      "bytes": 64250,
+      "sha256": "6ba54bc573cd405da616325991ebbc61a61c85944d064c5e8a4681f7f0b6d060",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00343.jpg"
+    },
+    {
+      "frame": 344,
+      "file": "data/images/MVI_20032/img00344.jpg",
+      "bytes": 64126,
+      "sha256": "ce1e47c9e94e69893476ee72d08d755ea6bd330c95f35b7ee2b8afa218bf9000",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00344.jpg"
+    },
+    {
+      "frame": 345,
+      "file": "data/images/MVI_20032/img00345.jpg",
+      "bytes": 63423,
+      "sha256": "99b8d1e2377983ad3e8d662f5bbe7c7c848d436166b90632361a9845f9c7cfba",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00345.jpg"
+    },
+    {
+      "frame": 346,
+      "file": "data/images/MVI_20032/img00346.jpg",
+      "bytes": 63032,
+      "sha256": "03515bab483eedef0229a6e67fc50fb26efb4c0f9943807f4008fdaa0262d72c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00346.jpg"
+    },
+    {
+      "frame": 347,
+      "file": "data/images/MVI_20032/img00347.jpg",
+      "bytes": 63354,
+      "sha256": "54a10d07181369c3a83aeea620d90c1509e09da37028e01e88c9b41467d989f4",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00347.jpg"
+    },
+    {
+      "frame": 348,
+      "file": "data/images/MVI_20032/img00348.jpg",
+      "bytes": 62619,
+      "sha256": "68c5ff858890226c2516a62b2d4ccdc0710362a26b441e97cb1518ab026184d4",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00348.jpg"
+    },
+    {
+      "frame": 349,
+      "file": "data/images/MVI_20032/img00349.jpg",
+      "bytes": 62981,
+      "sha256": "23ec8204ea03a0c0e811bd9af9c739cda36cbb52e3ab0a88c68d738efb6d897c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00349.jpg"
+    },
+    {
+      "frame": 350,
+      "file": "data/images/MVI_20032/img00350.jpg",
+      "bytes": 63145,
+      "sha256": "eef053e00adf91612c85038ce9e5bc59a669c7f2d1a39d6c815b7ea7cba0dbc2",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00350.jpg"
+    },
+    {
+      "frame": 351,
+      "file": "data/images/MVI_20032/img00351.jpg",
+      "bytes": 63027,
+      "sha256": "685a656e99eb6a14f38508b44506ab42a82ffc47b9734d12093386d09299ffad",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00351.jpg"
+    },
+    {
+      "frame": 352,
+      "file": "data/images/MVI_20032/img00352.jpg",
+      "bytes": 62789,
+      "sha256": "8d2b407c5340194bc9f954d2dc37c03f8811b986f14bc092b1c1e561afe61f50",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00352.jpg"
+    },
+    {
+      "frame": 353,
+      "file": "data/images/MVI_20032/img00353.jpg",
+      "bytes": 62766,
+      "sha256": "e183d471456ece5654a49756adad294b4d09e014bce811a780c33475c393d63e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00353.jpg"
+    },
+    {
+      "frame": 354,
+      "file": "data/images/MVI_20032/img00354.jpg",
+      "bytes": 62475,
+      "sha256": "403026dd55a064e71f242919be4e79fb291b55b4a5d37f345a783bcd07fe1125",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00354.jpg"
+    },
+    {
+      "frame": 355,
+      "file": "data/images/MVI_20032/img00355.jpg",
+      "bytes": 62430,
+      "sha256": "2412474e11b3f599181d5f03aee3ce10c0657d89583413ceb1b97510c2e721b4",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00355.jpg"
+    },
+    {
+      "frame": 356,
+      "file": "data/images/MVI_20032/img00356.jpg",
+      "bytes": 62228,
+      "sha256": "86a21516ea2534d5eee33c0a8342ccfb3b384d57da9f6eabb9ee4a61f5e2f62b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00356.jpg"
+    },
+    {
+      "frame": 357,
+      "file": "data/images/MVI_20032/img00357.jpg",
+      "bytes": 63061,
+      "sha256": "f6d1ce654e632378013640b37ebb26258e8b988a304f8f46eb769926369ec367",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00357.jpg"
+    },
+    {
+      "frame": 358,
+      "file": "data/images/MVI_20032/img00358.jpg",
+      "bytes": 62503,
+      "sha256": "ba11c1ce6a6cc782057e2145fc483778eab2f58163e07b5643309a8e0087c6fa",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00358.jpg"
+    },
+    {
+      "frame": 359,
+      "file": "data/images/MVI_20032/img00359.jpg",
+      "bytes": 62705,
+      "sha256": "7f8af210717ee4d13843c279f11c7a17e37c268eede4710dee01c0490be80af9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00359.jpg"
+    },
+    {
+      "frame": 360,
+      "file": "data/images/MVI_20032/img00360.jpg",
+      "bytes": 63295,
+      "sha256": "36e75b956357b817a21cdc1d4798881094745b6225f26674be555aba46ea99cc",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00360.jpg"
+    },
+    {
+      "frame": 361,
+      "file": "data/images/MVI_20032/img00361.jpg",
+      "bytes": 63310,
+      "sha256": "f20c740844902bed7c333b3fa02d0eb53352e6adde92e695eca609f9ad1baca8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00361.jpg"
+    },
+    {
+      "frame": 362,
+      "file": "data/images/MVI_20032/img00362.jpg",
+      "bytes": 63581,
+      "sha256": "3a1991ee62e0b904dc97d974d3aac9de39a44d9d5db53d0e03c3c36b630813d6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00362.jpg"
+    },
+    {
+      "frame": 363,
+      "file": "data/images/MVI_20032/img00363.jpg",
+      "bytes": 62686,
+      "sha256": "9e7f1374fb5e4c2f8318e3cb21f62b61033b905bdb82d93de455d2c0ae80e8d8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00363.jpg"
+    },
+    {
+      "frame": 364,
+      "file": "data/images/MVI_20032/img00364.jpg",
+      "bytes": 63283,
+      "sha256": "7c50cba0528f491121b374eccb22d37e1eb27e74fa154366c9f98c5223c7e332",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00364.jpg"
+    },
+    {
+      "frame": 365,
+      "file": "data/images/MVI_20032/img00365.jpg",
+      "bytes": 62814,
+      "sha256": "a4a1fc482d23a11463508f55dfe26b792d6cb378be54ee866383d6df86a50b34",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00365.jpg"
+    },
+    {
+      "frame": 366,
+      "file": "data/images/MVI_20032/img00366.jpg",
+      "bytes": 62522,
+      "sha256": "741207b84aed30b1817446119418ffa62029e1388ef086fd5c8b201ae89ddb00",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00366.jpg"
+    },
+    {
+      "frame": 367,
+      "file": "data/images/MVI_20032/img00367.jpg",
+      "bytes": 63072,
+      "sha256": "5ce7390c1354d2ec0cc7847d45c904c037bf136b70483ab4b8e5810bfc0d53c7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00367.jpg"
+    },
+    {
+      "frame": 368,
+      "file": "data/images/MVI_20032/img00368.jpg",
+      "bytes": 62302,
+      "sha256": "05b99f362c158502161597e0768dd4f69eedf1eb366a4af7eba422a21c08c591",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00368.jpg"
+    },
+    {
+      "frame": 369,
+      "file": "data/images/MVI_20032/img00369.jpg",
+      "bytes": 62758,
+      "sha256": "63c020ef0e793e7f520eac9778af33fa1771f311731068277720db83cafb6715",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00369.jpg"
+    },
+    {
+      "frame": 370,
+      "file": "data/images/MVI_20032/img00370.jpg",
+      "bytes": 61871,
+      "sha256": "fb40f9606b43a48ecd2f048ccb0d0400227d8470aef84b55fc4a5c8643310d91",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00370.jpg"
+    },
+    {
+      "frame": 371,
+      "file": "data/images/MVI_20032/img00371.jpg",
+      "bytes": 62984,
+      "sha256": "e1b6428115ee36ee8216d7e7060e4fad43ffb406d06511474f793e2ba6783f72",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00371.jpg"
+    },
+    {
+      "frame": 372,
+      "file": "data/images/MVI_20032/img00372.jpg",
+      "bytes": 63354,
+      "sha256": "a20b2541578230730e54682226d01644063db566aaa4e9f4ed45f96694a034f9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00372.jpg"
+    },
+    {
+      "frame": 373,
+      "file": "data/images/MVI_20032/img00373.jpg",
+      "bytes": 63031,
+      "sha256": "cdb6996fb17293867948f8687f5fd885d617bc09138feb5c33b6debbc7f52ad8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00373.jpg"
+    },
+    {
+      "frame": 374,
+      "file": "data/images/MVI_20032/img00374.jpg",
+      "bytes": 63204,
+      "sha256": "589b4e50a262a163380621153fd33cfdf758c4933982758b46a445f67ded758c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00374.jpg"
+    },
+    {
+      "frame": 375,
+      "file": "data/images/MVI_20032/img00375.jpg",
+      "bytes": 63393,
+      "sha256": "2aeed3abd2f2e96ed7d11be52ff465943dc6f7a531940d38b20509e40149d39b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00375.jpg"
+    },
+    {
+      "frame": 376,
+      "file": "data/images/MVI_20032/img00376.jpg",
+      "bytes": 63412,
+      "sha256": "1371dca3c545cf2f86562499c9c1d31df6b876517943f26cd0c2fe8ac1af1a21",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00376.jpg"
+    },
+    {
+      "frame": 377,
+      "file": "data/images/MVI_20032/img00377.jpg",
+      "bytes": 62738,
+      "sha256": "b61310360d177521807ef14c4a47b14021c50785f91cfc54b1e945736c582ab3",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00377.jpg"
+    },
+    {
+      "frame": 378,
+      "file": "data/images/MVI_20032/img00378.jpg",
+      "bytes": 62894,
+      "sha256": "b47fd5f7e96274015794b081884e23ece88e328d5832faaf238742409f0fc1be",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00378.jpg"
+    },
+    {
+      "frame": 379,
+      "file": "data/images/MVI_20032/img00379.jpg",
+      "bytes": 62512,
+      "sha256": "9339380106c087e77d1a706b61ce68cdbb2bea727aa583e0c48a72a6f2b240c6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00379.jpg"
+    },
+    {
+      "frame": 380,
+      "file": "data/images/MVI_20032/img00380.jpg",
+      "bytes": 62904,
+      "sha256": "24a5a1a73bf16ed86881a6d7f8ce0c1679eed51f18b026ce7d1acf29fa48ee17",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00380.jpg"
+    },
+    {
+      "frame": 381,
+      "file": "data/images/MVI_20032/img00381.jpg",
+      "bytes": 62661,
+      "sha256": "3ac4d3af690dea1c2d175e504c9e82bb6511e1370db99966dbd3e3658484ec30",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00381.jpg"
+    },
+    {
+      "frame": 382,
+      "file": "data/images/MVI_20032/img00382.jpg",
+      "bytes": 61952,
+      "sha256": "f01c9a8a82e1ca2716a7491605126161cbd2735d087a8a637aadf920df68a734",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00382.jpg"
+    },
+    {
+      "frame": 383,
+      "file": "data/images/MVI_20032/img00383.jpg",
+      "bytes": 62019,
+      "sha256": "0f477c227510dca93c84f52faf6d3db15303bc6498fe9f9ed05167c0cbc482e6",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00383.jpg"
+    },
+    {
+      "frame": 384,
+      "file": "data/images/MVI_20032/img00384.jpg",
+      "bytes": 60875,
+      "sha256": "fbac8790228f27cff832f352471654530dc498886a6c380f5a2bda8ea0ecee90",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00384.jpg"
+    },
+    {
+      "frame": 385,
+      "file": "data/images/MVI_20032/img00385.jpg",
+      "bytes": 62485,
+      "sha256": "1243679dab3d2c58c88cd77ea4b976baa437075ba1d0aa64bfd6d86c5a194c6a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00385.jpg"
+    },
+    {
+      "frame": 386,
+      "file": "data/images/MVI_20032/img00386.jpg",
+      "bytes": 63015,
+      "sha256": "99130ed9d7324a0326bdfcf567672598e578e617b2bfc32632579f80ed6d2615",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00386.jpg"
+    },
+    {
+      "frame": 387,
+      "file": "data/images/MVI_20032/img00387.jpg",
+      "bytes": 62748,
+      "sha256": "cd72db723d661fc13c82d70d349937f5e3b02d7f45ff4a46db8a102a0c02e341",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00387.jpg"
+    },
+    {
+      "frame": 388,
+      "file": "data/images/MVI_20032/img00388.jpg",
+      "bytes": 62614,
+      "sha256": "24cb1e0081a3e223efabc73dbf34ee90802939e16bc8bc6ac866805791ef1097",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00388.jpg"
+    },
+    {
+      "frame": 389,
+      "file": "data/images/MVI_20032/img00389.jpg",
+      "bytes": 62201,
+      "sha256": "0caf505d6bae929f02356a678701b48bcd6ce912d97da1548b02c982a572d8a7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00389.jpg"
+    },
+    {
+      "frame": 390,
+      "file": "data/images/MVI_20032/img00390.jpg",
+      "bytes": 62081,
+      "sha256": "7e4054a1211ceea85aa7585564a9b782c12b2e02e11b052ffc4ecd414373fddd",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00390.jpg"
+    },
+    {
+      "frame": 391,
+      "file": "data/images/MVI_20032/img00391.jpg",
+      "bytes": 62841,
+      "sha256": "fe90d5af55d78de76edf904b9a1080f2ae84be777be2a36a433059f0d12de3db",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00391.jpg"
+    },
+    {
+      "frame": 392,
+      "file": "data/images/MVI_20032/img00392.jpg",
+      "bytes": 63023,
+      "sha256": "c729f218acc5330fe4276033424fbe79ca44f6f2a8407e83abc24f8284687dd8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00392.jpg"
+    },
+    {
+      "frame": 393,
+      "file": "data/images/MVI_20032/img00393.jpg",
+      "bytes": 61957,
+      "sha256": "7dfd864b944880cb886983adfe82354706a0d2853d24a727053820090b89e1d1",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00393.jpg"
+    },
+    {
+      "frame": 394,
+      "file": "data/images/MVI_20032/img00394.jpg",
+      "bytes": 61237,
+      "sha256": "d4c99902b485c7064c6bab14f8266b8c498a26c04b6755f538f8099aba1024ff",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00394.jpg"
+    },
+    {
+      "frame": 395,
+      "file": "data/images/MVI_20032/img00395.jpg",
+      "bytes": 60568,
+      "sha256": "64f92e83e8c4c3622686c3494919dc659bb07645d9b7a72341ff59155712c482",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00395.jpg"
+    },
+    {
+      "frame": 396,
+      "file": "data/images/MVI_20032/img00396.jpg",
+      "bytes": 62432,
+      "sha256": "ac912caf69359fb0b9d934f8a6d61253f7a7b7c96ce60767457ff891fb080dbc",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00396.jpg"
+    },
+    {
+      "frame": 397,
+      "file": "data/images/MVI_20032/img00397.jpg",
+      "bytes": 61836,
+      "sha256": "3980aa08df8a3bc3664ac23165620d3889ee74fc503cf04d70eb0acb4ed6288f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00397.jpg"
+    },
+    {
+      "frame": 398,
+      "file": "data/images/MVI_20032/img00398.jpg",
+      "bytes": 61027,
+      "sha256": "c2388aae23987b05328c8993a22a91b6bafea0967cb1eb7a3facdb2bf395b59a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00398.jpg"
+    },
+    {
+      "frame": 399,
+      "file": "data/images/MVI_20032/img00399.jpg",
+      "bytes": 61426,
+      "sha256": "f6f270dabe3cad0f76c91f42ed11a5c45fa4f95de16eaf6049e71bb4b7e47c04",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00399.jpg"
+    },
+    {
+      "frame": 400,
+      "file": "data/images/MVI_20032/img00400.jpg",
+      "bytes": 62092,
+      "sha256": "e6dc3739f28c008e52429d4c51bec7246d1e0c1f49ba0bd2d048812fd3494d86",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00400.jpg"
+    },
+    {
+      "frame": 401,
+      "file": "data/images/MVI_20032/img00401.jpg",
+      "bytes": 62454,
+      "sha256": "039306daf1f1f577c49fbc6f542217fdb10bc66a841896f2b9a5eef77a60f3e5",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00401.jpg"
+    },
+    {
+      "frame": 402,
+      "file": "data/images/MVI_20032/img00402.jpg",
+      "bytes": 62559,
+      "sha256": "0ce221a7d0c6cbedd0703f7ff16deb4d54418445c5817aab1758b51682442420",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00402.jpg"
+    },
+    {
+      "frame": 403,
+      "file": "data/images/MVI_20032/img00403.jpg",
+      "bytes": 62607,
+      "sha256": "cdc4d84370790de2b5771fa646cacb1f534610c73f17087681543ff32a4718e0",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00403.jpg"
+    },
+    {
+      "frame": 404,
+      "file": "data/images/MVI_20032/img00404.jpg",
+      "bytes": 62524,
+      "sha256": "6b72de611906c83829de0fa03cac9a1573ea98ce84dead659a2ed89da15d8bf1",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00404.jpg"
+    },
+    {
+      "frame": 405,
+      "file": "data/images/MVI_20032/img00405.jpg",
+      "bytes": 62353,
+      "sha256": "ea3d9ab73ebcde033f459db4abc4775c4b5e5bef89525662f9c59fffb5f5b17b",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00405.jpg"
+    },
+    {
+      "frame": 406,
+      "file": "data/images/MVI_20032/img00406.jpg",
+      "bytes": 61871,
+      "sha256": "aa98f7717807e29bd7eb6549d08670e137d2c0f4e8c4ff7d3b0459ef503e241f",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00406.jpg"
+    },
+    {
+      "frame": 407,
+      "file": "data/images/MVI_20032/img00407.jpg",
+      "bytes": 60672,
+      "sha256": "b6d82ca8ef37b1f86f5fe76c27d4e5d2e575c3cb0563c9388cecdfb1e1c20356",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00407.jpg"
+    },
+    {
+      "frame": 408,
+      "file": "data/images/MVI_20032/img00408.jpg",
+      "bytes": 62204,
+      "sha256": "1ced6519a505ebfc56123f8ca0438de9e108ad0ce473f896bcda7721055c15bd",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00408.jpg"
+    },
+    {
+      "frame": 409,
+      "file": "data/images/MVI_20032/img00409.jpg",
+      "bytes": 61660,
+      "sha256": "c5dd5429ece0883eaeb41e20e7fbbc848dadad02c7d9706a48fe12b9f5fe1935",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00409.jpg"
+    },
+    {
+      "frame": 410,
+      "file": "data/images/MVI_20032/img00410.jpg",
+      "bytes": 62403,
+      "sha256": "b76237adffd2b2a16a9889193352f63fb1326512d983157d879ab6b7d52036d7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00410.jpg"
+    },
+    {
+      "frame": 411,
+      "file": "data/images/MVI_20032/img00411.jpg",
+      "bytes": 62456,
+      "sha256": "caf593b24916329700bbfc686af5a673d9f48d8892cb844b5b00887528759610",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00411.jpg"
+    },
+    {
+      "frame": 412,
+      "file": "data/images/MVI_20032/img00412.jpg",
+      "bytes": 62798,
+      "sha256": "4df1583504d1e0a4350f9a7452f9d695c3c6ed3ca3635996bc8eca3afb7ad57c",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00412.jpg"
+    },
+    {
+      "frame": 413,
+      "file": "data/images/MVI_20032/img00413.jpg",
+      "bytes": 61714,
+      "sha256": "1df2ce9f980db51675baeea516a5611a5c4cc655e6230eb5b6b804f16f514c6e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00413.jpg"
+    },
+    {
+      "frame": 414,
+      "file": "data/images/MVI_20032/img00414.jpg",
+      "bytes": 61955,
+      "sha256": "51ec07580ae0556c6161d8ae267abd775d1f2c1aa4c97aff97225fb0272b4788",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00414.jpg"
+    },
+    {
+      "frame": 415,
+      "file": "data/images/MVI_20032/img00415.jpg",
+      "bytes": 62169,
+      "sha256": "c9802158e7bba47de8aa99c8057da5cfd3ee662f23cb6562807b12e9531a331a",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00415.jpg"
+    },
+    {
+      "frame": 416,
+      "file": "data/images/MVI_20032/img00416.jpg",
+      "bytes": 62507,
+      "sha256": "ff984d94f29b68602d93b383dcd55d513f8c97b871810a1c40cdfee60ad25139",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00416.jpg"
+    },
+    {
+      "frame": 417,
+      "file": "data/images/MVI_20032/img00417.jpg",
+      "bytes": 62871,
+      "sha256": "ddf141fb8cd58c0065b6af7defc373fe5492fe7d4cd907dfad3f99f763286733",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00417.jpg"
+    },
+    {
+      "frame": 418,
+      "file": "data/images/MVI_20032/img00418.jpg",
+      "bytes": 60935,
+      "sha256": "fde856177e40aeffad2c73a94f3e1129626d4548b5131c8fec828af078ea2686",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00418.jpg"
+    },
+    {
+      "frame": 419,
+      "file": "data/images/MVI_20032/img00419.jpg",
+      "bytes": 62253,
+      "sha256": "fdb8e8458cbd5d987aad9d8db2255ed143ef4a3136489aa7951122d144b83a97",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00419.jpg"
+    },
+    {
+      "frame": 420,
+      "file": "data/images/MVI_20032/img00420.jpg",
+      "bytes": 63257,
+      "sha256": "8943ea182a76f6316168b7bb36bccb5b4f790f1203a5fdf8e8cb1f097fd3686d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00420.jpg"
+    },
+    {
+      "frame": 421,
+      "file": "data/images/MVI_20032/img00421.jpg",
+      "bytes": 63784,
+      "sha256": "66910c9debd9eb741a8f5dc10e444faa96e1d4824a180bcd10745b2581a49c50",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00421.jpg"
+    },
+    {
+      "frame": 422,
+      "file": "data/images/MVI_20032/img00422.jpg",
+      "bytes": 62819,
+      "sha256": "e64ade7b4ac82a3721f5d177b052c8f47598d7c727e88499d4e89328ddc271ad",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00422.jpg"
+    },
+    {
+      "frame": 423,
+      "file": "data/images/MVI_20032/img00423.jpg",
+      "bytes": 62828,
+      "sha256": "b031d876c8a95bbb006f1ecd47d875038ea4aaa8dbf66db9afea2ce591529cfb",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00423.jpg"
+    },
+    {
+      "frame": 424,
+      "file": "data/images/MVI_20032/img00424.jpg",
+      "bytes": 63259,
+      "sha256": "c2d6c4ef28936c0a830eaafde3b2a6145814a5648216d8646322aa146dc4ace9",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00424.jpg"
+    },
+    {
+      "frame": 425,
+      "file": "data/images/MVI_20032/img00425.jpg",
+      "bytes": 63543,
+      "sha256": "0eb6d65adb377ea4708287fde8f429dca001eac39107447354771be7eff1abd2",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00425.jpg"
+    },
+    {
+      "frame": 426,
+      "file": "data/images/MVI_20032/img00426.jpg",
+      "bytes": 63631,
+      "sha256": "977982bacf1a107f94fca64be3d1d2fbcb91aaff10e7e4a4d522385902c446b7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00426.jpg"
+    },
+    {
+      "frame": 427,
+      "file": "data/images/MVI_20032/img00427.jpg",
+      "bytes": 63564,
+      "sha256": "5d854d8328be7c151d47277adb4a2f88d2055590698839d59f48e93bfd091c13",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00427.jpg"
+    },
+    {
+      "frame": 428,
+      "file": "data/images/MVI_20032/img00428.jpg",
+      "bytes": 63517,
+      "sha256": "f2c245119a565a27039d0426d42b06e137544a6c455e8fd305815ce11503828d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00428.jpg"
+    },
+    {
+      "frame": 429,
+      "file": "data/images/MVI_20032/img00429.jpg",
+      "bytes": 62427,
+      "sha256": "8e983ca3fd3d416fb1a75676a0114a268ed0c0e523b8a5d501468b8dedde9637",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00429.jpg"
+    },
+    {
+      "frame": 430,
+      "file": "data/images/MVI_20032/img00430.jpg",
+      "bytes": 61590,
+      "sha256": "1034f2edd7ce31219f2a52eb9ae1c1b8af5a968fd5f4db624d1b92e112b8fea7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00430.jpg"
+    },
+    {
+      "frame": 431,
+      "file": "data/images/MVI_20032/img00431.jpg",
+      "bytes": 62156,
+      "sha256": "65d1c73899e3d7ff454f417e9aed26eca542deb2e88973f1b7d231963852dd1d",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00431.jpg"
+    },
+    {
+      "frame": 432,
+      "file": "data/images/MVI_20032/img00432.jpg",
+      "bytes": 63082,
+      "sha256": "26f65d7039c1a4fe379d5e2841851e580975890c9edeb294c752708f470018e7",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00432.jpg"
+    },
+    {
+      "frame": 433,
+      "file": "data/images/MVI_20032/img00433.jpg",
+      "bytes": 63061,
+      "sha256": "e80ef51512e6a7fe04fd9eef3b988101f339702ce98451f130f5ff0b25468706",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00433.jpg"
+    },
+    {
+      "frame": 434,
+      "file": "data/images/MVI_20032/img00434.jpg",
+      "bytes": 63502,
+      "sha256": "78be74e2ceec35c1aef0261b9873c549f7d34242b2e41df71ba2abc173032a9e",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00434.jpg"
+    },
+    {
+      "frame": 435,
+      "file": "data/images/MVI_20032/img00435.jpg",
+      "bytes": 62629,
+      "sha256": "bb3329e8d3e4096a95d811c0804929523709634f2690a94672ec42a7801ba867",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00435.jpg"
+    },
+    {
+      "frame": 436,
+      "file": "data/images/MVI_20032/img00436.jpg",
+      "bytes": 63049,
+      "sha256": "600517f8cd4c7ef163ef3c7b5c4caec2acd6976323b48c77a71b07d0eb6ec715",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00436.jpg"
+    },
+    {
+      "frame": 437,
+      "file": "data/images/MVI_20032/img00437.jpg",
+      "bytes": 62107,
+      "sha256": "9a5d0085917a6f4401e68dce0d3819a643c9c0212c512f141d96d136104f52c8",
+      "url": "https://huggingface.co/datasets/sunnycloudhust/TrafficVision/resolve/47b78997538030f06a3013d2a119bdfda025982f/data/ua_detrac/raw/DETRAC/DETRAC-Images/DETRAC-Images/MVI_20032/img00437.jpg"
+    }
+  ]
+}

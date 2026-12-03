@@ -1,0 +1,13 @@
+TRACKED 100 / 1070
+TRACKED 200 / 1070
+TRACKED 300 / 1070
+TRACKED 400 / 1070
+TRACKED 500 / 1070
+TRACKED 600 / 1070
+TRACKED 700 / 1070
+TRACKED 800 / 1070
+TRACKED 900 / 1070
+TRACKED 1000 / 1070
+PASS same prediction: unannotated frame FP=0; explicitly empty frame FP=1
+PASS FULL VIDEO 1070 original frames; 500 annotated; 570 not scored
+PASS masked injection leaves all metrics unchanged; wrong mask adds exactly one FP

@@ -1,0 +1,1510 @@
+{
+  "passed": true,
+  "videos": 60,
+  "metrics": 600,
+  "timing_runs": 3000,
+  "sequences": [
+    {
+      "sequence": "MVI_39811",
+      "group": "low",
+      "density": 1.198,
+      "original_frames": 1070,
+      "annotated_frames": 500,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63544",
+      "group": "low",
+      "density": 2.053347280334728,
+      "original_frames": 1160,
+      "annotated_frames": 956,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40992",
+      "group": "low",
+      "density": 2.331762488218662,
+      "original_frames": 2160,
+      "annotated_frames": 2122,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40991",
+      "group": "low",
+      "density": 2.441511697660468,
+      "original_frames": 1820,
+      "annotated_frames": 1667,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_39761",
+      "group": "low",
+      "density": 2.7135298563869994,
+      "original_frames": 1660,
+      "annotated_frames": 1323,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40152",
+      "group": "low",
+      "density": 3.002290950744559,
+      "original_frames": 1750,
+      "annotated_frames": 1746,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_39861",
+      "group": "low",
+      "density": 3.1315436241610737,
+      "original_frames": 745,
+      "annotated_frames": 745,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20032",
+      "group": "low",
+      "density": 3.2265446224256293,
+      "original_frames": 437,
+      "annotated_frames": 437,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63525",
+      "group": "low",
+      "density": 3.4944162436548223,
+      "original_frames": 985,
+      "annotated_frames": 985,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_39931",
+      "group": "low",
+      "density": 3.497227356746765,
+      "original_frames": 1270,
+      "annotated_frames": 1082,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40211",
+      "group": "low",
+      "density": 3.5839833593343733,
+      "original_frames": 1950,
+      "annotated_frames": 1923,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40962",
+      "group": "low",
+      "density": 3.7696,
+      "original_frames": 1875,
+      "annotated_frames": 1875,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40141",
+      "group": "low",
+      "density": 3.88875,
+      "original_frames": 1600,
+      "annotated_frames": 1600,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_39851",
+      "group": "low",
+      "density": 3.9704510108864697,
+      "original_frames": 1420,
+      "annotated_frames": 1286,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_39781",
+      "group": "low",
+      "density": 4.018807092960774,
+      "original_frames": 1865,
+      "annotated_frames": 1861,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40181",
+      "group": "low",
+      "density": 4.1905882352941175,
+      "original_frames": 1700,
+      "annotated_frames": 1700,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40213",
+      "group": "low",
+      "density": 4.322109988776655,
+      "original_frames": 1790,
+      "annotated_frames": 1782,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40161",
+      "group": "low",
+      "density": 4.326174496644295,
+      "original_frames": 1490,
+      "annotated_frames": 1490,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_39821",
+      "group": "low",
+      "density": 4.592045454545454,
+      "original_frames": 880,
+      "annotated_frames": 880,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40212",
+      "group": "low",
+      "density": 4.6621301775147925,
+      "original_frames": 1690,
+      "annotated_frames": 1690,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_39801",
+      "group": "medium",
+      "density": 5.012429378531073,
+      "original_frames": 885,
+      "annotated_frames": 885,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40981",
+      "group": "medium",
+      "density": 5.187468671679198,
+      "original_frames": 1995,
+      "annotated_frames": 1995,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_39771",
+      "group": "medium",
+      "density": 5.422807017543859,
+      "original_frames": 570,
+      "annotated_frames": 570,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40732",
+      "group": "medium",
+      "density": 5.430188679245283,
+      "original_frames": 2120,
+      "annotated_frames": 2120,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20062",
+      "group": "medium",
+      "density": 5.485,
+      "original_frames": 800,
+      "annotated_frames": 800,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_41073",
+      "group": "medium",
+      "density": 5.567123287671233,
+      "original_frames": 1825,
+      "annotated_frames": 1825,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63562",
+      "group": "medium",
+      "density": 5.623628691983122,
+      "original_frames": 1185,
+      "annotated_frames": 1185,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20033",
+      "group": "medium",
+      "density": 5.871173469387755,
+      "original_frames": 784,
+      "annotated_frames": 784,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63552",
+      "group": "medium",
+      "density": 6.078260869565217,
+      "original_frames": 1150,
+      "annotated_frames": 1150,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40162",
+      "group": "medium",
+      "density": 6.313441483198146,
+      "original_frames": 1765,
+      "annotated_frames": 1726,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40244",
+      "group": "medium",
+      "density": 6.359851301115242,
+      "original_frames": 1345,
+      "annotated_frames": 1345,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40963",
+      "group": "medium",
+      "density": 6.395054945054945,
+      "original_frames": 1820,
+      "annotated_frames": 1820,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_41063",
+      "group": "medium",
+      "density": 6.423255813953489,
+      "original_frames": 1505,
+      "annotated_frames": 1505,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40751",
+      "group": "medium",
+      "density": 6.430567685589519,
+      "original_frames": 1145,
+      "annotated_frames": 1145,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63554",
+      "group": "medium",
+      "density": 6.770934256055363,
+      "original_frames": 1445,
+      "annotated_frames": 1445,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40172",
+      "group": "medium",
+      "density": 6.831499051233396,
+      "original_frames": 2635,
+      "annotated_frames": 2635,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63563",
+      "group": "medium",
+      "density": 6.845323741007194,
+      "original_frames": 1390,
+      "annotated_frames": 1390,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63521",
+      "group": "medium",
+      "density": 7.342092457420924,
+      "original_frames": 2055,
+      "annotated_frames": 2055,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63553",
+      "group": "medium",
+      "density": 7.6185053380782914,
+      "original_frames": 1405,
+      "annotated_frames": 1405,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_63561",
+      "group": "medium",
+      "density": 7.620233463035019,
+      "original_frames": 1285,
+      "annotated_frames": 1285,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40171",
+      "group": "high",
+      "density": 7.641739130434782,
+      "original_frames": 1150,
+      "annotated_frames": 1150,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20063",
+      "group": "high",
+      "density": 7.94,
+      "original_frames": 800,
+      "annotated_frames": 800,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40752",
+      "group": "high",
+      "density": 8.294320987654322,
+      "original_frames": 2025,
+      "annotated_frames": 2025,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40243",
+      "group": "high",
+      "density": 8.315415019762845,
+      "original_frames": 1265,
+      "annotated_frames": 1265,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40241",
+      "group": "high",
+      "density": 8.82456896551724,
+      "original_frames": 2320,
+      "annotated_frames": 2320,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20011",
+      "group": "high",
+      "density": 8.885542168674698,
+      "original_frames": 664,
+      "annotated_frames": 664,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20012",
+      "group": "high",
+      "density": 8.911324786324787,
+      "original_frames": 936,
+      "annotated_frames": 936,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40131",
+      "group": "high",
+      "density": 9.096048632218846,
+      "original_frames": 1645,
+      "annotated_frames": 1645,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20051",
+      "group": "high",
+      "density": 9.45916114790287,
+      "original_frames": 906,
+      "annotated_frames": 906,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20061",
+      "group": "high",
+      "density": 10.935,
+      "original_frames": 800,
+      "annotated_frames": 800,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20034",
+      "group": "high",
+      "density": 10.96875,
+      "original_frames": 800,
+      "annotated_frames": 800,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40201",
+      "group": "high",
+      "density": 11.60972972972973,
+      "original_frames": 925,
+      "annotated_frames": 925,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20052",
+      "group": "high",
+      "density": 11.854466858789625,
+      "original_frames": 694,
+      "annotated_frames": 694,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40192",
+      "group": "high",
+      "density": 12.699772209567199,
+      "original_frames": 2195,
+      "annotated_frames": 2195,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20065",
+      "group": "high",
+      "density": 13.761666666666667,
+      "original_frames": 1200,
+      "annotated_frames": 1200,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20035",
+      "group": "high",
+      "density": 14.135,
+      "original_frames": 800,
+      "annotated_frames": 800,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40191",
+      "group": "high",
+      "density": 14.695390781563127,
+      "original_frames": 2495,
+      "annotated_frames": 2495,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_20064",
+      "group": "high",
+      "density": 15.05625,
+      "original_frames": 800,
+      "annotated_frames": 800,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40204",
+      "group": "high",
+      "density": 18.144489795918368,
+      "original_frames": 1225,
+      "annotated_frames": 1225,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    },
+    {
+      "sequence": "MVI_40871",
+      "group": "high",
+      "density": 18.317441860465117,
+      "original_frames": 1720,
+      "annotated_frames": 1720,
+      "metrics": 10,
+      "timing_runs": 50,
+      "source_integrity": true,
+      "runtime": {
+        "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+        "platform": "macOS-27.0.1-arm64-arm-64bit",
+        "packages": {
+          "torch": "2.4.1",
+          "torchvision": "0.19.1",
+          "ultralytics": "8.3.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "opencv-python": "4.10.0.84",
+          "lapx": "0.5.11"
+        },
+        "cpu": "Apple M4",
+        "memory_bytes": 25769803776
+      }
+    }
+  ],
+  "image_integrity_scope": "Image counts/manifests checked here; every input JPEG was hashed by runner before measurement; not rehashed in this analysis.",
+  "limitation": "No continuous temperature, clock or power telemetry. Video order sorted by density: group timing contrasts can be confounded by thermal/time drift."
+}

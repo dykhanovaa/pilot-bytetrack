@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-12-03T07:38:08.105304+00:00",
+  "git_commit": "8526253f3c979f3ab905bfa96962317406b38f68",
+  "source_hashes": {
+    "audit_cached_pilot.py": "0f08cb96d0a257a38d6603c86dfee3ea2c7b411af5c363b63ee5594401a61e12",
+    "class_check.py": "0e1e3f8dd848fa7e3ef705ba49c2c42403130cddbd387c10386bf66e59952c36",
+    "colab_smoke.py": "ce020fbfde5096dc7aa632e470275b2f8e87cae37a537701b5b3b48dcb13fec3",
+    "download_sequence.py": "058d0a0c3edd6d4f3b6492a04764ae4679d7ae414fc7f9b3a30fbc77b28d5ee1",
+    "fetch_data.py": "6aa23685f8103a12a9db184dbadcd22c69ea7d78f602700d5894079d059a3440",
+    "freeze_main.py": "b7f53fc9b755e2779a0902279da8c270101377f7b0ddd7b8dad656de379eb3d6",
+    "main_series.py": "736aad0a8027813f617ddd15419a577b2379c1b28fdeac9d93346c9f5eae0d2b",
+    "package_pilot.py": "bf498d78a5e666ed5c6c10a908ed628a60d7de92506a917229beaa0334ed3358",
+    "patch_trackeval.py": "bfc42345568981ff85748aee852c421c96b9e86ddc42c7e3e13ea4512ed7f91a",
+    "pilot.py": "5e3bc78e6c58cbbd40e9b92e6de614607dc52b8a4b01edcb9e7a8af340b991fd",
+    "plot_version_comparison.py": "2911f4ee00394659325d681d11c1dcda9e9800e433ee531a1a9a083481e44ddf",
+    "protocol.json": "732f69f1b4796ec01b10631f9daf753b0cd8e2f9ef94be22ca6f454b89cab044",
+    "provenance.py": "8be9c5b90fe19eead1f3102d0a80b3daf702c2579d36c1e9d8e557dfd2abebaa",
+    "requirements.lock": "1b28619c957268e570b35b2eb414bcc7daa1ee86011bd28de7536ffa5533ca2c",
+    "run_main_batch.py": "f0f3537d69f8208733e1008cf7f2c8953bde4c93b93f878c7ee2942043e84cce",
+    "run_pilot.py": "983e02a3ce701f7a4004ac54cd8865442372709ac561cbb28d626f55c04e8b72",
+    "scoring.py": "8ec45a82c5ee72d2379e8520c05a6a9d4729a201f678c263b43792cefeff2962",
+    "skip_aware.py": "0a930455c499d98de8c902ed8c25ee3c2bd2c08a69497057ab2427644ae8b21f",
+    "synthetic.py": "c356bf8d20b0a6d1c923cbe012ac9641d43ebf493d93b6945231ba371f9e3bee",
+    "test_boundaries.py": "32b05f77aed09edb071960a48660fdf3e87c16c088e8f46a48fab7072ca99079",
+    "test_full_mask.py": "65db36669af7bb4aa7b8f16f535ffae8a3b3e0b4daa75994716bd4a3d413df9e",
+    "trackeval_numpy.patch": "ec77264847240252442dea6ba36cbb01601eb6dd6a2ea053384dec071bc98606",
+    "update_documents.py": "61f6fe9f2297098f3594582b9759cea9f0c61011948e58002e2cf35fae334afd",
+    "vendor/TrackEval/UPSTREAM.json": "737d05e74b1d6f61666273fedf0612fa585e76d9a9935cfa96e5b23809ea4f6a"
+  },
+  "git_status": "M .DS_Store\n M evidence/revision_review/cached_replay/source_manifest.json\n M evidence/revision_review/cached_replay/source_snapshot/pilot.py\n M evidence/revision_review/cached_replay/source_snapshot/protocol.json\n M evidence/revision_review/cached_replay/source_snapshot/provenance.py\n M evidence/revision_review/cached_replay/source_snapshot/run_pilot.py\n M evidence/revision_review/full_train_mask/source_manifest.json\n M evidence/revision_review/full_train_mask/source_snapshot/pilot.py\n M evidence/revision_review/full_train_mask/source_snapshot/protocol.json\n M evidence/revision_review/full_train_mask/source_snapshot/provenance.py\n M evidence/revision_review/full_train_mask/source_snapshot/run_pilot.py",
+  "weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "packages": {
+      "torch": "2.4.1",
+      "torchvision": "0.19.1",
+      "ultralytics": "8.3.0",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "opencv-python": "4.10.0.84",
+      "lapx": "0.5.11"
+    },
+    "cpu": "Apple M4",
+    "memory_bytes": 25769803776
+  },
+  "purpose": "main series v2",
+  "frozen_source_commit": "2e08362435528852f4cb9c01478953d2ceeb9c96",
+  "selected_sequences": [
+    "MVI_20063"
+  ],
+  "complete_design": false,
+  "intervals": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "timing_repeats": 5,
+  "path_sanitization": {
+    "note": "Machine-specific paths removed after experiment. Original digests retained below; source_hashes describe distributed sanitized snapshots. Frozen scientific sources unchanged.",
+    "original_source_hashes": {
+      "update_documents.py": "6b396bdb060b6f559ef73ada804fa3db576d0e5e3713e313ebf666e28973273b"
+    }
+  }
+}

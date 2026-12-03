@@ -1,0 +1,110 @@
+{
+  "status": "Exploratory post-collection comparison; no new confirmatory p-values. Breakpoint selected only on training videos within each leave-one-video-out fold; k=1 anchored at zero.",
+  "models": [
+    {
+      "group": "low",
+      "linear_leave_video_out_RMSE": 12.44175088995718,
+      "hinge_nested_leave_video_out_RMSE": 12.528298844621117,
+      "full_data_breakpoint": 3,
+      "outer_fold_selected_breakpoints": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        8,
+        3
+      ],
+      "linear_coefficients": [
+        4.128532774904992
+      ],
+      "hinge_coefficients": [
+        3.5194711948383963,
+        0.8856252567294879
+      ]
+    },
+    {
+      "group": "medium",
+      "linear_leave_video_out_RMSE": 19.197515749410368,
+      "hinge_nested_leave_video_out_RMSE": 18.867916118731337,
+      "full_data_breakpoint": 6,
+      "outer_fold_selected_breakpoints": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "linear_coefficients": [
+        5.664228778670202
+      ],
+      "hinge_coefficients": [
+        6.91036736340327,
+        -4.439368708111552
+      ]
+    },
+    {
+      "group": "high",
+      "linear_leave_video_out_RMSE": 16.586611149893013,
+      "hinge_nested_leave_video_out_RMSE": 16.59894597908916,
+      "full_data_breakpoint": 3,
+      "outer_fold_selected_breakpoints": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "linear_coefficients": [
+        3.9668274677602064
+      ],
+      "hinge_coefficients": [
+        3.2719717438357447,
+        1.0103769455024054
+      ]
+    }
+  ]
+}

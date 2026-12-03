@@ -8,7 +8,7 @@ from docx.oxml import OxmlElement
 ROOT=Path(__file__).resolve().parent;E=ROOT/'evidence';OUT=ROOT/'documents';OUT.mkdir(exist_ok=True)
 passport=json.loads((E/'passport.json').read_text());manifest=json.loads((E/'main_manifest.json').read_text())
 sha=passport['weights_sha256'];commit=passport['trackeval_commit'];boundary=manifest['boundary_midpoints']
-source='/Users/dykhanovaa/Desktop/<3/7 сем/смз/введение 1.2/смз введение 2.docx'
+source=ROOT/'documents'/'Исходное введение.docx'
 d=Document(source)
 repl={
 14:'В работе используется ByteTrack-SkipAware v1 — явно заданная адаптация ByteTrack из ultralytics 8.3.0 для кадров без наблюдения. Она сохраняет штатную модель движения и сопоставление, но различает пропуск запуска детектора и реальный пустой результат. Исследуется зависимость потерь качества от интервала детекций и количества транспортных средств в кадре; практический результат — граница допустимого интервала. Ускорение измеряется как дополнительный показатель.',

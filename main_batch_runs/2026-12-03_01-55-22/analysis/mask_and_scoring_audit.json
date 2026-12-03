@@ -1,0 +1,1166 @@
+{
+  "passed": true,
+  "sequences": [
+    {
+      "sequence": "MVI_39811",
+      "GT_dets": 599,
+      "annotated_frames": 500,
+      "unknown_frames": 570,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 643,
+        "2": 568,
+        "3": 555,
+        "4": 486,
+        "5": 349,
+        "6": 162,
+        "7": 93,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      }
+    },
+    {
+      "sequence": "MVI_63544",
+      "GT_dets": 1963,
+      "annotated_frames": 956,
+      "unknown_frames": 204,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 2137,
+        "2": 2012,
+        "3": 1970,
+        "4": 1727,
+        "5": 1695,
+        "6": 1457,
+        "7": 1222,
+        "8": 973,
+        "9": 838,
+        "10": 822
+      }
+    },
+    {
+      "sequence": "MVI_40992",
+      "GT_dets": 4948,
+      "annotated_frames": 2122,
+      "unknown_frames": 38,
+      "annotated_empty_frames": 8,
+      "prediction_counts": {
+        "1": 3890,
+        "2": 3769,
+        "3": 3630,
+        "4": 3370,
+        "5": 3142,
+        "6": 2611,
+        "7": 2347,
+        "8": 1989,
+        "9": 1593,
+        "10": 1128
+      }
+    },
+    {
+      "sequence": "MVI_40991",
+      "GT_dets": 4070,
+      "annotated_frames": 1667,
+      "unknown_frames": 153,
+      "annotated_empty_frames": 3,
+      "prediction_counts": {
+        "1": 3215,
+        "2": 3094,
+        "3": 2982,
+        "4": 2889,
+        "5": 2601,
+        "6": 2365,
+        "7": 2077,
+        "8": 1818,
+        "9": 1637,
+        "10": 1375
+      }
+    },
+    {
+      "sequence": "MVI_39761",
+      "GT_dets": 3590,
+      "annotated_frames": 1323,
+      "unknown_frames": 337,
+      "annotated_empty_frames": 41,
+      "prediction_counts": {
+        "1": 3498,
+        "2": 3438,
+        "3": 3384,
+        "4": 3276,
+        "5": 3181,
+        "6": 2991,
+        "7": 2528,
+        "8": 2259,
+        "9": 1581,
+        "10": 1302
+      }
+    },
+    {
+      "sequence": "MVI_40152",
+      "GT_dets": 5242,
+      "annotated_frames": 1746,
+      "unknown_frames": 4,
+      "annotated_empty_frames": 37,
+      "prediction_counts": {
+        "1": 5973,
+        "2": 5776,
+        "3": 5507,
+        "4": 4625,
+        "5": 3747,
+        "6": 3268,
+        "7": 2602,
+        "8": 1923,
+        "9": 1670,
+        "10": 1491
+      }
+    },
+    {
+      "sequence": "MVI_39861",
+      "GT_dets": 2333,
+      "annotated_frames": 745,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 1329,
+        "2": 1290,
+        "3": 1268,
+        "4": 1174,
+        "5": 945,
+        "6": 794,
+        "7": 689,
+        "8": 617,
+        "9": 583,
+        "10": 605
+      }
+    },
+    {
+      "sequence": "MVI_20032",
+      "GT_dets": 1410,
+      "annotated_frames": 437,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 1429,
+        "2": 1412,
+        "3": 1391,
+        "4": 1384,
+        "5": 1318,
+        "6": 1283,
+        "7": 1156,
+        "8": 1094,
+        "9": 1052,
+        "10": 938
+      }
+    },
+    {
+      "sequence": "MVI_63525",
+      "GT_dets": 3442,
+      "annotated_frames": 985,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 3115,
+        "2": 3031,
+        "3": 2847,
+        "4": 2747,
+        "5": 2250,
+        "6": 1813,
+        "7": 1608,
+        "8": 1521,
+        "9": 1444,
+        "10": 1455
+      }
+    },
+    {
+      "sequence": "MVI_39931",
+      "GT_dets": 3784,
+      "annotated_frames": 1082,
+      "unknown_frames": 188,
+      "annotated_empty_frames": 4,
+      "prediction_counts": {
+        "1": 3352,
+        "2": 3282,
+        "3": 3197,
+        "4": 3070,
+        "5": 2820,
+        "6": 2520,
+        "7": 2251,
+        "8": 2148,
+        "9": 1710,
+        "10": 1529
+      }
+    },
+    {
+      "sequence": "MVI_40211",
+      "GT_dets": 6892,
+      "annotated_frames": 1923,
+      "unknown_frames": 27,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 5330,
+        "2": 4887,
+        "3": 3175,
+        "4": 872,
+        "5": 290,
+        "6": 167,
+        "7": 123,
+        "8": 149,
+        "9": 203,
+        "10": 140
+      }
+    },
+    {
+      "sequence": "MVI_40962",
+      "GT_dets": 7068,
+      "annotated_frames": 1875,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 6521,
+        "2": 6373,
+        "3": 6276,
+        "4": 6030,
+        "5": 5720,
+        "6": 5490,
+        "7": 4100,
+        "8": 2933,
+        "9": 1686,
+        "10": 769
+      }
+    },
+    {
+      "sequence": "MVI_40141",
+      "GT_dets": 6222,
+      "annotated_frames": 1600,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 5546,
+        "2": 5488,
+        "3": 5417,
+        "4": 5298,
+        "5": 4922,
+        "6": 4632,
+        "7": 4352,
+        "8": 4095,
+        "9": 3608,
+        "10": 3139
+      }
+    },
+    {
+      "sequence": "MVI_39851",
+      "GT_dets": 5106,
+      "annotated_frames": 1286,
+      "unknown_frames": 134,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 3094,
+        "2": 2910,
+        "3": 2735,
+        "4": 2511,
+        "5": 2198,
+        "6": 1962,
+        "7": 1538,
+        "8": 1269,
+        "9": 1043,
+        "10": 960
+      }
+    },
+    {
+      "sequence": "MVI_39781",
+      "GT_dets": 7479,
+      "annotated_frames": 1861,
+      "unknown_frames": 4,
+      "annotated_empty_frames": 5,
+      "prediction_counts": {
+        "1": 7372,
+        "2": 6974,
+        "3": 6799,
+        "4": 6051,
+        "5": 4787,
+        "6": 3834,
+        "7": 3330,
+        "8": 2880,
+        "9": 2722,
+        "10": 2584
+      }
+    },
+    {
+      "sequence": "MVI_40181",
+      "GT_dets": 7124,
+      "annotated_frames": 1700,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 6641,
+        "2": 6422,
+        "3": 6086,
+        "4": 5600,
+        "5": 4520,
+        "6": 3276,
+        "7": 2443,
+        "8": 2240,
+        "9": 2168,
+        "10": 2050
+      }
+    },
+    {
+      "sequence": "MVI_40213",
+      "GT_dets": 7702,
+      "annotated_frames": 1782,
+      "unknown_frames": 8,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 5483,
+        "2": 5026,
+        "3": 3586,
+        "4": 938,
+        "5": 275,
+        "6": 174,
+        "7": 147,
+        "8": 192,
+        "9": 162,
+        "10": 240
+      }
+    },
+    {
+      "sequence": "MVI_40161",
+      "GT_dets": 6446,
+      "annotated_frames": 1490,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 6594,
+        "2": 6422,
+        "3": 6241,
+        "4": 5774,
+        "5": 5209,
+        "6": 4201,
+        "7": 3273,
+        "8": 2265,
+        "9": 1689,
+        "10": 1357
+      }
+    },
+    {
+      "sequence": "MVI_39821",
+      "GT_dets": 4041,
+      "annotated_frames": 880,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 3413,
+        "2": 3191,
+        "3": 2852,
+        "4": 2731,
+        "5": 2270,
+        "6": 1416,
+        "7": 642,
+        "8": 376,
+        "9": 351,
+        "10": 90
+      }
+    },
+    {
+      "sequence": "MVI_40212",
+      "GT_dets": 7879,
+      "annotated_frames": 1690,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 5964,
+        "2": 5398,
+        "3": 4212,
+        "4": 1526,
+        "5": 515,
+        "6": 306,
+        "7": 252,
+        "8": 360,
+        "9": 270,
+        "10": 340
+      }
+    },
+    {
+      "sequence": "MVI_39801",
+      "GT_dets": 4436,
+      "annotated_frames": 885,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 3487,
+        "2": 3120,
+        "3": 2906,
+        "4": 2336,
+        "5": 1496,
+        "6": 921,
+        "7": 647,
+        "8": 381,
+        "9": 300,
+        "10": 240
+      }
+    },
+    {
+      "sequence": "MVI_40981",
+      "GT_dets": 10349,
+      "annotated_frames": 1995,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 9312,
+        "2": 8992,
+        "3": 8463,
+        "4": 7658,
+        "5": 5450,
+        "6": 3495,
+        "7": 2212,
+        "8": 1142,
+        "9": 717,
+        "10": 370
+      }
+    },
+    {
+      "sequence": "MVI_39771",
+      "GT_dets": 3091,
+      "annotated_frames": 570,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 2208,
+        "2": 2037,
+        "3": 1954,
+        "4": 1940,
+        "5": 1766,
+        "6": 1501,
+        "7": 1305,
+        "8": 858,
+        "9": 621,
+        "10": 370
+      }
+    },
+    {
+      "sequence": "MVI_40732",
+      "GT_dets": 11512,
+      "annotated_frames": 2120,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 11041,
+        "2": 10858,
+        "3": 10512,
+        "4": 10344,
+        "5": 10090,
+        "6": 8850,
+        "7": 7586,
+        "8": 6968,
+        "9": 6404,
+        "10": 6020
+      }
+    },
+    {
+      "sequence": "MVI_20062",
+      "GT_dets": 4388,
+      "annotated_frames": 800,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 4626,
+        "2": 4520,
+        "3": 4361,
+        "4": 4215,
+        "5": 4131,
+        "6": 3991,
+        "7": 3679,
+        "8": 3550,
+        "9": 3656,
+        "10": 3385
+      }
+    },
+    {
+      "sequence": "MVI_41073",
+      "GT_dets": 10160,
+      "annotated_frames": 1825,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 8754,
+        "2": 7901,
+        "3": 5061,
+        "4": 848,
+        "5": 65,
+        "6": 61,
+        "7": 152,
+        "8": 168,
+        "9": 189,
+        "10": 120
+      }
+    },
+    {
+      "sequence": "MVI_63562",
+      "GT_dets": 6664,
+      "annotated_frames": 1185,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 5177,
+        "2": 4742,
+        "3": 3498,
+        "4": 859,
+        "5": 60,
+        "6": 36,
+        "7": 35,
+        "8": 80,
+        "9": 72,
+        "10": 70
+      }
+    },
+    {
+      "sequence": "MVI_20033",
+      "GT_dets": 4603,
+      "annotated_frames": 784,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 4237,
+        "2": 4220,
+        "3": 4132,
+        "4": 4064,
+        "5": 3865,
+        "6": 3631,
+        "7": 3345,
+        "8": 3071,
+        "9": 2733,
+        "10": 2482
+      }
+    },
+    {
+      "sequence": "MVI_63552",
+      "GT_dets": 6990,
+      "annotated_frames": 1150,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 5410,
+        "2": 5018,
+        "3": 4102,
+        "4": 2499,
+        "5": 558,
+        "6": 151,
+        "7": 91,
+        "8": 96,
+        "9": 81,
+        "10": 110
+      }
+    },
+    {
+      "sequence": "MVI_40162",
+      "GT_dets": 10897,
+      "annotated_frames": 1726,
+      "unknown_frames": 39,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 10870,
+        "2": 10644,
+        "3": 10243,
+        "4": 9612,
+        "5": 7947,
+        "6": 6702,
+        "7": 5126,
+        "8": 4031,
+        "9": 3473,
+        "10": 2609
+      }
+    },
+    {
+      "sequence": "MVI_40244",
+      "GT_dets": 8554,
+      "annotated_frames": 1345,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 7964,
+        "2": 7242,
+        "3": 5519,
+        "4": 1768,
+        "5": 413,
+        "6": 90,
+        "7": 84,
+        "8": 80,
+        "9": 90,
+        "10": 60
+      }
+    },
+    {
+      "sequence": "MVI_40963",
+      "GT_dets": 11639,
+      "annotated_frames": 1820,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 8494,
+        "2": 8168,
+        "3": 7886,
+        "4": 7244,
+        "5": 6155,
+        "6": 5190,
+        "7": 4095,
+        "8": 2748,
+        "9": 1611,
+        "10": 920
+      }
+    },
+    {
+      "sequence": "MVI_41063",
+      "GT_dets": 9667,
+      "annotated_frames": 1505,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 7318,
+        "2": 6536,
+        "3": 4688,
+        "4": 1371,
+        "5": 98,
+        "6": 60,
+        "7": 70,
+        "8": 88,
+        "9": 117,
+        "10": 150
+      }
+    },
+    {
+      "sequence": "MVI_40751",
+      "GT_dets": 7363,
+      "annotated_frames": 1145,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 6517,
+        "2": 6464,
+        "3": 6358,
+        "4": 6256,
+        "5": 6138,
+        "6": 5868,
+        "7": 5317,
+        "8": 5019,
+        "9": 4533,
+        "10": 4398
+      }
+    },
+    {
+      "sequence": "MVI_63554",
+      "GT_dets": 9784,
+      "annotated_frames": 1445,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 7397,
+        "2": 6817,
+        "3": 5187,
+        "4": 2558,
+        "5": 180,
+        "6": 96,
+        "7": 56,
+        "8": 72,
+        "9": 99,
+        "10": 140
+      }
+    },
+    {
+      "sequence": "MVI_40172",
+      "GT_dets": 18001,
+      "annotated_frames": 2635,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 9588,
+        "2": 9293,
+        "3": 9071,
+        "4": 8416,
+        "5": 7300,
+        "6": 6422,
+        "7": 6330,
+        "8": 6065,
+        "9": 5817,
+        "10": 5685
+      }
+    },
+    {
+      "sequence": "MVI_63563",
+      "GT_dets": 9515,
+      "annotated_frames": 1390,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 6745,
+        "2": 6172,
+        "3": 4859,
+        "4": 1420,
+        "5": 615,
+        "6": 210,
+        "7": 189,
+        "8": 232,
+        "9": 126,
+        "10": 110
+      }
+    },
+    {
+      "sequence": "MVI_63521",
+      "GT_dets": 15088,
+      "annotated_frames": 2055,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 11676,
+        "2": 11456,
+        "3": 11241,
+        "4": 10930,
+        "5": 10535,
+        "6": 9726,
+        "7": 8876,
+        "8": 7942,
+        "9": 6738,
+        "10": 5958
+      }
+    },
+    {
+      "sequence": "MVI_63553",
+      "GT_dets": 10704,
+      "annotated_frames": 1405,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 7976,
+        "2": 7368,
+        "3": 5641,
+        "4": 2513,
+        "5": 718,
+        "6": 368,
+        "7": 328,
+        "8": 396,
+        "9": 371,
+        "10": 270
+      }
+    },
+    {
+      "sequence": "MVI_63561",
+      "GT_dets": 9792,
+      "annotated_frames": 1285,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 7140,
+        "2": 6496,
+        "3": 5011,
+        "4": 1350,
+        "5": 178,
+        "6": 114,
+        "7": 77,
+        "8": 80,
+        "9": 108,
+        "10": 150
+      }
+    },
+    {
+      "sequence": "MVI_40171",
+      "GT_dets": 8788,
+      "annotated_frames": 1150,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 5095,
+        "2": 4931,
+        "3": 4590,
+        "4": 4594,
+        "5": 3965,
+        "6": 3548,
+        "7": 3238,
+        "8": 2964,
+        "9": 2975,
+        "10": 3070
+      }
+    },
+    {
+      "sequence": "MVI_20063",
+      "GT_dets": 6352,
+      "annotated_frames": 800,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 4155,
+        "2": 3972,
+        "3": 4092,
+        "4": 3696,
+        "5": 3710,
+        "6": 3297,
+        "7": 2676,
+        "8": 2144,
+        "9": 2130,
+        "10": 2010
+      }
+    },
+    {
+      "sequence": "MVI_40752",
+      "GT_dets": 16796,
+      "annotated_frames": 2025,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 9939,
+        "2": 9079,
+        "3": 7081,
+        "4": 6016,
+        "5": 5298,
+        "6": 3471,
+        "7": 1250,
+        "8": 493,
+        "9": 401,
+        "10": 436
+      }
+    },
+    {
+      "sequence": "MVI_40243",
+      "GT_dets": 10519,
+      "annotated_frames": 1265,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 9720,
+        "2": 9233,
+        "3": 7655,
+        "4": 3806,
+        "5": 1146,
+        "6": 406,
+        "7": 279,
+        "8": 162,
+        "9": 146,
+        "10": 150
+      }
+    },
+    {
+      "sequence": "MVI_40241",
+      "GT_dets": 20473,
+      "annotated_frames": 2320,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 17705,
+        "2": 16265,
+        "3": 12241,
+        "4": 4657,
+        "5": 1849,
+        "6": 916,
+        "7": 434,
+        "8": 277,
+        "9": 226,
+        "10": 359
+      }
+    },
+    {
+      "sequence": "MVI_20011",
+      "GT_dets": 5900,
+      "annotated_frames": 664,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 4548,
+        "2": 4315,
+        "3": 4037,
+        "4": 3773,
+        "5": 3232,
+        "6": 2817,
+        "7": 2055,
+        "8": 1785,
+        "9": 1742,
+        "10": 1597
+      }
+    },
+    {
+      "sequence": "MVI_20012",
+      "GT_dets": 8341,
+      "annotated_frames": 936,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 6086,
+        "2": 5986,
+        "3": 5763,
+        "4": 5649,
+        "5": 5511,
+        "6": 4946,
+        "7": 4516,
+        "8": 3844,
+        "9": 3685,
+        "10": 3666
+      }
+    },
+    {
+      "sequence": "MVI_40131",
+      "GT_dets": 14963,
+      "annotated_frames": 1645,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 13449,
+        "2": 13349,
+        "3": 13004,
+        "4": 12639,
+        "5": 12596,
+        "6": 11965,
+        "7": 11863,
+        "8": 11145,
+        "9": 10675,
+        "10": 10443
+      }
+    },
+    {
+      "sequence": "MVI_20051",
+      "GT_dets": 8570,
+      "annotated_frames": 906,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 6829,
+        "2": 6531,
+        "3": 6469,
+        "4": 6258,
+        "5": 6109,
+        "6": 5941,
+        "7": 5730,
+        "8": 5503,
+        "9": 5291,
+        "10": 5120
+      }
+    },
+    {
+      "sequence": "MVI_20061",
+      "GT_dets": 8748,
+      "annotated_frames": 800,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 5768,
+        "2": 5555,
+        "3": 5368,
+        "4": 5219,
+        "5": 5080,
+        "6": 5065,
+        "7": 4905,
+        "8": 4745,
+        "9": 4777,
+        "10": 4530
+      }
+    },
+    {
+      "sequence": "MVI_20034",
+      "GT_dets": 8775,
+      "annotated_frames": 800,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 7116,
+        "2": 7034,
+        "3": 6867,
+        "4": 6777,
+        "5": 6398,
+        "6": 6327,
+        "7": 6075,
+        "8": 5733,
+        "9": 5339,
+        "10": 4745
+      }
+    },
+    {
+      "sequence": "MVI_40201",
+      "GT_dets": 10739,
+      "annotated_frames": 925,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 9531,
+        "2": 9106,
+        "3": 8347,
+        "4": 6493,
+        "5": 4475,
+        "6": 2812,
+        "7": 2024,
+        "8": 1021,
+        "9": 160,
+        "10": 80
+      }
+    },
+    {
+      "sequence": "MVI_20052",
+      "GT_dets": 8227,
+      "annotated_frames": 694,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 7046,
+        "2": 6653,
+        "3": 6763,
+        "4": 6431,
+        "5": 6360,
+        "6": 6113,
+        "7": 5641,
+        "8": 5282,
+        "9": 4924,
+        "10": 4464
+      }
+    },
+    {
+      "sequence": "MVI_40192",
+      "GT_dets": 27876,
+      "annotated_frames": 2195,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 27488,
+        "2": 26560,
+        "3": 25614,
+        "4": 23388,
+        "5": 19285,
+        "6": 13845,
+        "7": 8568,
+        "8": 4125,
+        "9": 1810,
+        "10": 1059
+      }
+    },
+    {
+      "sequence": "MVI_20065",
+      "GT_dets": 16514,
+      "annotated_frames": 1200,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 12335,
+        "2": 12068,
+        "3": 11703,
+        "4": 11499,
+        "5": 11082,
+        "6": 10983,
+        "7": 10363,
+        "8": 9348,
+        "9": 8791,
+        "10": 7458
+      }
+    },
+    {
+      "sequence": "MVI_20035",
+      "GT_dets": 11308,
+      "annotated_frames": 800,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 9803,
+        "2": 9713,
+        "3": 9684,
+        "4": 9446,
+        "5": 9174,
+        "6": 9139,
+        "7": 8462,
+        "8": 7900,
+        "9": 7493,
+        "10": 6641
+      }
+    },
+    {
+      "sequence": "MVI_40191",
+      "GT_dets": 36665,
+      "annotated_frames": 2495,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 34104,
+        "2": 33299,
+        "3": 32347,
+        "4": 30237,
+        "5": 24824,
+        "6": 17587,
+        "7": 11984,
+        "8": 6967,
+        "9": 3042,
+        "10": 1173
+      }
+    },
+    {
+      "sequence": "MVI_20064",
+      "GT_dets": 12045,
+      "annotated_frames": 800,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 6396,
+        "2": 6390,
+        "3": 6095,
+        "4": 6016,
+        "5": 5735,
+        "6": 5220,
+        "7": 5005,
+        "8": 4744,
+        "9": 4072,
+        "10": 3540
+      }
+    },
+    {
+      "sequence": "MVI_40204",
+      "GT_dets": 22227,
+      "annotated_frames": 1225,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 16749,
+        "2": 16025,
+        "3": 14747,
+        "4": 10091,
+        "5": 6390,
+        "6": 4224,
+        "7": 2975,
+        "8": 1744,
+        "9": 630,
+        "10": 550
+      }
+    },
+    {
+      "sequence": "MVI_40871",
+      "GT_dets": 31506,
+      "annotated_frames": 1720,
+      "unknown_frames": 0,
+      "annotated_empty_frames": 0,
+      "prediction_counts": {
+        "1": 27318,
+        "2": 26910,
+        "3": 27168,
+        "4": 26445,
+        "5": 25739,
+        "6": 26124,
+        "7": 26358,
+        "8": 25635,
+        "9": 25571,
+        "10": 25098
+      }
+    }
+  ],
+  "TrackEval_recalculation": [
+    {
+      "sequence": "MVI_39811",
+      "group": "low",
+      "conditions": 10,
+      "exact_metrics_match": true
+    },
+    {
+      "sequence": "MVI_39801",
+      "group": "medium",
+      "conditions": 10,
+      "exact_metrics_match": true
+    },
+    {
+      "sequence": "MVI_40171",
+      "group": "high",
+      "conditions": 10,
+      "exact_metrics_match": true
+    }
+  ],
+  "warning": "scoring_mask.json is overwritten for every k by frozen exporter; excluded_predictions and retained_predictions describe only the last k in first-repeat randomized order (checked against saved schedule). Frame sets apply to all k. Individual MOT files were checked separately for all600 conditions."
+}

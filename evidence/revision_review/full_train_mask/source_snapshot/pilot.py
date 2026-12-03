@@ -134,11 +134,13 @@ def main_manifest():
 
 def main():
     torch.set_num_threads(4)
+    from provenance import capture
+    source_manifest=capture(OUT, {'tracker_version':SkipAware.VERSION,'purpose':'technical pilot'})
     main_manifest() # before any quality evaluation
     model=YOLO(str(ROOT/'yolov8n.pt'))
     testlog=checks(model)
     lock=subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True)
-    (ROOT/'requirements.lock').write_text(lock)
+    (OUT/'environment_freeze.txt').write_text(lock)
     def shell(*args):return subprocess.check_output(args,text=True).strip()
     passport=dict(timestamp_utc=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),
         machine=platform.machine(),os=platform.platform(),python=sys.version,
@@ -149,6 +151,8 @@ def main():
         weights_sha256=digest(ROOT/'yolov8n.pt'),
         trackeval_commit=json.loads((ROOT/'vendor'/'TrackEval'/'UPSTREAM.json').read_text())['commit'],
         ultralytics='8.3.0',torch=torch.__version__,tracker_parameters=PARAMS,
+        tracker_version=SkipAware.VERSION,source_commit=source_manifest['git_commit'],
+        source_snapshot='source_snapshot',source_manifest='source_manifest.json',
         protocol_sha256=digest(ROOT/'protocol.json'),trackeval_numpy_patch_sha256=digest(ROOT/'trackeval_numpy.patch'),
         source_hashes={f:digest(ROOT/f) for f in ['skip_aware.py','synthetic.py','pilot.py','fetch_data.py']})
     save('passport.json',passport)
@@ -245,7 +249,7 @@ def main():
     save('metric_sanity.json',sanity);testlog.append('PASS TrackEval perfect=100, empty=0, ID switch after empty GT frame=1')
     for seq in seqs:
         a=all_pred[seq,'adapted_k1'];b=all_pred[seq,'stock_k1'];assert a==b
-    testlog.append('PASS real k1 exact stock/adapted output parity on all three clips')
+    testlog.append('PASS k1 output parity on these three clips; overdue-reactivation boundary intentionally differs from upstream')
     with (OUT/'checks.log').open('a') as f:f.write('\n'.join(testlog)+'\n')
     # Cases for visual review: each sequence, late entry and sampled/forecast frames.
     vis=OUT/'frames';vis.mkdir(exist_ok=True)

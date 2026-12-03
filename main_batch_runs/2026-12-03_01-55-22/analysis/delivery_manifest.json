@@ -1,0 +1,41 @@
+{
+  "scientific_source_unchanged": true,
+  "analysis_scripts": {
+    "analyze_main.py": "c2843d2bb7ac73b1a910d68af765905e0c548c97569eb446e82e32f320fac303",
+    "audit_main_outputs.py": "582f925c756a164e321fbfaff01c5cc59f9bc65bf15719657108d945f4a38d08",
+    "explore_main_results.py": "e84f704079af694481500db7ad0bbc813aa4dcd12cb2bf9cc8e1bcea9c7cc9b5",
+    "build_main_report.py": "b6ac8181c3fa469ca135e724d22fbaae13ab80296da5a4ce9946cfd38264c94b",
+    "error_tables.py": "3fcef06fcce4879b0a8773124156cde231d8c5d53ce9cba2776bb62a48cb877e",
+    "project_paths.py": "14ef6ca2168e97d7562653e3a76c1ba1bb868569fa6ac19a4ebbb1cab483d76a",
+    "sanitize_saved_paths.py": "cea301b25e3f96f01c5b4b3573ec625ceed1d3e9d0b1b4a0e07517a5f24946f4"
+  },
+  "deliverables": {
+    "documents/Результаты основной серии ByteTrack.docx": "b0423815240dd97db813e95ec796466dcecf74fdff83ec37fbc97ccfeb24b68e",
+    "main_batch_runs/2026-12-03_01-55-22/analysis/report.html": "0ea3c54b1c509654e3af36996cc523e260916ccad8f0af21f9620013e3780537",
+    "main_batch_runs/2026-12-03_01-55-22/analysis/summary.csv": "b0dd0695af7bc015e23e28c7b3544def0d3f6d4de6c0562e1e3571af2bab572a",
+    "main_batch_runs/2026-12-03_01-55-22/analysis/hypothesis_tests.json": "c2da437c731228c047f229d2338e9fcc33d5afc82bf59c043cfde5153feacc1e",
+    "main_batch_runs/2026-12-03_01-55-22/analysis/kmax.json": "24db0b1bf30b0e608a6c7cabb83bc46b72c73d2d68da260bf00b74403ba7cbad",
+    "main_batch_runs/2026-12-03_01-55-22/metrics.json": "7f61e7536ce46d1617b1dffbd9dcf9e9ae79e835a503536308d7d1c966167a3e",
+    "main_batch_runs/2026-12-03_01-55-22/timings.json": "65451981d3b34c9fc186fa40df848ebeaef211fd4402d7c79fd20f3f82f18ff5",
+    "main_batch_runs/2026-12-03_01-55-22/analysis/error_counts_by_density.csv": "a1c8a42f061e398905e8aef9b9b6a6a7ef14231275b75c9af8f5285072bb1743",
+    "main_batch_runs/2026-12-03_01-55-22/analysis/error_rates_by_density.csv": "ce4b761344a3a3363e72d54a4411cfb12d34ebbe556f530cdafadccc7eb7b3a0",
+    "main_batch_runs/2026-12-03_01-55-22/analysis/error_tables.json": "de1623cace070d0465ed979364ea40889d54c1da88cc1bc81d03e39f84145ac0"
+  },
+  "verification": {
+    "source_and_completeness_audit": true,
+    "frame_masks_60": true,
+    "MOT_files_600": true,
+    "TrackEval_conditions_recalculated": 30,
+    "independent_threshold_test_crosscheck": true,
+    "Word_pages_visually_checked": 12,
+    "error_table_rows_verified": 30,
+    "error_tables_count": 6,
+    "portable_paths": true,
+    "saved_text_paths_sanitized": true
+  },
+  "limitations": [
+    "Exact inferential algorithms chosen after collection; disclosed in report.",
+    "Bootstrap percentile intervals are approximate; only20 videos per density group and extreme Bonferroni quantiles have Monte Carlo uncertainty.",
+    "No continuous thermal or power telemetry; timings are specific to this CPU run."
+  ]
+}

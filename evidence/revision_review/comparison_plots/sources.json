@@ -1,0 +1,6 @@
+{
+  "v1_metrics": "runs/2026-11-23_11-39-47-213800/metrics_full_frames.json",
+  "v2_metrics": "runs/2026-12-01_17-00-32-023236/metrics_full_frames.json",
+  "max_absolute_HOTA_difference_v1_v2": 0.0,
+  "boundary": "k2 gap26; original saved boundary_v1/v2 traces"
+}
