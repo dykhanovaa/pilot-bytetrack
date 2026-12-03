@@ -1,0 +1,12 @@
+{
+  "saved_run": "runs/2026-11-23_11-39-47-213800",
+  "source_hashes": {
+    "skip_aware.py": "d1025e19e09fa8669610bc56317983fb71312b9f5772530ea86ef73c89ef4926",
+    "synthetic.py": "7ade62973052480226a83fef1423cbb533b9604b9ee2ffd3923184565d911c8f",
+    "pilot.py": "7e17cf4bb1f0b12d2efc1439179edc40d10090af404cdeb7de7b93a7110bda19",
+    "fetch_data.py": "6aa23685f8103a12a9db184dbadcd22c69ea7d78f602700d5894079d059a3440"
+  },
+  "weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "explanation": "After the pilot, TrackEval was converted from an embedded Git repository to ordinary vendored files. Only the passport commit lookup line in pilot.py was changed from git rev-parse to UPSTREAM.json. This restores the exact earlier bytes; all four hashes match the saved passport without LF normalization. Saved passports/results are not rewritten.",
+  "restored_pilot_sha256": "7e17cf4bb1f0b12d2efc1439179edc40d10090af404cdeb7de7b93a7110bda19"
+}

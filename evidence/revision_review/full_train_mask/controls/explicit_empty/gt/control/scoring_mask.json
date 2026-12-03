@@ -1,0 +1,16 @@
+{
+  "sequence": "control",
+  "original_frame_count": 3,
+  "annotated_frames": [
+    1,
+    2,
+    3
+  ],
+  "unannotated_frames": [],
+  "annotated_empty_frames": [
+    2
+  ],
+  "retained_predictions": 3,
+  "excluded_predictions": 0,
+  "policy": "mask both sides, preserve original frame numbers; explicit empty frames stay scored"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "k": 1,
+    "last_observed": 1,
+    "return_frame": 26,
+    "age": 25,
+    "upstream_return_ids": [
+      1
+    ],
+    "v1_return_ids": [
+      1
+    ],
+    "v2_return_ids": [
+      1
+    ],
+    "v2_after_confirmation_ids": [
+      1
+    ],
+    "passed": true
+  },
+  {
+    "k": 1,
+    "last_observed": 1,
+    "return_frame": 27,
+    "age": 26,
+    "upstream_return_ids": [
+      1
+    ],
+    "v1_return_ids": [
+      1
+    ],
+    "v2_return_ids": [],
+    "v2_after_confirmation_ids": [
+      2
+    ],
+    "passed": true
+  },
+  {
+    "k": 2,
+    "last_observed": 1,
+    "return_frame": 25,
+    "age": 24,
+    "upstream_return_ids": [
+      1
+    ],
+    "v1_return_ids": [
+      1
+    ],
+    "v2_return_ids": [
+      1
+    ],
+    "v2_after_confirmation_ids": [
+      1
+    ],
+    "passed": true
+  },
+  {
+    "k": 2,
+    "last_observed": 1,
+    "return_frame": 27,
+    "age": 26,
+    "upstream_return_ids": [
+      1
+    ],
+    "v1_return_ids": [
+      1
+    ],
+    "v2_return_ids": [],
+    "v2_after_confirmation_ids": [
+      2
+    ],
+    "passed": true
+  },
+  {
+    "k": 5,
+    "last_observed": 1,
+    "return_frame": 26,
+    "age": 25,
+    "upstream_return_ids": [
+      1
+    ],
+    "v1_return_ids": [
+      1
+    ],
+    "v2_return_ids": [
+      1
+    ],
+    "v2_after_confirmation_ids": [
+      1
+    ],
+    "passed": true
+  },
+  {
+    "k": 5,
+    "last_observed": 1,
+    "return_frame": 31,
+    "age": 30,
+    "upstream_return_ids": [],
+    "v1_return_ids": [],
+    "v2_return_ids": [],
+    "v2_after_confirmation_ids": [
+      2
+    ],
+    "passed": true
+  }
+]

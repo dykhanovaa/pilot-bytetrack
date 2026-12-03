@@ -1,4 +1,4 @@
-"""ByteTrack-SkipAware v1. Explicit adaptation of ultralytics 8.3.0.
+"""ByteTrack-SkipAware v2. Explicit adaptation of ultralytics 8.3.0.
 
 An unobserved frame is NOT an observed frame with zero detections.
 Unobserved: advance original-frame clock and Kalman predictions, retain
@@ -22,32 +22,47 @@ def stock():
     return BYTETracker(SimpleNamespace(**PARAMS),frame_rate=25)
 
 class SkipAware(BYTETracker):
+    """SkipAware v2: expire BEFORE association on every original frame.
+
+    age = next_original_frame - last_actual_observation.
+    age <= 25 is eligible; age > 25 is removed before any association.
+    This intentionally differs from upstream k=1 at overdue reactivation.
+    """
+    VERSION = 'ByteTrack-SkipAware-v2'
+
     def __init__(self):
         super().__init__(SimpleNamespace(**PARAMS),frame_rate=25)
+        self.expiry_events = []
+
+    def _expire_before_frame(self, frame):
+        for attr in ('tracked_stracks','lost_stracks'):
+            kept = []
+            for track in getattr(self, attr):
+                age = frame - track.end_frame
+                if track.state == TrackState.Removed or age > self.max_time_lost:
+                    if track.state != TrackState.Removed:
+                        self.expiry_events.append(dict(frame=frame,id=int(track.track_id),
+                            last_observed=int(track.end_frame),age=int(age)))
+                    track.mark_removed()
+                    if not any(t is track for t in self.removed_stracks):
+                        self.removed_stracks.append(track)
+                else:
+                    kept.append(track)
+            setattr(self,attr,kept)
+        self.removed_stracks = self.removed_stracks[-999:]
 
     def step(self, detections=None, *, observed):
-        if observed:
-            if detections is None:
-                raise ValueError('Observed frame requires Boxes, possibly empty')
-            return super().update(detections)
-        if detections is not None:
+        if observed and detections is None:
+            raise ValueError('Observed frame requires Boxes, possibly empty')
+        if not observed and detections is not None:
             raise ValueError('Skipped frame has no detector result; use None')
+        self._expire_before_frame(self.frame_id + 1)
+        if observed:
+            return super().update(detections)
         self.frame_id += 1
-        # Same one-frame KF prediction used by upstream for confirmed and lost.
-        pool=self.joint_stracks([t for t in self.tracked_stracks if t.is_activated],
-                               self.lost_stracks)
+        pool = self.joint_stracks([t for t in self.tracked_stracks if t.is_activated],
+                                 self.lost_stracks)
         self.multi_predict(pool)
-        # Unconfirmed tracks are held, without KF prediction, just as upstream
-        # does not predict them in its observed-frame update.
-        # Expiry remains in ORIGINAL frames, never in detector-call counts.
-        for attr in ('tracked_stracks','lost_stracks'):
-            kept=[]
-            for t in getattr(self,attr):
-                if self.frame_id-t.end_frame > self.max_time_lost:
-                    t.mark_removed();self.removed_stracks.append(t)
-                else: kept.append(t)
-            setattr(self,attr,kept)
-        self.removed_stracks=self.removed_stracks[-999:]
         return np.asarray([t.result for t in self.tracked_stracks if t.is_activated],
                           dtype=np.float32).reshape(-1,8)
 

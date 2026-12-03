@@ -80,6 +80,8 @@ def main():
     print('Результаты:', folder, flush=True)
     try:
         check_environment()
+        from provenance import capture
+        capture(folder, {'purpose':'technical pilot launcher','mode':args.mode})
         if args.mode in ['synthetic','all']:
             import synthetic
             synthetic.OUT = folder

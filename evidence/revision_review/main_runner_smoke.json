@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "frames": 3,
+  "k": 2,
+  "timing": {
+    "total_seconds": 0.283399083011318,
+    "frame_ms": 94.46636100377266,
+    "effective_fps": 10.585778782778172,
+    "detector_calls": 2,
+    "read_decode": 0.008152125985361636,
+    "detector_preprocess_nms": 0.27449812495615333,
+    "tracker_and_output": 0.0007427081000059843
+  }
+}
